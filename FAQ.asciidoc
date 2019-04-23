@@ -1,0 +1,7 @@
+= FAQ
+
+[qanda]
+How much stars are in the universe?::
+    42
+What is love?::
+    Also 42
