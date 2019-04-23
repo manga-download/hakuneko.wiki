@@ -1,0 +1,117 @@
+= Quick Reference
+
+:toc:
+:numbered:
+:linkattrs:
+
+ifdef::env-github[]
+:imagesdir: ../raw/master/doc/
+:tip-caption: :bulb:
+:note-caption: :information_source:
+:important-caption: :heavy_exclamation_mark:
+:caution-caption: :fire:
+:warning-caption: :warning:
+endif::[]
+
+This documentation is intended to provide some more detailed information about HakuNeko's operation.
+This document will use the term **manga** as synonym for **manga & anime** and **chapter** as synonym for **chapter & episode**.
+
+NOTE: Please note that almost any icon, label or control has a with further information tooltip describing itself, so don't be afraid to use it as much as possible.
+
+== Layout
+
+image::reference-layout.png[]
+
+The basic user interface is divided into different panels, which are somewhat grouped by their corresponding functionality.
+
+// ① ② ③ ④ ⑤
+<1> The top-left panel contains system controls.
+Currently there is only the menu button to open the <<settings>> followed by the application title.
+<2> The <<manga-list>> shows all available mangas from different sources such as websites, bookmarks, clipboard, ...
+Furthermore it provides a simple search to filter the list.
+<3> The <<chapter-list>> shows all available chapters for the currently selected manga from the manga list.
+It also supports basic sorting and advanced filtering options.
+<4> The <<downloads>> panel shows the status and progress of all chapters that are currently downloading.
+<5> The <<preview-panel>> can be used to show the pages of the currently selected manga chapter or play the video stream in case of a selected anime episode.
+
+== Settings
+
+image::reference-settings.png[]
+
+Open the settings with the corresponding menu button in the system control panel at the top left corner of the user interface.
+
+<1> At the top is the about section which contains information about this HakuNeko build and some self-explaining links.
+<2> The settings section contains various general setting that are applied to the application or to each website.
+A description for each option can be found in the tooltip of its label.
+<3> The general settings are followed by additional settings which are specific to each system control or website (e.g. login data).
+A description for each option can be found in the tooltip of its label.
+<4> With the bookmark import it is possible to transfer favorites from FMD to HakuNeko.
+The database file `favorites.db` is located in the `works` sub-directory of FMD's application folder
+<5> Save and close the settings.
+<6> Discard and close the settings.
+
+== Manga List
+
+image::reference-mangas.png[]
+
+//The manga list shows all available mangas from different sources such as websites, bookmarks, clipboard, ...
+//Furthermore it provides a simple search to filter the list.
+This panel shows mangas from various sources such as (supported) websites, bookmarks, clipboard, ...
+
+<1> Use this button to load the manga links (e.g. https://mangadex.org/title/31013/eleceed) currently stored in the clipboard into the manga list.
+This is useful to quickly drop manga downloads into HakuNeko while browsing manga websites with your browser.
+<2> It is also possible to browse manga lists directly in HakuNeko.
+This control provides access to the <<source-selection>> from which the mangas shall be shown.
+There are also some special sources which are discussed later.
+<3> If a website is selected as source, the mangas will be shown from a locally cached list.
+To update the list use this synchronize button.
+The button will change its appearance while synchronizing the local manga list with the website.
+<4> Enter a search pattern to filter the manga list.
+The search is case insensitive.
+The pattern requires at least 3 characters to perform a search (or 2 with non-latin characters).
+<5> With the bookmark button you can add or remove the selected manga from he manga list to the bookmark list.
+<6> The list of mangas that are shown for the selected source and filtered by the search pattern.
+Select a manga to load its chapters in the <<chapter-list>>.
+<7> The status bar may show an activity icon when the list is loading or synchronizing.
+It also shows the number of filtered mangas in the list and the total number available for the selected source.
+
+== Source Selection
+
+image::reference-websites.png[]
+
+== Chapter List
+
+image::reference-chapters.png[]
+
+...
+
+== Preview Panel
+
+image::reference-pages.png[]
+//image::reference-anime.png[]
+
+...
+
+== Downloads
+
+image::reference-downloads.png[]
+
+...
+
+== Reader
+
+image::reference-reader.png[]
+
+To open the reader just click any of the pages from the <<preview-panel>>.
+The reader will directly jump to the page that was clicked.
+The control panel is at the top right corner and will expand as soon as the cursor enters (hover).
+
+<1> The current name of the chapter.
+<2> Navigate to the chapter that is below the current chapter in the chapter list without leaving the reader.
+<3> Navigate to the chapter that is above the current chapter in the chapter list without leaving the reader.
+<4> Decrease the space between the pages.
+This is useful to remove the gap when reading webtoons.
+<5> Increase the space between the pages.
+<6> Increase the size of the pages.
+<7> Decrease the size of the pages.
+<8> Close the reader.
