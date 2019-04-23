@@ -47,9 +47,10 @@ A description for each option can be found in the tooltip of its label.
 A description for each option can be found in the tooltip of its label.
 <4> With the bookmark import it is possible to transfer favorites from FMD to HakuNeko.
 The database file `favorites.db` is located in the `works` sub-directory of FMD's application folder.
-The import is incremental, it will not delete your existing favorites, it will just add new ones.
+The import is incremental and will not delete your existing favorites, it will just add new ones.
 After the import is complete, read the report carefully to see which of your favorites failed.
 You may repeat the import whenever HakuNeko included support for websites that were not yet supported during the previous import.
+You may repeat the import whenever you added favorites in FMD.
 <5> Save and close the settings.
 <6> Discard and close the settings.
 
