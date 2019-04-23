@@ -1,4 +1,4 @@
-= Usage Guide
+= User Manual
 
 :toc:
 :numbered:
