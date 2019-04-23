@@ -1,8 +1,8 @@
 = Documentation
 
-* link:../User-Manual#user-manual[User Manual]
+* link:../User-Manual[User Manual]
 ** link:../User-Manual#installation[Installation]
-* link:../Quick-Reference#quick-reference[Quick Reference]
+* link:../Quick-Reference[Quick Reference]
 ** link:../Quick-Reference#layout[Layout]
 ** link:../Quick-Reference#settings[Settings]
 ** link:../Quick-Reference#manga-list[Manga List]
