@@ -3,9 +3,9 @@
 :toc:
 :numbered:
 :linkattrs:
+:imagesdir: ./assets
 
 ifdef::env-github[]
-:imagesdir: ../raw/master/doc/
 :tip-caption: :bulb:
 :note-caption: :information_source:
 :important-caption: :heavy_exclamation_mark:
