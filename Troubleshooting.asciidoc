@@ -1,0 +1,45 @@
+= Troubleshooting
+
+Any problems when using HakuNeko?
+Please check these things first before submitting an issue.
+
+=== Are you using the latest desktop client?
+
+Only the latest desktop client will be maintained. Older desktop clients may not work properly because of the constantly updates of the manga websites.
+
+=== Are you using the correct desktop client?
+
+Make sure the desktop client you use is comaptible with your operating system and architecture (32bit, 64bit).
+
+=== Is the manga website working in your Browser?
+
+When a manga or chapter does not work as expected please CHECK THE WEBSITE directly from within your web-browser. HakuNeko is only expected to show what is also provided for you on the website that hosts the mangas.
+
+=== Are chapters or pages not shown (empty list)?
+
+This could be a problem with HakuNeko, but first make sure the manga, chapter and pages are available on the website from within your web-browser. There is a chance that the website is offline, or the manga you tried to access is blocked for your country. HakuNeko can not show chapters or pages if they are even unavailable from within your browser.
+
+=== Have you updated the mangalist?
+
+In some cases the links in the mangalist may change. So if chapters for mangas are blank, select the website for which you want to update the mangalist and press the small refresh button on the right. Check if the chapters are shown after the mangalist has been updated.
+
+=== Are you using Google Data Saver?
+
+Google Data Saver can be enabled/disabled in HakuNeko settings. This allows you to use google's server as proxy when accessing manga. If you have problems accessing certain website with HakuNeko try it again with enabled / disabled Google Data Saver. Some websites may not like your IP (e.g. region ban), while others may not like the Google Data Saver IP. Try what works best for you, turn the Google Data Saver on or off depending on the website.
+
+=== Is the download stucked?
+
+The download is stucked and all other downloads from the same website are queued and will not be processed. This problem is already known and there are plenty of threads in the forum. Currently the reason is unknown and there is no solution for this problem.
+You may try to reduce the number of host connections in the settings to prevent to many concurrent requests.
+
+=== Making an informative help request
+
+When nothing of these workarounds solve your problem, please ask for help, but provide useful information other than "download not working anymore". 
+The following information is very welcome and may help to reproduce the problem faster:
+
+- Whats your operating system?
+- Which desktop client version are you using (e.g. 0.3.1)?
+- What is the rev. number (e.g. 0c3bac, shown at the top right of HakuNeko's settings menu)?
+- Which website / manga / chapter did not work (only if applicable)?
+- Which settings have you set in HakuNeko (especially Chapter Naming Format, Host Connections and Output File Format)
+- What is shown in the error log after the problem occurs (press F12 key and select the console tab)?
