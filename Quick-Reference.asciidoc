@@ -113,7 +113,7 @@ Click a source to select it and close the source list.
 
 image::reference-chapters.png[]
 
-The chapterlist shows the chapters of the selected manga from the <<manga-list>>.
+The chapter list shows the chapters of the selected manga from the <<manga-list>>.
 
 <1> Use the sort button to toggle between different ordering of the chapters.
 The options are original, ascending, descending.
@@ -131,8 +131,7 @@ The preview button will show the pages of the chapter in the <<preview-panel>>.
 The marker toggle button allows to mark a single chapter of the selected manga.
 This can be useful to keep track of your last read chapter.
 This feature does not work in offline mode.
-<7> ...
-The status bar may show an activity icon when the list is loading.
+<7> The status bar may show an activity icon when the list is loading.
 It also shows the number of filtered chapters in the list and the total number of available chapters for the selected manga.
 
 == Preview Panel
@@ -140,7 +139,7 @@ It also shows the number of filtered chapters in the list and the total number o
 image::reference-pages.png[]
 image::reference-anime.png[]
 
-Shows the pages or the video for the selected chapter n the <<chapter-list>>.
+Shows the pages or the video for the selected chapter in the <<chapter-list>>.
 
 == Download Queue
 
