@@ -55,31 +55,6 @@ You may repeat the import whenever you added favorites in FMD.
 <5> Save and close the settings.
 <6> Discard and close the settings.
 
-== Manga List
-
-image::reference-mangas.png[]
-
-//The manga list shows all available mangas from different sources such as websites, bookmarks, clipboard, ...
-//Furthermore it provides a simple search to filter the list.
-This panel shows mangas from various sources such as (supported) websites, bookmarks, clipboard, ...
-
-<1> Use this button to load the manga links (e.g. https://mangadex.org/title/31013/eleceed) currently stored in the clipboard into the manga list.
-This is useful to quickly drop manga downloads into HakuNeko while browsing manga websites with your browser.
-<2> It is also possible to browse manga lists directly in HakuNeko.
-This control provides access to the <<source-selection>> from which the mangas shall be shown.
-There are also some special sources which are discussed later.
-<3> If a website is selected as source, the mangas will be shown from a locally cached list.
-To update the list use this synchronize button.
-The button will change its appearance while synchronizing the local manga list with the website.
-<4> Enter a search pattern to filter the manga list.
-The search is case insensitive.
-The pattern requires at least 3 characters to perform a search (or 2 with non-latin characters).
-<5> With the bookmark button you can add or remove the selected manga from he manga list to the bookmark list.
-<6> The list of mangas that are shown for the selected source and filtered by the search pattern.
-Select a manga to load its chapters in the <<chapter-list>>.
-<7> The status bar may show an activity icon when the list is loading or synchronizing.
-It also shows the number of filtered mangas in the list and the total number of available mangas for the selected source.
-
 == Source Selection
 
 image::reference-websites.png[]
@@ -108,6 +83,31 @@ Each source has a tooltip providing additional information.
 Each top right corner contains a link that will open the website of the source.
 This is useful to investigate problems or bypass protections such as CloudFlare, Captcha or even Account Login requirement.
 Click a source to select it and close the source list.
+
+== Manga List
+
+image::reference-mangas.png[]
+
+//The manga list shows all available mangas from different sources such as websites, bookmarks, clipboard, ...
+//Furthermore it provides a simple search to filter the list.
+This panel shows mangas from various sources such as (supported) websites, bookmarks, clipboard, ...
+
+<1> Use this button to load the manga links (e.g. https://mangadex.org/title/31013/eleceed) currently stored in the clipboard into the manga list.
+This is useful to quickly drop manga downloads into HakuNeko while browsing manga websites with your browser.
+<2> It is also possible to browse manga lists directly in HakuNeko.
+This control provides access to the <<source-selection>> from which the mangas shall be shown.
+There are also some special sources which are discussed later.
+<3> If a website is selected as source, the mangas will be shown from a locally cached list.
+To update the list use this synchronize button.
+The button will change its appearance while synchronizing the local manga list with the website.
+<4> Enter a search pattern to filter the manga list.
+The search is case insensitive.
+The pattern requires at least 3 characters to perform a search (or 2 with non-latin characters).
+<5> With the bookmark button you can add or remove the selected manga from he manga list to the bookmark list.
+<6> The list of mangas that are shown for the selected source and filtered by the search pattern.
+Select a manga to load its chapters in the <<chapter-list>>.
+<7> The status bar may show an activity icon when the list is loading or synchronizing.
+It also shows the number of filtered mangas in the list and the total number of available mangas for the selected source.
 
 == Chapter List
 
@@ -140,6 +140,7 @@ image::reference-pages.png[]
 image::reference-anime.png[]
 
 Shows the pages or the video for the selected chapter in the <<chapter-list>>.
+Downloaded chapters are shown from the local folder, otherwise the content is streamed directly from the website.
 
 == Download Queue
 
