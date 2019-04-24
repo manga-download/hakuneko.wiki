@@ -12,4 +12,4 @@
 ** link:Quick-Reference#download-queue[Download Queue]
 ** link:Quick-Reference#reader[Reader]
 * link:FAQ[FAQ]
-* link:Troubleshooting[FAQ]
+* link:Troubleshooting[Troubleshooting]
