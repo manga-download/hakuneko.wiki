@@ -14,7 +14,7 @@ ifdef::env-github[]
 :warning-caption: :warning:
 endif::[]
 
-This documentation is intended to provide some more detailed information about HakuNeko's operation.
+This document is intended to provide some more detailed information about HakuNeko's operation.
 This document will use the term **manga** as synonym for **manga & anime** and **chapter** as synonym for **chapter & episode**.
 
 NOTE: Please note that almost any icon, label or control has a with further information tooltip describing itself, so don't be afraid to use it as much as possible.

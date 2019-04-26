@@ -1,5 +1,6 @@
 = Documentation
 
+* link:History[History]
 * link:User-Manual[User Manual]
 ** link:User-Manual#installation[Installation]
 * link:Quick-Reference[Quick Reference]
