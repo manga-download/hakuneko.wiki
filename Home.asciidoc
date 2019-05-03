@@ -3,6 +3,7 @@
 * link:History[History]
 * link:User-Manual[User Manual]
 ** link:User-Manual#installation[Installation]
+** link:User-Manual#directories[Directories]
 * link:Quick-Reference[Quick Reference]
 ** link:Quick-Reference#layout[Layout]
 ** link:Quick-Reference#settings[Settings]
