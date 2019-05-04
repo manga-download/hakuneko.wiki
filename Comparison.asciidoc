@@ -1,0 +1,755 @@
+= Website Support (Comparison)
+
+Generated: 2019-05-04T23:01:02.369Z
+
+[cols="1,1,1", options="header"]
+|===
+| Website | HakuNeko | FMD
+
+| link:http://www.3asq.info[www.3asq.info] | 3asq (مانجا العاشق) - Archive | 3asq
+
+| link:http://3asq.org[3asq.org] | 3asq (مانجا العاشق) | ✗
+
+| link:https://www.8muses.com[www.8muses.com] | 8muses | 8Muses
+
+| link:https://9anime.live[9anime.live] | 9ANIME | ✗
+
+| link:https://9hentai.com[9hentai.com] | ☐ | 9hentai
+
+| link:https://ac.qq.com[ac.qq.com] | Tencent (Comic) | AcQQCom
+
+| link:https://adulto.seinagi.org[adulto.seinagi.org] | SeinagiAdultoFansub | SeinagiAdultoFansub
+
+| link:http://allhentai.ru[allhentai.ru] | ☐ | AllHentai
+
+| link:http://www.animextremist.com[www.animextremist.com] | AnimeXtremist | AnimExtremist
+
+| link:http://antisensescans.com[antisensescans.com] | AntisenseScans | AntisenseScans
+
+| link:https://api.mangarockhd.com[api.mangarockhd.com] | MangaRock | ✗
+
+| link:https://api.ravens-scans.com[api.ravens-scans.com] | RavensScans (Spanish) | ✗
+
+| link:https://asmhentai.com[asmhentai.com] | ☐ | AsmHentai
+
+| link:http://atelierdunoir.org[atelierdunoir.org] | AtelierDuNoir | AtelierDuNoir
+
+| link:http://www.authrone.com[www.authrone.com] | ☐ | Authrone
+
+| link:https://bacamanga.co[bacamanga.co] | BacaManga | BacaManga
+
+| link:https://bato.to[bato.to] | Batoto (by MangaWindow) | Batoto
+
+| link:http://biamam.com[biamam.com] | Biamam Scans | ✗
+
+| link:http://blogtruyen.com[blogtruyen.com] | ☐ | BlogTruyen
+
+| link:http://bns.shounen-ai.net[bns.shounen-ai.net] | BunnysScans | BunnysScans
+
+| link:https://www.boredomsociety.xyz[www.boredomsociety.xyz] | BoredomSociety | BoredomSociety
+
+| link:http://br.ninemanga.com[br.ninemanga.com] | NineMangaBR | NineMangaBR
+
+| link:http://cdmnet.com.br[cdmnet.com.br] | ☐ | CentralDeMangas
+
+| link:http://cm-scans.shounen-ai.net[cm-scans.shounen-ai.net] | CanisMajorScans | CanisMajorScans
+
+| link:http://www.cmreader.info[www.cmreader.info] | ChibiManga | ChibiManga
+
+| link:https://comic-days.com[comic-days.com] | コミックDAYS (Comic Days) | ✗
+
+| link:https://comic.webnewtype.com[comic.webnewtype.com] | ☐ | NewType
+
+| link:https://comicborder.com[comicborder.com] | コミックボーダー (ComicBorder) | ✗
+
+| link:http://www.comicextra.com[www.comicextra.com] | ☐ | ComicExtra
+
+| link:http://www.comico.co.id[www.comico.co.id] | ☐ | ComicoCoID
+
+| link:http://www.comico.jp[www.comico.jp] | ☐ | Comico
+
+| link:https://comicpunch.net[comicpunch.net] | ComicPunch | ✗
+
+| link:http://comicvn.net[comicvn.net] | ☐ | ComicVn
+
+| link:https://www.crunchyroll.com[www.crunchyroll.com] | CrunchyManga (Premium*) | ✗
+
+| link:https://darkskyprojects.org[darkskyprojects.org] | DarkSky Projects | DarkskyProjects
+
+| link:http://de.ninemanga.com[de.ninemanga.com] | NineMangaDE | NineMangaDE
+
+| link:https://desu.me[desu.me] | ☐ | DesuMe
+
+| link:https://dgtread.com[dgtread.com] | DigitalTeam | DigitalTeam
+
+| link:http://www.dm5.com[www.dm5.com] | ☐ | DM5
+
+| link:https://doujins.com[doujins.com] | ☐ | DoujinsCom
+
+| link:https://dynasty-scans.com[dynasty-scans.com] | DynastyScans | DynastyScans
+
+| link:https://e-hentai.org[e-hentai.org] | ☐ | E-Hentai
+
+| link:http://en.ninemanga.com[en.ninemanga.com] | NineMangaEN | ✗
+
+| link:http://es.ninemanga.com[es.ninemanga.com] | NineMangaES | NineMangaES
+
+| link:http://exhentai.org[exhentai.org] | ☐ | ExHentai
+
+| link:http://www.eyeonmanga.com[www.eyeonmanga.com] | ☐ | EyeOnManga
+
+| link:http://fanfox.net[fanfox.net] | ☐ | MangaFox
+
+| link:https://fanfox.net[fanfox.net] | MangaFox | ✗
+
+| link:http://fujoshibitches.shounen-ai.net[fujoshibitches.shounen-ai.net] | FujoshiBitches | FujoshiBitches
+
+| link:http://www.funmanga.com[www.funmanga.com] | ☐ | FunManga
+
+| link:http://gammaplus.takeshobo.co.jp[gammaplus.takeshobo.co.jp] | GammaPlus | ✗
+
+| link:https://www.ganganonline.com[www.ganganonline.com] | ガンガンONLINE (Gangan Online) | ✗
+
+| link:https://gmanga.me[gmanga.me] | GManga | GManga
+
+| link:https://godsrealmscan.com[godsrealmscan.com] | God's Realm Scan | GodsRealmScan
+
+| link:https://goldenmangas.site[goldenmangas.site] | GoldenMangas | ✗
+
+| link:http://www.goodmanga.net[www.goodmanga.net] | ☐ | GoodManga
+
+| link:https://hamtruyen.com[hamtruyen.com] | ☐ | HamTruyen
+
+| link:https://happyteascans.com[happyteascans.com] | Happy Tea Scans | ✗
+
+| link:https://www.hatigarmscans.net[www.hatigarmscans.net] | Hatigarm Scans | HatigarmScans
+
+| link:https://heavenmanga.vip[heavenmanga.vip] | ☐ | HeavenManga
+
+| link:http://heavenmanga.vip[heavenmanga.vip] | HeavenManga | ✗
+
+| link:https://helveticascans.com[helveticascans.com] | HelveticaScans | ✗
+
+| link:http://helveticascans.com[helveticascans.com] | ☐ | HelveticaScans
+
+| link:http://henchan.me[henchan.me] | ☐ | HentaiChanRU
+
+| link:https://hentai.cafe[hentai.cafe] | ☐ | HentaiCafe
+
+| link:https://hentai2read.com[hentai2read.com] | Hentai2R | Hentai2Read
+
+| link:https://hentaifox.com[hentaifox.com] | ☐ | HentaiFox
+
+| link:https://hentaihere.com[hentaihere.com] | ☐ | HentaiHere
+
+| link:https://hentainexus.com[hentainexus.com] | HentaiNexus | ✗
+
+| link:http://hentairead.com[hentairead.com] | ☐ | HentaiRead
+
+| link:https://hitomi.la[hitomi.la] | Hitomi | HitomiLa
+
+| link:http://hocvientruyentranh.com[hocvientruyentranh.com] | ☐ | AcademyVN
+
+| link:https://hoducomics.com[hoducomics.com] | ☐ | HoduComics
+
+| link:http://holymanga.ca[holymanga.ca] | HolyManga | HolyManga
+
+| link:http://hoshiscans.shounen-ai.net[hoshiscans.shounen-ai.net] | HoshikuzuuScans | HoshikuzuuScans
+
+| link:http://hotchocolatescans.com[hotchocolatescans.com] | HotChocolateScans | HotChocolateScans
+
+| link:https://imgur.com[imgur.com] | ☐ | Imgur
+
+| link:https://inmanga.com[inmanga.com] | ☐ | InManga
+
+| link:http://isekairaw.com[isekairaw.com] | IsekaiRaw | IsekaiRaw
+
+| link:http://isekaiscan.com[isekaiscan.com] | IsekaiScan | IsekaiScan
+
+| link:http://it.ninemanga.com[it.ninemanga.com] | NineMangaIT | NineMangaIT
+
+| link:https://itascan.info[itascan.info] | itaScan | ✗
+
+| link:https://jaiminisbox.com[jaiminisbox.com] | JaiminisBox | Jaiminisbox
+
+| link:https://www.japscan.to[www.japscan.to] | JapScan | ✗
+
+| link:http://www.japscan.to[www.japscan.to] | ☐ | Japscan
+
+| link:https://kazemanga.xyz[kazemanga.xyz] | KazeManga | KazeManga
+
+| link:https://kiryuu.co[kiryuu.co] | Kiryuu | Kiryuu
+
+| link:https://kissanime.ru[kissanime.ru] | KissAnime | ✗
+
+| link:http://kissdoujin.com[kissdoujin.com] | ☐ | KissDoujin
+
+| link:https://kissmanga.com[kissmanga.com] | KissManga | ✗
+
+| link:http://kissmanga.com[kissmanga.com] | ☐ | KissManga
+
+| link:https://klikmanga.com[klikmanga.com] | KlikManga | ✗
+
+| link:https://kobato.hologfx.com[kobato.hologfx.com] | DokiFansubs | DokiFansubs
+
+| link:https://komikcast.com[komikcast.com] | KomikCast | KomikCast
+
+| link:https://komikgo.com[komikgo.com] | KomikGo | KomikGo
+
+| link:https://www.komikgue.com[www.komikgue.com] | KomikGue | KomikGue
+
+| link:https://www.komikid.com[www.komikid.com] | Komikid | Komikid
+
+| link:https://komikindo.co[komikindo.co] | KomikIndo | KomikIndo
+
+| link:https://www.komikindo.web.id[www.komikindo.web.id] | KomikIndoWeb | KomikIndoWebId
+
+| link:https://komikmanga.com[komikmanga.com] | KomikManga | KomikManga
+
+| link:https://komikotaku.net[komikotaku.net] | KomikOtaku | ✗
+
+| link:https://www.komikstation.com[www.komikstation.com] | KomikStation | KomikStation
+
+| link:https://komiku.co[komiku.co] | Komiku | Komiku
+
+| link:https://www.komikzone.com[www.komikzone.com] | KomikZone | ✗
+
+| link:http://www.kumanga.com[www.kumanga.com] | KuManga | KuManga
+
+| link:https://kuragebunch.com[kuragebunch.com] | くらげバンチ (KurageBunch) | ✗
+
+| link:https://kyuroku.com[kyuroku.com] | Kyuroku | Kyuroku
+
+| link:http://lector.dangolinenofansub.com[lector.dangolinenofansub.com] | DangolineNoFansub | ✗
+
+| link:http://lector.kirishimafansub.net[lector.kirishimafansub.net] | KirishimaFansub | KirishimaFansub
+
+| link:http://lector.patyscans.com[lector.patyscans.com] | PatyScans | PatyScans
+
+| link:http://lector.ytnofan.com[lector.ytnofan.com] | YamiTenshiNoFansub | ✗
+
+| link:https://leitor.net[leitor.net] | ☐ | LeitorNet
+
+| link:http://lelscanv.com[lelscanv.com] | LELScan | ✗
+
+| link:https://leomanga.xyz[leomanga.xyz] | LeoManga | LeoManga
+
+| link:https://leviatanscans.com[leviatanscans.com] | LeviatanScans | LeviatanScans
+
+| link:https://www.lezhin.com/en[www.lezhin.com] | Lezhin (english) | ✗
+
+| link:https://www.lezhin.com/ko[www.lezhin.com] | Lezhin (korean) | ✗
+
+| link:https://www.lezhin.com/ja[www.lezhin.com] | Lezhin (japanese) | ✗
+
+| link:http://lhscan.net[lhscan.net] | LHScan | Lhscans
+
+| link:https://lhscan.net[lhscan.net] | RawLH | ✗
+
+| link:http://lhtranslation.net[lhtranslation.net] | ☐ | LHTranslation
+
+| link:https://lhtranslation.net[lhtranslation.net] | LHTranslation | ✗
+
+| link:https://lolivault.net[lolivault.net] | LoliVault | LoliVault
+
+| link:https://luscious.net[luscious.net] | ☐ | Luscious
+
+| link:https://www.manga-lel.com[www.manga-lel.com] | Manga-LEL | ✗
+
+| link:https://manga-online.biz[manga-online.biz] | ☐ | MangaOnlineBiz
+
+| link:http://manga-room.com[manga-room.com] | ☐ | MangaRoom
+
+| link:https://manga-tr.com[manga-tr.com] | Manga-TR | ✗
+
+| link:http://manga-tr.com[manga-tr.com] | ☐ | Manga-Tr
+
+| link:https://manga-tube.me[manga-tube.me] | MangaTube | MangaTube
+
+| link:http://manga-v2.mangavadisi.org[manga-v2.mangavadisi.org] | ☐ | MangaVadisi
+
+| link:https://www.manga.ae[www.manga.ae] | مانجا العرب (Manga Al-arab) | MangaAe
+
+| link:http://manga.animefrontline.com[manga.animefrontline.com] | HoshiNoFansub | HoshinoFansub
+
+| link:https://manga.fascans.com[manga.fascans.com] | FallenAngelsScans | FallenAngelsScans
+
+| link:https://manga.madokami.al[manga.madokami.al] | ☐ | Madokami
+
+| link:http://manga.mexat.com[manga.mexat.com] | ☐ | Mexat
+
+| link:http://www.manga99.com[www.manga99.com] | ☐ | Manga99
+
+| link:https://mangaarab.com[mangaarab.com] | مانجا العرب (M ARAB) | ✗
+
+| link:https://mangabat.com[mangabat.com] | MangaBat | ✗
+
+| link:http://mangabb.co[mangabb.co] | ☐ | MangaBB
+
+| link:http://www.mangacanblog.com[www.mangacanblog.com] | MangaCan Blog | Mangacan
+
+| link:http://mangachan.me[mangachan.me] | ☐ | MangaChanRU
+
+| link:https://mangachan.me[mangachan.me] | Манга-тян (Manga-chan) | ✗
+
+| link:http://www.mangadeep.com[www.mangadeep.com] | ☐ | MangaDeep
+
+| link:http://www.mangadenizi.com[www.mangadenizi.com] | ☐ | MangaDenizi
+
+| link:https://mangadex.org[mangadex.org] | MangaDex | MangaDex
+
+| link:http://mangadoor.com[mangadoor.com] | MangaDoor | MangaDoor
+
+| link:https://www.mangaeden.com[www.mangaeden.com] | MangaEdenEN | ✗
+
+| link:http://www.mangaeden.com[www.mangaeden.com] | ☐ | MangaEden
+
+| link:https://mangaforall.com[mangaforall.com] | ☐ | Mangaf
+
+| link:https://mangafox.fun[mangafox.fun] | ☐ | MangaFoxFun
+
+| link:http://www.mangafreak.net[www.mangafreak.net] | ☐ | MangaFreak
+
+| link:http://www.mangago.me[www.mangago.me] | MangaGo | MangaGo
+
+| link:http://mangahasu.se[mangahasu.se] | MangaHasu | MangaHasu
+
+| link:https://www.mangahere.cc[www.mangahere.cc] | ☐ | MangaHere
+
+| link:http://www.mangahere.cc[www.mangahere.cc] | MangaHere | MangaHere
+
+| link:https://mangahere.onl[mangahere.onl] | ☐ | MangaHereFun
+
+| link:https://mangahis.com[mangahis.com] | ☐ | MangaHispano
+
+| link:http://www.mangahome.com[www.mangahome.com] | ☐ | MangaHome
+
+| link:https://mangahost2.com[mangahost2.com] | MangaHost | ✗
+
+| link:https://mangahub.io[mangahub.io] | ☐ | MangaHubIO
+
+| link:https://mangahub.ru[mangahub.ru] | ☐ | MangaHubRU
+
+| link:http://mangaichiscans.mokkori.fr[mangaichiscans.mokkori.fr] | MangaichiScans | MangaichiScan
+
+| link:https://mangaid.me[mangaid.me] | Mangaid | ✗
+
+| link:https://mangaindo.net[mangaindo.net] | MangaIndo | MangaIndoNet
+
+| link:https://mangaindo.web.id[mangaindo.web.id] | MangaIndoWeb | MangaIndo
+
+| link:http://www.mangainn.net[www.mangainn.net] | MangaInn | MangaInn
+
+| link:https://www.mangajinnofansub.com[www.mangajinnofansub.com] | MangajinNoFansub | ✗
+
+| link:http://mangakakalot.com[mangakakalot.com] | ☐ | MangaKakalot
+
+| link:https://mangakakalot.com[mangakakalot.com] | MangaKakalot | ✗
+
+| link:https://mangakakalot.fun[mangakakalot.fun] | ☐ | MangaKakalotFun
+
+| link:https://www.mangakawaii.to[www.mangakawaii.to] | MangaKawaii | ✗
+
+| link:https://mangakita.net[mangakita.net] | MangaKita | ✗
+
+| link:http://www.mangakita.net[www.mangakita.net] | ☐ | MangaKita
+
+| link:http://mangaku.in[mangaku.in] | ☐ | MangaKu
+
+| link:https://mangalib.me[mangalib.me] | MangaLib | MangaLib
+
+| link:http://mangalife.us[mangalife.us] | ☐ | MangaLife
+
+| link:https://mangalife.us[mangalife.us] | MangaLife | ✗
+
+| link:https://mangalike.net[mangalike.net] | mangalike | ✗
+
+| link:https://manganelo.com[manganelo.com] | MangaNel | ✗
+
+| link:http://manganelo.com[manganelo.com] | ☐ | MangaNelo
+
+| link:http://www.mangaoku.net[www.mangaoku.net] | ☐ | MangaOku
+
+| link:http://mangaonline.com.br[mangaonline.com.br] | ☐ | MangaOnlineBR
+
+| link:http://www.mangapanda.com[www.mangapanda.com] | ☐ | MangaPanda
+
+| link:https://www.mangapanda.com[www.mangapanda.com] | MangaPanda | ✗
+
+| link:https://mangapark.com[mangapark.com] | ☐ | MangaParkCom
+
+| link:https://mangapark.me[mangapark.me] | ☐ | MangaPark
+
+| link:https://mangapark.net[mangapark.net] | MangaPark | MangaParkNet
+
+| link:https://mangapark.org[mangapark.org] | MangaPark (2018) | MangaParkOrg
+
+| link:http://mangaraw.online[mangaraw.online] | ☐ | MangaRawOnline
+
+| link:http://www.mangareader.net[www.mangareader.net] | MangaReader | MangaReader
+
+| link:https://mangareader.site[mangareader.site] | ☐ | MangaReaderSite
+
+| link:https://mangarock.com[mangarock.com] | ☐ | MangaRock
+
+| link:http://www.mangarussia.com[www.mangarussia.com] | MangaRussia | MangaRussia
+
+| link:https://mangas.pw[mangas.pw] | MangAs | MangAs
+
+| link:https://www.mangasail.co[www.mangasail.co] | MangaSail | ✗
+
+| link:http://www.mangasail.com[www.mangasail.com] | ☐ | MangaSail
+
+| link:https://mangaseeonline.us[mangaseeonline.us] | MangaSee | ✗
+
+| link:http://mangaseeonline.us[mangaseeonline.us] | ☐ | MangaSee
+
+| link:https://mangaseno.com[mangaseno.com] | Mangaseno | ✗
+
+| link:https://mangashiro.net[mangashiro.net] | MangaShiro | MangaShiro
+
+| link:https://mangashow.me[mangashow.me] | ☐ | MangaShow
+
+| link:http://mangasubes.patyscans.com[mangasubes.patyscans.com] | MangaSubES | Mangasubes
+
+| link:https://www.mangatail.me[www.mangatail.me] | MangaTail | MangaTail
+
+| link:https://mangatoon.mobi/cn[mangatoon.mobi] | ☐ | MangaToonCN
+
+| link:https://mangatoon.mobi/vi[mangatoon.mobi] | ☐ | MangaToonVI
+
+| link:https://mangatoon.mobi/id[mangatoon.mobi] | ☐ | MangaToonID
+
+| link:https://mangatoon.mobi[mangatoon.mobi] | MangaToon (Spanish) | MangaToon
+
+| link:https://mangatoon.mobi/es[mangatoon.mobi] | ☐ | MangaToonSP
+
+| link:https://www.mangatown.com[www.mangatown.com] | MangaTown | ✗
+
+| link:http://www.mangatown.com[www.mangatown.com] | ☐ | MangaTown
+
+| link:https://mangawindow.net[mangawindow.net] | MangaWindow | MangaWindow
+
+| link:https://mangayosh.com[mangayosh.com] | MangaYosh | MangaYosh
+
+| link:https://mangazuki.co[mangazuki.co] | ☐ | MangaZuki
+
+| link:https://mangazuki.info[mangazuki.info] | MangaZukiInfo | ✗
+
+| link:https://mangazuki.me[mangazuki.me] | MangaZuki | ✗
+
+| link:https://manhua.163.com[manhua.163.com] | 网易漫画 (NetEase Comic) | ✗
+
+| link:https://manhuabox.net[manhuabox.net] | ManhuaBox | ✗
+
+| link:http://www.manhuagui.com[www.manhuagui.com] | ☐ | ManHuaGui
+
+| link:http://www.manhuatai.com[www.manhuatai.com] | ☐ | ManHuaTai
+
+| link:https://manhwahand.com[manhwahand.com] | ManhwaHand | ✗
+
+| link:https://manhwahentai.com[manhwahentai.com] | ManhwaHentai | ManhwaHentai
+
+| link:https://manytoon.com[manytoon.com] | ManyToon | ✗
+
+| link:http://www.menudo-fansub.com[www.menudo-fansub.com] | MenudoFansub | MenudoFansub
+
+| link:https://merakiscans.com[merakiscans.com] | MerakiScans | MerakiScans
+
+| link:http://mgku.net[mgku.net] | MangaKid | MangaKid
+
+| link:http://mintmanga.com[mintmanga.com] | MintManga | MintMangaRU
+
+| link:http://www.mngdoom.com[www.mngdoom.com] | ☐ | MangaDoom
+
+| link:https://myreadingmanga.info[myreadingmanga.info] | MyReadingManga | MyReadingManga
+
+| link:http://www.nettruyen.com[www.nettruyen.com] | ☐ | NetTruyen
+
+| link:https://neumanga.tv[neumanga.tv] | NeuManga | NeuManga
+
+| link:https://www.ngomik.in[www.ngomik.in] | Ngomik | ✗
+
+| link:https://nhentai.net[nhentai.net] | ☐ | NHentai
+
+| link:https://www.niadd.com[www.niadd.com] | ☐ | NiAdd
+
+| link:http://nightow.net[nightow.net] | ☐ | Nightow
+
+| link:http://nightow.net/online/[nightow.net] | Nightow | ✗
+
+| link:http://www.ninemanga.com[www.ninemanga.com] | ☐ | NineManga
+
+| link:https://ninjascans.com[ninjascans.com] | NinjaScans | ✗
+
+| link:https://www.noranofansub.com[www.noranofansub.com] | NoraNoFansub | NoraNoFansub
+
+| link:http://npscan.mangaea.net[npscan.mangaea.net] | NeoProjectScans | NeoProjectScan
+
+| link:https://otakufile.com[otakufile.com] | OtakuFile | ✗
+
+| link:https://otakuindo.net[otakuindo.net] | OtakuIndo | OtakuIndo
+
+| link:https://otscans.com[otscans.com] | OneTimeScans | ✗
+
+| link:http://otscans.com[otscans.com] | ☐ | OneTimeScans
+
+| link:http://pcnet.patyscans.com[pcnet.patyscans.com] | PCNet | PCNet
+
+| link:https://www.pecintakomik.com[www.pecintakomik.com] | ☐ | PecintaKomik
+
+| link:https://www.pecintakomik.net[www.pecintakomik.net] | PecintaKomik | ✗
+
+| link:http://www.perveden.com[www.perveden.com] | ☐ | PervEden
+
+| link:http://plus.comico.jp[plus.comico.jp] | ☐ | PlusComico
+
+| link:https://pocket.shonenmagazine.com[pocket.shonenmagazine.com] | マガジンポケット (Shonen Magazine Pocket) | ✗
+
+| link:http://www.porncomix.info[www.porncomix.info] | ☐ | PornComix
+
+| link:https://psychoplay.co[psychoplay.co] | ☐ | PsychoPlay
+
+| link:https://pururin.io[pururin.io] | ☐ | Pururin
+
+| link:http://puzzmos.com[puzzmos.com] | ☐ | Puzzmos
+
+| link:https://pzykosis666hfansub.com[pzykosis666hfansub.com] | Pzykosis666HFansub | Pzykosis666HFansub
+
+| link:http://ravens-scans.com[ravens-scans.com] | ☐ | RavensScans
+
+| link:https://raw.senmanga.com[raw.senmanga.com] | RawSenManga | ✗
+
+| link:http://raw.senmanga.com[raw.senmanga.com] | ☐ | RawSenManga
+
+| link:https://rawmanga.site[rawmanga.site] | ☐ | RawMangaSite
+
+| link:http://rawmangaupdate.com[rawmangaupdate.com] | RawMangaUpdate | RawMangaUpdate
+
+| link:https://rawqq.com[rawqq.com] | RawQQ | RawQQ
+
+| link:https://rawqv.com[rawqv.com] | RawQV | ✗
+
+| link:http://rawqv.com[rawqv.com] | ☐ | RawQV
+
+| link:https://raws.mangazuki.co[raws.mangazuki.co] | Mangazuki RAWS | MangaZukiRaws
+
+| link:http://read.egscans.com[read.egscans.com] | ☐ | EGScans
+
+| link:http://read.powermanga.org[read.powermanga.org] | PowerManga | PowerManga
+
+| link:https://readcomicbooksonline.org[readcomicbooksonline.org] | ☐ | ReadComicBooksOnline
+
+| link:https://readcomiconline.to[readcomiconline.to] | KissComic (ReadComicOnline) | ✗
+
+| link:http://readcomiconline.to[readcomiconline.to] | ☐ | ReadComicOnline
+
+| link:https://readcomicsonline.ru[readcomicsonline.ru] | Read Comics Online | ✗
+
+| link:https://reader.championscans.com[reader.championscans.com] | ChampionScans | ChampionScans
+
+| link:https://reader.deathtollscans.net[reader.deathtollscans.net] | DeathTollScans | DeathTollScans
+
+| link:http://reader.evilflowers.com[reader.evilflowers.com] | EvilFlowers | EvilFlowers
+
+| link:http://reader.fos-scans.com[reader.fos-scans.com] | ForgottenScans | ForgottenScans
+
+| link:https://reader.imangascans.org[reader.imangascans.org] | ☐ | IMangaScans
+
+| link:https://reader.jkrfb.xyz[reader.jkrfb.xyz] | JokerFansub | ✗
+
+| link:http://reader.jokerfansub.com[reader.jokerfansub.com] | ☐ | JokerFansub
+
+| link:https://reader.kireicake.com[reader.kireicake.com] | KireiCake | KireiCake
+
+| link:http://reader.letitgo.scans.today[reader.letitgo.scans.today] | ☐ | LetItGoScans
+
+| link:https://reader.letitgo.scans.today[reader.letitgo.scans.today] | LetItGoScans | ✗
+
+| link:http://reader.manga-download.org[reader.manga-download.org] | IlluminatiManga | IlluminatiManga
+
+| link:http://reader.roseliascans.com[reader.roseliascans.com] | RoseliaScanlations | RoseliaScanlations
+
+| link:https://reader.s2smanga.com[reader.s2smanga.com] | S2Scans | S2Scans
+
+| link:https://reader.seaotterscans.com[reader.seaotterscans.com] | SeaOtterScans | SeaOtterScans
+
+| link:http://reader.sensescans.com[reader.sensescans.com] | SenseScans | SenseScans
+
+| link:https://reader.serenade.moe[reader.serenade.moe] | PhoenixSerenade | PhoenixSerenade
+
+| link:http://reader.shoujosense.com[reader.shoujosense.com] | ShoujoSense | Shoujosense
+
+| link:http://reader.silentsky-scans.net[reader.silentsky-scans.net] | SilentSkyScans | SilentSkyScans
+
+| link:https://reader.vortex-scans.com[reader.vortex-scans.com] | VortexScans | VortexScans
+
+| link:https://reader2.thecatscans.com[reader2.thecatscans.com] | TheCatScans | TheCatScans
+
+| link:http://readhentaimanga.com[readhentaimanga.com] | ☐ | ReadHentaiManga
+
+| link:http://www.readmanga.eu[www.readmanga.eu] | ☐ | ReadMangaEU
+
+| link:http://readmanga.me[readmanga.me] | ReadManga | ReadMangaRU
+
+| link:https://readmanhua.net[readmanhua.net] | ReadManhua | ✗
+
+| link:https://www.readmng.com[www.readmng.com] | ReadMangaToday | ReadMangaToday
+
+| link:https://readms.net[readms.net] | MangaStream | MangaStream
+
+| link:http://www.readrawmanga.com[www.readrawmanga.com] | Manhua RAW (ReadRawManga) | ✗
+
+| link:https://renascans.com[renascans.com] | RenascenceScans | ✗
+
+| link:http://riceballicious.info[riceballicious.info] | Riceballicious | Riceballicious
+
+| link:http://www.rocaca.com[www.rocaca.com] | ☐ | Rocaca
+
+| link:http://ru.ninemanga.com[ru.ninemanga.com] | NineMangaRU | NineMangaRU
+
+| link:https://www.scan-fr.io[www.scan-fr.io] | Scan FR | ScanFR
+
+| link:http://www.scan-manga.com[www.scan-manga.com] | ScanManga | ✗
+
+| link:http://www.scan-op.com[www.scan-op.com] | ☐ | ScanOP
+
+| link:https://www.scantrad-union.com[www.scantrad-union.com] | Scantrad Union | ✗
+
+| link:https://scantrad.fr[scantrad.fr] | ScanTrad | ✗
+
+| link:https://seinagi.org[seinagi.org] | SeinagiFansub (ES) | SeinagiFansub
+
+| link:http://selfmanga.ru[selfmanga.ru] | SelfManga | SelfMangaRU
+
+| link:http://www.senmanga.com[www.senmanga.com] | ☐ | SenManga
+
+| link:http://shakai.ru[shakai.ru] | ☐ | Shakai
+
+| link:https://shogakukan.tameshiyo.me[shogakukan.tameshiyo.me] | ☐ | Shogakukan
+
+| link:https://shonenjumpplus.com[shonenjumpplus.com] | 少年ジャンプ＋ (Shonen Jump +) | ✗
+
+| link:http://siberowl.com[siberowl.com] | ☐ | SiberOwl
+
+| link:http://www.sixiangscans.com[www.sixiangscans.com] | SiXiang Scans | ✗
+
+| link:http://sksubs.com[sksubs.com] | ☐ | SKSubs
+
+| link:https://sleepypandascans.co[sleepypandascans.co] | Sleepy Panda Scans | ManhwaCo
+
+| link:http://www.slide.world-three.org[www.slide.world-three.org] | WorldThree | WorldThree
+
+| link:http://www.smackjeeves.com[www.smackjeeves.com] | Smack Jeeves | ✗
+
+| link:http://snf.mangaea.net[snf.mangaea.net] | SolitarioNoFansub | SolitarioNoFansub
+
+| link:http://somangas.net[somangas.net] | ☐ | SoManga
+
+| link:https://sosscanlation.com[sosscanlation.com] | ☐ | SOSScanlation
+
+| link:https://submanga.online[submanga.online] | Submanga | SubManga
+
+| link:https://www.sunday-webry.com[www.sunday-webry.com] | ☐ | SundayWebEvery
+
+| link:https://www.taadd.com[www.taadd.com] | TAADD | ✗
+
+| link:http://www.taadd.com[www.taadd.com] | ☐ | Taadd
+
+| link:https://tapas.io[tapas.io] | Tapas | Tapas
+
+| link:https://taptaptaptaptap.net[taptaptaptaptap.net] | ☐ | TapTrans
+
+| link:http://www.tenmanga.com[www.tenmanga.com] | TenManga | TenManga
+
+| link:https://timelessleaf.com[timelessleaf.com] | TimelessLeaf | TimelessLeaf
+
+| link:https://tmofans.com[tmofans.com] | TuMangaOnline | Tumangaonline
+
+| link:https://www.tohomh123.com[www.tohomh123.com] | 土豪漫画 (Tuhao Manhua) | ✗
+
+| link:https://tonarinoyj.jp[tonarinoyj.jp] | となりのヤングジャンプ (Tonari no Young Jump) | TonarinoYoungJump
+
+| link:https://toomics.com[toomics.com] | Toomics (English) | ✗
+
+| link:https://toonily.com[toonily.com] | Toonily | ✗
+
+| link:https://toonkor.pink[toonkor.pink] | ☐ | Toonkor
+
+| link:https://translate.webtoons.com[translate.webtoons.com] | ☐ | TranslateWebtoon
+
+| link:https://trashscanlations.com[trashscanlations.com] | TrashScanlations | TrashScanlations
+
+| link:http://tritiniascans.ml[tritiniascans.ml] | Tritinia Scans | ✗
+
+| link:https://truecolorsscans.miocio.org[truecolorsscans.miocio.org] | TrueColorsScan | TrueColorsScan
+
+| link:http://trueneko.online[trueneko.online] | RawNeko | ✗
+
+| link:http://truyen.vnsharing.site[truyen.vnsharing.site] | ☐ | VnSharing
+
+| link:http://truyenchon.com[truyenchon.com] | ☐ | TruyenChon
+
+| link:http://truyentranhtuan.com[truyentranhtuan.com] | ☐ | TruyenTranhTuan
+
+| link:http://www.tsumino.com[www.tsumino.com] | ☐ | Tsumino
+
+| link:http://turkcraft.com[turkcraft.com] | ☐ | Turkcraft
+
+| link:http://www.twistedhelscans.com[www.twistedhelscans.com] | ☐ | TwistedHelScans
+
+| link:http://twistedhelscans.com[twistedhelscans.com] | TwistedHelScans | ✗
+
+| link:http://unionmangas.site[unionmangas.site] | ☐ | UnionMangas
+
+| link:https://unionmangas.top[unionmangas.top] | UnionMangas | ✗
+
+| link:http://www.universoyuri.com[www.universoyuri.com] | ☐ | CoYuHi
+
+| link:https://valhallascans.com[valhallascans.com] | Valhalla Scans | ✗
+
+| link:https://vueserion.ciayo.com/3.1[vueserion.ciayo.com] | CIAYO-EN | ✗
+
+| link:https://web-ace.jp/youngaceup[web-ace.jp] | ☐ | YoungAceUp
+
+| link:http://webcomicgamma.takeshobo.co.jp[webcomicgamma.takeshobo.co.jp] | WebComicGamma | ✗
+
+| link:http://www.webcomicsapp.com[www.webcomicsapp.com] | WebComicsApp | ✗
+
+| link:https://www.webtoons.com/[www.webtoons.com] | ☐ | WebToons
+
+| link:https://www.webtoons.com[www.webtoons.com] | Line Webtoon (Indonesian) | ✗
+
+| link:http://webtoontr.com[webtoontr.com] | ☐ | WebtoonTr
+
+| link:https://westmanga.info[westmanga.info] | WestManga | WestManga
+
+| link:https://whimsubs.xyz[whimsubs.xyz] | WhimSubs | ✗
+
+| link:https://whitecloudpavilion.com[whitecloudpavilion.com] | White Cloud Pavilion | WhiteCloudPavilion
+
+| link:https://www.wiemanga.com[www.wiemanga.com] | WieManga | WieManga
+
+| link:https://wowescans.net[wowescans.net] | Wowe Scans | WoweScans
+
+| link:http://xanime-seduccion.com[xanime-seduccion.com] | XAnimeSeduccion | XAnimeSeduccion
+
+| link:http://yaoichan.me[yaoichan.me] | ☐ | YaoiChanRU
+
+| link:http://yaoislife.shounen-ai.net[yaoislife.shounen-ai.net] | YaoiIsLife | YaoiIsLife
+
+| link:https://yesmangasbr.com[yesmangasbr.com] | YesMangasBR | ✗
+
+| link:https://youbamanga.net[youbamanga.net] | YouBa Manga (2019) | ✗
+
+| link:https://www.youbamangablog.ga[www.youbamangablog.ga] | YouBa Manga | ✗
+
+| link:http://www.yuri-ism.net[www.yuri-ism.net] | YuriISM | ✗
+
+| link:https://www.yuri-ism.net[www.yuri-ism.net] | ☐ | Yuri-ism
+
+| link:https://zeroscans.com[zeroscans.com] | ZeroScans | ZeroScans
+
+| link:https://zinmanga.com[zinmanga.com] | Zin Manga | ✗
+
+|===

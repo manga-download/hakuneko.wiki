@@ -21,17 +21,22 @@ result.sort((a, b) => {
     return a < b ? -1 : 1;
 });
 
-let html = '<table border="1"><tr><th>Website</th><th>FMD</th><th>HakuNeko</th></tr>';
-
-html += result.map(entry => {
-    let row = '<tr>';
-    row += `<td><a href="${entry.website}" target="_blank">${new URL(entry.website).hostname}</a></td>`;
-    row += `<td>${entry.fmd || '-'}</td>`;
-    row += `<td>${entry.hakuneko || '-'}</td>`;
-    row += '</tr>';
+let html = ['= Website Support (Comparison)'];
+html.push('');
+html.push('Generated: ' + (new Date()).toISOString());
+html.push('');
+html.push('[cols="1,1,1", options="header"]');
+html.push('|===');
+html.push('| Website | HakuNeko | FMD');
+html.push('');
+html = html.concat(result.map(entry => {
+    let row = '';
+    row += `| link:${entry.website}[${new URL(entry.website).hostname}]`;
+    row += ` | ${entry.hakuneko || '☐'}`;
+    row += ` | ${entry.fmd || '✗'}`;
+    row += '\n';
     return row;
-}).join('\n');
+}));
+html.push('|===');
 
-html += '</table>';
-
-fs.writeFileSync('./comparison.html', html);
+fs.writeFileSync('../Comparison.asciidoc', html.join('\n'));

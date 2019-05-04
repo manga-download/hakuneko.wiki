@@ -15,3 +15,4 @@
 ** link:Quick-Reference#reader[Reader]
 * link:FAQ[FAQ]
 * link:Troubleshooting[Troubleshooting]
+* link:Comparison[Supported Websites (Comparison)]
