@@ -1,665 +1,679 @@
 = Website Support (Comparison)
 
-Generated: 2019-05-05T11:52:19.081Z
+Generated: 2019-05-05T12:53:03.770Z
+
+== Summary
+
+image:assets/logo-hakuneko.png[HakuNeko] HakuNeko::
+[%hardbreaks]
+Overall: **235**
+Exclusive: **68** (not supported in FMD)
+
+image:assets/logo-fmd.png[FMD] FMD::
+[%hardbreaks]
+Overall: **260**
+Exclusive: **93** (not supported in HakuNeko)
+
+== Details
 
 [cols="1,1,1", options="header"]
 |===
 | Website | HakuNeko | FMD
 
-| link:http://www.3asq.info[www.3asq.info] | 3asq (مانجا العاشق) - Archive | 3asq
+| image:https://img.shields.io/website/http/www.3asq.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.3asq.info[link="http://www.3asq.info"] | 3asq (مانجا العاشق) - Archive | 3asq
 
-| link:http://3asq.org[3asq.org] | 3asq (مانجا العاشق) | ✗
+| image:https://img.shields.io/website/http/3asq.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=3asq.org[link="http://3asq.org"] | 3asq (مانجا العاشق) | 
 
-| link:https://www.8muses.com[www.8muses.com] | 8muses | 8Muses
+| image:https://img.shields.io/website/https/www.8muses.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.8muses.com[link="https://www.8muses.com"] | 8muses | 8Muses
 
-| link:https://9anime.live[9anime.live] | 9ANIME | ✗
+| image:https://img.shields.io/website/https/9anime.live.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9anime.live[link="https://9anime.live"] | 9ANIME | 
 
-| link:https://9hentai.com[9hentai.com] | ☐ | 9hentai
+| image:https://img.shields.io/website/https/9hentai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9hentai.com[link="https://9hentai.com"] |  | 9hentai
 
-| link:https://ac.qq.com[ac.qq.com] | Tencent (Comic) | AcQQCom
+| image:https://img.shields.io/website/https/ac.qq.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ac.qq.com[link="https://ac.qq.com"] | Tencent (Comic) | AcQQCom
 
-| link:https://adulto.seinagi.org[adulto.seinagi.org] | SeinagiAdultoFansub | SeinagiAdultoFansub
+| image:https://img.shields.io/website/https/adulto.seinagi.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=adulto.seinagi.org[link="https://adulto.seinagi.org"] | SeinagiAdultoFansub | SeinagiAdultoFansub
 
-| link:http://allhentai.ru[allhentai.ru] | ☐ | AllHentai
+| image:https://img.shields.io/website/http/allhentai.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=allhentai.ru[link="http://allhentai.ru"] |  | AllHentai
 
-| link:http://www.animextremist.com[www.animextremist.com] | AnimeXtremist | AnimExtremist
+| image:https://img.shields.io/website/http/www.animextremist.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.animextremist.com[link="http://www.animextremist.com"] | AnimeXtremist | AnimExtremist
 
-| link:http://antisensescans.com[antisensescans.com] | AntisenseScans | AntisenseScans
+| image:https://img.shields.io/website/http/antisensescans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=antisensescans.com[link="http://antisensescans.com"] | AntisenseScans | AntisenseScans
 
-| link:https://api.mangarockhd.com[api.mangarockhd.com] | MangaRock | MangaRock
+| image:https://img.shields.io/website/https/api.mangarockhd.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=api.mangarockhd.com[link="https://api.mangarockhd.com"] | MangaRock | MangaRock
 
-| link:https://api.ravens-scans.com[api.ravens-scans.com] | RavensScans (English), RavensScans (Spanish) | RavensScans
+| image:https://img.shields.io/website/https/api.ravens-scans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=api.ravens-scans.com[link="https://api.ravens-scans.com"] | RavensScans (English), RavensScans (Spanish) | RavensScans
 
-| link:https://asmhentai.com[asmhentai.com] | ☐ | AsmHentai
+| image:https://img.shields.io/website/https/asmhentai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=asmhentai.com[link="https://asmhentai.com"] |  | AsmHentai
 
-| link:http://atelierdunoir.org[atelierdunoir.org] | AtelierDuNoir | AtelierDuNoir
+| image:https://img.shields.io/website/http/atelierdunoir.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=atelierdunoir.org[link="http://atelierdunoir.org"] | AtelierDuNoir | AtelierDuNoir
 
-| link:http://www.authrone.com[www.authrone.com] | ☐ | Authrone
+| image:https://img.shields.io/website/http/www.authrone.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.authrone.com[link="http://www.authrone.com"] |  | Authrone
 
-| link:https://bacamanga.co[bacamanga.co] | BacaManga | BacaManga
+| image:https://img.shields.io/website/https/bacamanga.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bacamanga.co[link="https://bacamanga.co"] | BacaManga | BacaManga
 
-| link:https://bato.to[bato.to] | Batoto (by MangaWindow) | Batoto
+| image:https://img.shields.io/website/https/bato.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bato.to[link="https://bato.to"] | Batoto (by MangaWindow) | Batoto
 
-| link:http://biamam.com[biamam.com] | Biamam Scans | ✗
+| image:https://img.shields.io/website/http/biamam.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=biamam.com[link="http://biamam.com"] | Biamam Scans | 
 
-| link:http://blogtruyen.com[blogtruyen.com] | ☐ | BlogTruyen
+| image:https://img.shields.io/website/http/blogtruyen.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=blogtruyen.com[link="http://blogtruyen.com"] |  | BlogTruyen
 
-| link:http://bns.shounen-ai.net[bns.shounen-ai.net] | BunnysScans | BunnysScans
+| image:https://img.shields.io/website/http/bns.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bns.shounen-ai.net[link="http://bns.shounen-ai.net"] | BunnysScans | BunnysScans
 
-| link:https://www.boredomsociety.xyz[www.boredomsociety.xyz] | BoredomSociety | BoredomSociety
+| image:https://img.shields.io/website/https/www.boredomsociety.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.boredomsociety.xyz[link="https://www.boredomsociety.xyz"] | BoredomSociety | BoredomSociety
 
-| link:http://br.ninemanga.com[br.ninemanga.com] | NineMangaBR | NineMangaBR
+| image:https://img.shields.io/website/http/br.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=br.ninemanga.com[link="http://br.ninemanga.com"] | NineMangaBR | NineMangaBR
 
-| link:http://cdmnet.com.br[cdmnet.com.br] | ☐ | CentralDeMangas
+| image:https://img.shields.io/website/http/cdmnet.com.br.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=cdmnet.com.br[link="http://cdmnet.com.br"] |  | CentralDeMangas
 
-| link:http://cm-scans.shounen-ai.net[cm-scans.shounen-ai.net] | CanisMajorScans | CanisMajorScans
+| image:https://img.shields.io/website/http/cm-scans.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=cm-scans.shounen-ai.net[link="http://cm-scans.shounen-ai.net"] | CanisMajorScans | CanisMajorScans
 
-| link:http://www.cmreader.info[www.cmreader.info] | ChibiManga | ChibiManga
+| image:https://img.shields.io/website/http/www.cmreader.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.cmreader.info[link="http://www.cmreader.info"] | ChibiManga | ChibiManga
 
-| link:https://comic-days.com[comic-days.com] | コミックDAYS (Comic Days) | ✗
+| image:https://img.shields.io/website/https/comic-days.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comic-days.com[link="https://comic-days.com"] | コミックDAYS (Comic Days) | 
 
-| link:https://comic.webnewtype.com[comic.webnewtype.com] | ☐ | NewType
+| image:https://img.shields.io/website/https/comic.webnewtype.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comic.webnewtype.com[link="https://comic.webnewtype.com"] |  | NewType
 
-| link:https://comicborder.com[comicborder.com] | コミックボーダー (ComicBorder) | ✗
+| image:https://img.shields.io/website/https/comicborder.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comicborder.com[link="https://comicborder.com"] | コミックボーダー (ComicBorder) | 
 
-| link:http://www.comicextra.com[www.comicextra.com] | ☐ | ComicExtra
+| image:https://img.shields.io/website/http/www.comicextra.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.comicextra.com[link="http://www.comicextra.com"] |  | ComicExtra
 
-| link:http://www.comico.co.id[www.comico.co.id] | ☐ | ComicoCoID
+| image:https://img.shields.io/website/http/www.comico.co.id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.comico.co.id[link="http://www.comico.co.id"] |  | ComicoCoID
 
-| link:http://www.comico.jp[www.comico.jp] | ☐ | Comico
+| image:https://img.shields.io/website/http/www.comico.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.comico.jp[link="http://www.comico.jp"] |  | Comico
 
-| link:https://comicpunch.net[comicpunch.net] | ComicPunch | ✗
+| image:https://img.shields.io/website/https/comicpunch.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comicpunch.net[link="https://comicpunch.net"] | ComicPunch | 
 
-| link:http://comicvn.net[comicvn.net] | ☐ | ComicVn
+| image:https://img.shields.io/website/http/comicvn.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comicvn.net[link="http://comicvn.net"] |  | ComicVn
 
-| link:https://www.crunchyroll.com[www.crunchyroll.com] | CrunchyManga (Premium*) | ✗
+| image:https://img.shields.io/website/https/www.crunchyroll.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.crunchyroll.com[link="https://www.crunchyroll.com"] | CrunchyManga (Premium*) | 
 
-| link:https://darkskyprojects.org[darkskyprojects.org] | DarkSky Projects | DarkSkyScan, DarkskyProjects
+| image:https://img.shields.io/website/https/darkskyprojects.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=darkskyprojects.org[link="https://darkskyprojects.org"] | DarkSky Projects | DarkSkyScan, DarkskyProjects
 
-| link:http://de.ninemanga.com[de.ninemanga.com] | NineMangaDE | NineMangaDE
+| image:https://img.shields.io/website/http/de.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=de.ninemanga.com[link="http://de.ninemanga.com"] | NineMangaDE | NineMangaDE
 
-| link:https://desu.me[desu.me] | ☐ | DesuMe
+| image:https://img.shields.io/website/https/desu.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=desu.me[link="https://desu.me"] |  | DesuMe
 
-| link:https://dgtread.com[dgtread.com] | DigitalTeam | DigitalTeam
+| image:https://img.shields.io/website/https/dgtread.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=dgtread.com[link="https://dgtread.com"] | DigitalTeam | DigitalTeam
 
-| link:https://doujins.com[doujins.com] | ☐ | DoujinsCom
+| image:https://img.shields.io/website/https/doujins.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=doujins.com[link="https://doujins.com"] |  | DoujinsCom
 
-| link:https://dynasty-scans.com[dynasty-scans.com] | DynastyScans | DynastyScans
+| image:https://img.shields.io/website/https/dynasty-scans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=dynasty-scans.com[link="https://dynasty-scans.com"] | DynastyScans | DynastyScans
 
-| link:https://e-hentai.org[e-hentai.org] | ☐ | E-Hentai
+| image:https://img.shields.io/website/https/e-hentai.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=e-hentai.org[link="https://e-hentai.org"] |  | E-Hentai
 
-| link:http://en.ninemanga.com[en.ninemanga.com] | NineMangaEN | NineManga
+| image:https://img.shields.io/website/http/en.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=en.ninemanga.com[link="http://en.ninemanga.com"] | NineMangaEN | NineManga
 
-| link:http://es.ninemanga.com[es.ninemanga.com] | NineMangaES | NineMangaES
+| image:https://img.shields.io/website/http/es.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=es.ninemanga.com[link="http://es.ninemanga.com"] | NineMangaES | NineMangaES
 
-| link:http://exhentai.org[exhentai.org] | ☐ | ExHentai
+| image:https://img.shields.io/website/http/exhentai.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=exhentai.org[link="http://exhentai.org"] |  | ExHentai
 
-| link:http://www.eyeonmanga.com[www.eyeonmanga.com] | ☐ | EyeOnManga
+| image:https://img.shields.io/website/http/www.eyeonmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.eyeonmanga.com[link="http://www.eyeonmanga.com"] |  | EyeOnManga
 
-| link:https://fanfox.net[fanfox.net] | MangaFox | MangaFox
+| image:https://img.shields.io/website/https/fanfox.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=fanfox.net[link="https://fanfox.net"] | MangaFox | MangaFox
 
-| link:http://fujoshibitches.shounen-ai.net[fujoshibitches.shounen-ai.net] | FujoshiBitches | FujoshiBitches
+| image:https://img.shields.io/website/http/fujoshibitches.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=fujoshibitches.shounen-ai.net[link="http://fujoshibitches.shounen-ai.net"] | FujoshiBitches | FujoshiBitches
 
-| link:http://www.funmanga.com[www.funmanga.com] | ☐ | FunManga
+| image:https://img.shields.io/website/http/www.funmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.funmanga.com[link="http://www.funmanga.com"] |  | FunManga
 
-| link:http://gammaplus.takeshobo.co.jp[gammaplus.takeshobo.co.jp] | GammaPlus | ✗
+| image:https://img.shields.io/website/http/gammaplus.takeshobo.co.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=gammaplus.takeshobo.co.jp[link="http://gammaplus.takeshobo.co.jp"] | GammaPlus | 
 
-| link:https://www.ganganonline.com[www.ganganonline.com] | ガンガンONLINE (Gangan Online) | ✗
+| image:https://img.shields.io/website/https/www.ganganonline.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.ganganonline.com[link="https://www.ganganonline.com"] | ガンガンONLINE (Gangan Online) | 
 
-| link:https://gmanga.me[gmanga.me] | GManga | GManga
+| image:https://img.shields.io/website/https/gmanga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=gmanga.me[link="https://gmanga.me"] | GManga | GManga
 
-| link:https://godsrealmscan.com[godsrealmscan.com] | God's Realm Scan | GodsRealmScan
+| image:https://img.shields.io/website/https/godsrealmscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=godsrealmscan.com[link="https://godsrealmscan.com"] | God's Realm Scan | GodsRealmScan
 
-| link:https://goldenmangas.site[goldenmangas.site] | GoldenMangas | ✗
+| image:https://img.shields.io/website/https/goldenmangas.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=goldenmangas.site[link="https://goldenmangas.site"] | GoldenMangas | 
 
-| link:http://www.goodmanga.net[www.goodmanga.net] | ☐ | GoodManga
+| image:https://img.shields.io/website/http/www.goodmanga.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.goodmanga.net[link="http://www.goodmanga.net"] |  | GoodManga
 
-| link:https://hamtruyen.com[hamtruyen.com] | ☐ | HamTruyen
+| image:https://img.shields.io/website/https/hamtruyen.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hamtruyen.com[link="https://hamtruyen.com"] |  | HamTruyen
 
-| link:https://happyteascans.com[happyteascans.com] | Happy Tea Scans | ✗
+| image:https://img.shields.io/website/https/happyteascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=happyteascans.com[link="https://happyteascans.com"] | Happy Tea Scans | 
 
-| link:https://www.hatigarmscans.net[www.hatigarmscans.net] | Hatigarm Scans | HatigarmScans
+| image:https://img.shields.io/website/https/www.hatigarmscans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.hatigarmscans.net[link="https://www.hatigarmscans.net"] | Hatigarm Scans | HatigarmScans
 
-| link:http://heavenmanga.vip[heavenmanga.vip] | HeavenManga | HeavenManga
+| image:https://img.shields.io/website/http/heavenmanga.vip.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=heavenmanga.vip[link="http://heavenmanga.vip"] | HeavenManga | HeavenManga
 
-| link:https://helveticascans.com[helveticascans.com] | HelveticaScans | HelveticaScans
+| image:https://img.shields.io/website/https/helveticascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=helveticascans.com[link="https://helveticascans.com"] | HelveticaScans | HelveticaScans
 
-| link:http://henchan.me[henchan.me] | ☐ | HentaiChanRU
+| image:https://img.shields.io/website/http/henchan.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=henchan.me[link="http://henchan.me"] |  | HentaiChanRU
 
-| link:https://hentai.cafe[hentai.cafe] | ☐ | HentaiCafe
+| image:https://img.shields.io/website/https/hentai.cafe.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentai.cafe[link="https://hentai.cafe"] |  | HentaiCafe
 
-| link:https://hentai2read.com[hentai2read.com] | Hentai2R | Hentai2Read
+| image:https://img.shields.io/website/https/hentai2read.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentai2read.com[link="https://hentai2read.com"] | Hentai2R | Hentai2Read
 
-| link:https://hentaifox.com[hentaifox.com] | ☐ | HentaiFox
+| image:https://img.shields.io/website/https/hentaifox.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentaifox.com[link="https://hentaifox.com"] |  | HentaiFox
 
-| link:https://hentaihere.com[hentaihere.com] | ☐ | HentaiHere
+| image:https://img.shields.io/website/https/hentaihere.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentaihere.com[link="https://hentaihere.com"] |  | HentaiHere
 
-| link:https://hentainexus.com[hentainexus.com] | HentaiNexus | ✗
+| image:https://img.shields.io/website/https/hentainexus.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentainexus.com[link="https://hentainexus.com"] | HentaiNexus | 
 
-| link:http://hentairead.com[hentairead.com] | ☐ | HentaiRead
+| image:https://img.shields.io/website/http/hentairead.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hentairead.com[link="http://hentairead.com"] |  | HentaiRead
 
-| link:https://hitomi.la[hitomi.la] | Hitomi | HitomiLa
+| image:https://img.shields.io/website/https/hitomi.la.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hitomi.la[link="https://hitomi.la"] | Hitomi | HitomiLa
 
-| link:http://hocvientruyentranh.com[hocvientruyentranh.com] | ☐ | AcademyVN
+| image:https://img.shields.io/website/http/hocvientruyentranh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hocvientruyentranh.com[link="http://hocvientruyentranh.com"] |  | AcademyVN
 
-| link:https://hoducomics.com[hoducomics.com] | ☐ | HoduComics
+| image:https://img.shields.io/website/https/hoducomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hoducomics.com[link="https://hoducomics.com"] |  | HoduComics
 
-| link:http://holymanga.ca[holymanga.ca] | HolyManga | HolyManga
+| image:https://img.shields.io/website/http/holymanga.ca.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=holymanga.ca[link="http://holymanga.ca"] | HolyManga | HolyManga
 
-| link:http://hoshiscans.shounen-ai.net[hoshiscans.shounen-ai.net] | HoshikuzuuScans | HoshikuzuuScans
+| image:https://img.shields.io/website/http/hoshiscans.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hoshiscans.shounen-ai.net[link="http://hoshiscans.shounen-ai.net"] | HoshikuzuuScans | HoshikuzuuScans
 
-| link:http://hotchocolatescans.com[hotchocolatescans.com] | HotChocolateScans | HotChocolateScans
+| image:https://img.shields.io/website/http/hotchocolatescans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hotchocolatescans.com[link="http://hotchocolatescans.com"] | HotChocolateScans | HotChocolateScans
 
-| link:https://imgur.com[imgur.com] | ☐ | Imgur
+| image:https://img.shields.io/website/https/imgur.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=imgur.com[link="https://imgur.com"] |  | Imgur
 
-| link:https://inmanga.com[inmanga.com] | ☐ | InManga
+| image:https://img.shields.io/website/https/inmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=inmanga.com[link="https://inmanga.com"] |  | InManga
 
-| link:http://isekairaw.com[isekairaw.com] | IsekaiRaw | IsekaiRaw
+| image:https://img.shields.io/website/http/isekairaw.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekairaw.com[link="http://isekairaw.com"] | IsekaiRaw | IsekaiRaw
 
-| link:http://isekaiscan.com[isekaiscan.com] | IsekaiScan | IsekaiScan
+| image:https://img.shields.io/website/http/isekaiscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekaiscan.com[link="http://isekaiscan.com"] | IsekaiScan | IsekaiScan
 
-| link:http://it.ninemanga.com[it.ninemanga.com] | NineMangaIT | NineMangaIT
+| image:https://img.shields.io/website/http/it.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=it.ninemanga.com[link="http://it.ninemanga.com"] | NineMangaIT | NineMangaIT
 
-| link:https://itascan.info[itascan.info] | itaScan | ✗
+| image:https://img.shields.io/website/https/itascan.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=itascan.info[link="https://itascan.info"] | itaScan | 
 
-| link:https://jaiminisbox.com[jaiminisbox.com] | JaiminisBox | Jaiminisbox
+| image:https://img.shields.io/website/https/jaiminisbox.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=jaiminisbox.com[link="https://jaiminisbox.com"] | JaiminisBox | Jaiminisbox
 
-| link:https://www.japscan.to[www.japscan.to] | JapScan | Japscan
+| image:https://img.shields.io/website/https/www.japscan.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.japscan.to[link="https://www.japscan.to"] | JapScan | Japscan
 
-| link:https://kazemanga.xyz[kazemanga.xyz] | KazeManga | KazeManga
+| image:https://img.shields.io/website/https/kazemanga.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kazemanga.xyz[link="https://kazemanga.xyz"] | KazeManga | KazeManga
 
-| link:https://kiryuu.co[kiryuu.co] | Kiryuu | Kiryuu
+| image:https://img.shields.io/website/https/kiryuu.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kiryuu.co[link="https://kiryuu.co"] | Kiryuu | Kiryuu
 
-| link:https://kissanime.ru[kissanime.ru] | KissAnime | ✗
+| image:https://img.shields.io/website/https/kissanime.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kissanime.ru[link="https://kissanime.ru"] | KissAnime | 
 
-| link:https://kissdoujin.com[kissdoujin.com] | ☐ | KissDoujin
+| image:https://img.shields.io/website/https/kissdoujin.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kissdoujin.com[link="https://kissdoujin.com"] |  | KissDoujin
 
-| link:https://kissmanga.com[kissmanga.com] | KissManga | KissManga
+| image:https://img.shields.io/website/https/kissmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kissmanga.com[link="https://kissmanga.com"] | KissManga | KissManga
 
-| link:https://klikmanga.com[klikmanga.com] | KlikManga | ✗
+| image:https://img.shields.io/website/https/klikmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=klikmanga.com[link="https://klikmanga.com"] | KlikManga | 
 
-| link:https://kobato.hologfx.com[kobato.hologfx.com] | DokiFansubs | DokiFansubs
+| image:https://img.shields.io/website/https/kobato.hologfx.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kobato.hologfx.com[link="https://kobato.hologfx.com"] | DokiFansubs | DokiFansubs
 
-| link:https://komikcast.com[komikcast.com] | KomikCast | KomikCast
+| image:https://img.shields.io/website/https/komikcast.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikcast.com[link="https://komikcast.com"] | KomikCast | KomikCast
 
-| link:https://komikgo.com[komikgo.com] | KomikGo | KomikGo
+| image:https://img.shields.io/website/https/komikgo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikgo.com[link="https://komikgo.com"] | KomikGo | KomikGo
 
-| link:https://www.komikgue.com[www.komikgue.com] | KomikGue | KomikGue
+| image:https://img.shields.io/website/https/www.komikgue.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikgue.com[link="https://www.komikgue.com"] | KomikGue | KomikGue
 
-| link:https://www.komikid.com[www.komikid.com] | Komikid | Komikid
+| image:https://img.shields.io/website/https/www.komikid.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikid.com[link="https://www.komikid.com"] | Komikid | Komikid
 
-| link:https://komikindo.co[komikindo.co] | KomikIndo | KomikIndo
+| image:https://img.shields.io/website/https/komikindo.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikindo.co[link="https://komikindo.co"] | KomikIndo | KomikIndo
 
-| link:https://www.komikindo.web.id[www.komikindo.web.id] | KomikIndoWeb | KomikIndoWebId
+| image:https://img.shields.io/website/https/www.komikindo.web.id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikindo.web.id[link="https://www.komikindo.web.id"] | KomikIndoWeb | KomikIndoWebId
 
-| link:https://komikmanga.com[komikmanga.com] | KomikManga | KomikManga
+| image:https://img.shields.io/website/https/komikmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikmanga.com[link="https://komikmanga.com"] | KomikManga | KomikManga
 
-| link:https://komikotaku.net[komikotaku.net] | KomikOtaku | ✗
+| image:https://img.shields.io/website/https/komikotaku.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikotaku.net[link="https://komikotaku.net"] | KomikOtaku | 
 
-| link:https://www.komikstation.com[www.komikstation.com] | KomikStation | KomikStation
+| image:https://img.shields.io/website/https/www.komikstation.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikstation.com[link="https://www.komikstation.com"] | KomikStation | KomikStation
 
-| link:https://komiku.co[komiku.co] | Komiku | Komiku
+| image:https://img.shields.io/website/https/komiku.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komiku.co[link="https://komiku.co"] | Komiku | Komiku
 
-| link:https://www.komikzone.com[www.komikzone.com] | KomikZone | ✗
+| image:https://img.shields.io/website/https/www.komikzone.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikzone.com[link="https://www.komikzone.com"] | KomikZone | 
 
-| link:http://www.kumanga.com[www.kumanga.com] | KuManga | KuManga
+| image:https://img.shields.io/website/http/www.kumanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.kumanga.com[link="http://www.kumanga.com"] | KuManga | KuManga
 
-| link:https://kuragebunch.com[kuragebunch.com] | くらげバンチ (KurageBunch) | ✗
+| image:https://img.shields.io/website/https/kuragebunch.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kuragebunch.com[link="https://kuragebunch.com"] | くらげバンチ (KurageBunch) | 
 
-| link:https://kyuroku.com[kyuroku.com] | Kyuroku | Kyuroku
+| image:https://img.shields.io/website/https/kyuroku.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kyuroku.com[link="https://kyuroku.com"] | Kyuroku | Kyuroku
 
-| link:http://lector.dangolinenofansub.com[lector.dangolinenofansub.com] | DangolineNoFansub | ✗
+| image:https://img.shields.io/website/http/lector.dangolinenofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lector.dangolinenofansub.com[link="http://lector.dangolinenofansub.com"] | DangolineNoFansub | 
 
-| link:http://lector.kirishimafansub.net[lector.kirishimafansub.net] | KirishimaFansub | KirishimaFansub
+| image:https://img.shields.io/website/http/lector.kirishimafansub.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lector.kirishimafansub.net[link="http://lector.kirishimafansub.net"] | KirishimaFansub | KirishimaFansub
 
-| link:http://lector.patyscans.com[lector.patyscans.com] | PatyScans | PatyScans
+| image:https://img.shields.io/website/http/lector.patyscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lector.patyscans.com[link="http://lector.patyscans.com"] | PatyScans | PatyScans
 
-| link:http://lector.ytnofan.com[lector.ytnofan.com] | YamiTenshiNoFansub | ✗
+| image:https://img.shields.io/website/http/lector.ytnofan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lector.ytnofan.com[link="http://lector.ytnofan.com"] | YamiTenshiNoFansub | 
 
-| link:https://leitor.net[leitor.net] | ☐ | LeitorNet
+| image:https://img.shields.io/website/https/leitor.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leitor.net[link="https://leitor.net"] |  | LeitorNet
 
-| link:http://lelscanv.com[lelscanv.com] | LELScan | ✗
+| image:https://img.shields.io/website/http/lelscanv.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lelscanv.com[link="http://lelscanv.com"] | LELScan | 
 
-| link:https://leomanga.xyz[leomanga.xyz] | LeoManga | LeoManga
+| image:https://img.shields.io/website/https/leomanga.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leomanga.xyz[link="https://leomanga.xyz"] | LeoManga | LeoManga
 
-| link:https://leviatanscans.com[leviatanscans.com] | LeviatanScans | LeviatanScans
+| image:https://img.shields.io/website/https/leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leviatanscans.com[link="https://leviatanscans.com"] | LeviatanScans | LeviatanScans
 
-| link:https://www.lezhin.com/ja[www.lezhin.com] | Lezhin (japanese) | ✗
+| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
 
-| link:https://www.lezhin.com/ko[www.lezhin.com] | Lezhin (korean) | ✗
+| image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
 
-| link:https://www.lezhin.com/en[www.lezhin.com] | Lezhin (english) | ✗
+| image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/en"] | Lezhin (english) | 
 
-| link:https://lhscan.net[lhscan.net] | RawLH | ✗
+| image:https://img.shields.io/website/https/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="https://lhscan.net"] | RawLH | 
 
-| link:http://lhscan.net[lhscan.net] | LHScan | Lhscans
+| image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="http://lhscan.net"] | LHScan | Lhscans
 
-| link:https://lhtranslation.net[lhtranslation.net] | LHTranslation | LHTranslation
+| image:https://img.shields.io/website/https/lhtranslation.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhtranslation.net[link="https://lhtranslation.net"] | LHTranslation | LHTranslation
 
-| link:https://lolivault.net[lolivault.net] | LoliVault | LoliVault
+| image:https://img.shields.io/website/https/lolivault.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lolivault.net[link="https://lolivault.net"] | LoliVault | LoliVault
 
-| link:https://luscious.net[luscious.net] | ☐ | Luscious
+| image:https://img.shields.io/website/https/luscious.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=luscious.net[link="https://luscious.net"] |  | Luscious
 
-| link:https://www.manga-lel.com[www.manga-lel.com] | Manga-LEL | ✗
+| image:https://img.shields.io/website/https/www.manga-lel.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manga-lel.com[link="https://www.manga-lel.com"] | Manga-LEL | 
 
-| link:https://manga-online.biz[manga-online.biz] | ☐ | MangaOnlineBiz
+| image:https://img.shields.io/website/https/manga-online.biz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga-online.biz[link="https://manga-online.biz"] |  | MangaOnlineBiz
 
-| link:http://manga-room.com[manga-room.com] | ☐ | MangaRoom
+| image:https://img.shields.io/website/http/manga-room.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga-room.com[link="http://manga-room.com"] |  | MangaRoom
 
-| link:https://manga-tr.com[manga-tr.com] | Manga-TR | Manga-Tr
+| image:https://img.shields.io/website/https/manga-tr.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga-tr.com[link="https://manga-tr.com"] | Manga-TR | Manga-Tr
 
-| link:https://manga-tube.me[manga-tube.me] | MangaTube | MangaTube
+| image:https://img.shields.io/website/https/manga-tube.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga-tube.me[link="https://manga-tube.me"] | MangaTube | MangaTube
 
-| link:http://manga-v2.mangavadisi.org[manga-v2.mangavadisi.org] | ☐ | MangaVadisi
+| image:https://img.shields.io/website/http/manga-v2.mangavadisi.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga-v2.mangavadisi.org[link="http://manga-v2.mangavadisi.org"] |  | MangaVadisi
 
-| link:https://www.manga.ae[www.manga.ae] | مانجا العرب (Manga Al-arab) | MangaAe
+| image:https://img.shields.io/website/https/www.manga.ae.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manga.ae[link="https://www.manga.ae"] | مانجا العرب (Manga Al-arab) | MangaAe
 
-| link:http://manga.animefrontline.com[manga.animefrontline.com] | HoshiNoFansub | HoshinoFansub
+| image:https://img.shields.io/website/http/manga.animefrontline.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga.animefrontline.com[link="http://manga.animefrontline.com"] | HoshiNoFansub | HoshinoFansub
 
-| link:https://manga.fascans.com[manga.fascans.com] | FallenAngelsScans | FallenAngelsScans
+| image:https://img.shields.io/website/https/manga.fascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga.fascans.com[link="https://manga.fascans.com"] | FallenAngelsScans | FallenAngelsScans
 
-| link:https://manga.madokami.al[manga.madokami.al] | ☐ | Madokami
+| image:https://img.shields.io/website/https/manga.madokami.al.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga.madokami.al[link="https://manga.madokami.al"] |  | Madokami
 
-| link:http://manga.mexat.com[manga.mexat.com] | ☐ | Mexat
+| image:https://img.shields.io/website/http/manga.mexat.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manga.mexat.com[link="http://manga.mexat.com"] |  | Mexat
 
-| link:http://www.manga99.com[www.manga99.com] | ☐ | Manga99
+| image:https://img.shields.io/website/http/www.manga99.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manga99.com[link="http://www.manga99.com"] |  | Manga99
 
-| link:https://mangaarab.com[mangaarab.com] | مانجا العرب (M ARAB) | ✗
+| image:https://img.shields.io/website/https/mangaarab.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaarab.com[link="https://mangaarab.com"] | مانجا العرب (M ARAB) | 
 
-| link:https://mangabat.com[mangabat.com] | MangaBat | ✗
+| image:https://img.shields.io/website/https/mangabat.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangabat.com[link="https://mangabat.com"] | MangaBat | 
 
-| link:http://www.mangacanblog.com[www.mangacanblog.com] | MangaCan Blog | Mangacan
+| image:https://img.shields.io/website/http/www.mangacanblog.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangacanblog.com[link="http://www.mangacanblog.com"] | MangaCan Blog | Mangacan
 
-| link:https://mangachan.me[mangachan.me] | Манга-тян (Manga-chan) | MangaChanRU
+| image:https://img.shields.io/website/https/mangachan.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangachan.me[link="https://mangachan.me"] | Манга-тян (Manga-chan) | MangaChanRU
 
-| link:http://www.mangadeep.com[www.mangadeep.com] | ☐ | MangaDeep
+| image:https://img.shields.io/website/http/www.mangadeep.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangadeep.com[link="http://www.mangadeep.com"] |  | MangaDeep
 
-| link:http://www.mangadenizi.com[www.mangadenizi.com] | ☐ | MangaDenizi
+| image:https://img.shields.io/website/http/www.mangadenizi.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangadenizi.com[link="http://www.mangadenizi.com"] |  | MangaDenizi
 
-| link:https://mangadex.org[mangadex.org] | MangaDex | MangaDex
+| image:https://img.shields.io/website/https/mangadex.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangadex.org[link="https://mangadex.org"] | MangaDex | MangaDex
 
-| link:http://mangadoor.com[mangadoor.com] | MangaDoor | MangaDoor
+| image:https://img.shields.io/website/http/mangadoor.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangadoor.com[link="http://mangadoor.com"] | MangaDoor | MangaDoor
 
-| link:https://www.mangaeden.com[www.mangaeden.com] | MangaEdenEN, MangaEdenIT | MangaEden, MangaEden_IT
+| image:https://img.shields.io/website/https/www.mangaeden.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangaeden.com[link="https://www.mangaeden.com"] | MangaEdenEN, MangaEdenIT | MangaEden, MangaEden_IT
 
-| link:https://mangaforall.com[mangaforall.com] | ☐ | Mangaf
+| image:https://img.shields.io/website/https/mangaforall.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaforall.com[link="https://mangaforall.com"] |  | Mangaf
 
-| link:https://mangafox.fun[mangafox.fun] | ☐ | MangaFoxFun
+| image:https://img.shields.io/website/https/mangafox.fun.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangafox.fun[link="https://mangafox.fun"] |  | MangaFoxFun
 
-| link:http://www.mangafreak.net[www.mangafreak.net] | ☐ | MangaFreak
+| image:https://img.shields.io/website/http/www.mangafreak.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangafreak.net[link="http://www.mangafreak.net"] |  | MangaFreak
 
-| link:http://www.mangago.me[www.mangago.me] | MangaGo | ✗
+| image:https://img.shields.io/website/http/www.mangago.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangago.me[link="http://www.mangago.me"] | MangaGo | 
 
-| link:http://mangahasu.se[mangahasu.se] | MangaHasu | MangaHasu
+| image:https://img.shields.io/website/http/mangahasu.se.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahasu.se[link="http://mangahasu.se"] | MangaHasu | MangaHasu
 
-| link:https://mangahato.com[mangahato.com] | RawQV | RawQV
+| image:https://img.shields.io/website/https/mangahato.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahato.com[link="https://mangahato.com"] | RawQV | RawQV
 
-| link:https://www.mangahere.cc[www.mangahere.cc] | MangaHere | MangaHere, MangaHere
+| image:https://img.shields.io/website/https/www.mangahere.cc.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangahere.cc[link="https://www.mangahere.cc"] | MangaHere | MangaHere, MangaHere
 
-| link:https://mangahere.onl[mangahere.onl] | ☐ | MangaHereFun
+| image:https://img.shields.io/website/https/mangahere.onl.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahere.onl[link="https://mangahere.onl"] |  | MangaHereFun
 
-| link:https://mangahis.com[mangahis.com] | ☐ | MangaHispano
+| image:https://img.shields.io/website/https/mangahis.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahis.com[link="https://mangahis.com"] |  | MangaHispano
 
-| link:http://www.mangahome.com[www.mangahome.com] | ☐ | MangaHome
+| image:https://img.shields.io/website/http/www.mangahome.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangahome.com[link="http://www.mangahome.com"] |  | MangaHome
 
-| link:https://mangahost2.com[mangahost2.com] | MangaHost | ✗
+| image:https://img.shields.io/website/https/mangahost2.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahost2.com[link="https://mangahost2.com"] | MangaHost | 
 
-| link:https://mangahub.io[mangahub.io] | ☐ | MangaHubIO
+| image:https://img.shields.io/website/https/mangahub.io.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahub.io[link="https://mangahub.io"] |  | MangaHubIO
 
-| link:https://mangahub.ru[mangahub.ru] | ☐ | MangaHubRU
+| image:https://img.shields.io/website/https/mangahub.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahub.ru[link="https://mangahub.ru"] |  | MangaHubRU
 
-| link:http://mangaichiscans.mokkori.fr[mangaichiscans.mokkori.fr] | MangaichiScans | MangaichiScan
+| image:https://img.shields.io/website/http/mangaichiscans.mokkori.fr.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaichiscans.mokkori.fr[link="http://mangaichiscans.mokkori.fr"] | MangaichiScans | MangaichiScan
 
-| link:https://mangaid.me[mangaid.me] | Mangaid | ✗
+| image:https://img.shields.io/website/https/mangaid.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaid.me[link="https://mangaid.me"] | Mangaid | 
 
-| link:https://mangaindo.net[mangaindo.net] | MangaIndo | MangaIndoNet
+| image:https://img.shields.io/website/https/mangaindo.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaindo.net[link="https://mangaindo.net"] | MangaIndo | MangaIndoNet
 
-| link:https://mangaindo.web.id[mangaindo.web.id] | MangaIndoWeb | MangaIndo
+| image:https://img.shields.io/website/https/mangaindo.web.id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaindo.web.id[link="https://mangaindo.web.id"] | MangaIndoWeb | MangaIndo
 
-| link:http://www.mangainn.net[www.mangainn.net] | MangaInn | MangaInn
+| image:https://img.shields.io/website/http/www.mangainn.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangainn.net[link="http://www.mangainn.net"] | MangaInn | MangaInn
 
-| link:https://www.mangajinnofansub.com[www.mangajinnofansub.com] | MangajinNoFansub | ✗
+| image:https://img.shields.io/website/https/www.mangajinnofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangajinnofansub.com[link="https://www.mangajinnofansub.com"] | MangajinNoFansub | 
 
-| link:https://mangakakalot.com[mangakakalot.com] | MangaKakalot | MangaKakalot
+| image:https://img.shields.io/website/https/mangakakalot.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangakakalot.com[link="https://mangakakalot.com"] | MangaKakalot | MangaKakalot
 
-| link:https://mangakakalot.fun[mangakakalot.fun] | ☐ | MangaKakalotFun
+| image:https://img.shields.io/website/https/mangakakalot.fun.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangakakalot.fun[link="https://mangakakalot.fun"] |  | MangaKakalotFun
 
-| link:https://www.mangakawaii.to[www.mangakawaii.to] | MangaKawaii | ✗
+| image:https://img.shields.io/website/https/www.mangakawaii.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangakawaii.to[link="https://www.mangakawaii.to"] | MangaKawaii | 
 
-| link:https://mangakita.net[mangakita.net] | MangaKita | MangaKita
+| image:https://img.shields.io/website/https/mangakita.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangakita.net[link="https://mangakita.net"] | MangaKita | MangaKita
 
-| link:http://mangaku.in[mangaku.in] | ☐ | MangaKu
+| image:https://img.shields.io/website/http/mangaku.in.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaku.in[link="http://mangaku.in"] |  | MangaKu
 
-| link:https://mangalib.me[mangalib.me] | MangaLib | MangaLib
+| image:https://img.shields.io/website/https/mangalib.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalib.me[link="https://mangalib.me"] | MangaLib | MangaLib
 
-| link:https://mangalife.us[mangalife.us] | MangaLife | MangaLife
+| image:https://img.shields.io/website/https/mangalife.us.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalife.us[link="https://mangalife.us"] | MangaLife | MangaLife
 
-| link:https://mangalike.net[mangalike.net] | mangalike | ✗
+| image:https://img.shields.io/website/https/mangalike.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalike.net[link="https://mangalike.net"] | mangalike | 
 
-| link:https://manganelo.com[manganelo.com] | MangaNel | MangaNelo
+| image:https://img.shields.io/website/https/manganelo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manganelo.com[link="https://manganelo.com"] | MangaNel | MangaNelo
 
-| link:http://www.mangaoku.net[www.mangaoku.net] | ☐ | MangaOku
+| image:https://img.shields.io/website/http/www.mangaoku.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangaoku.net[link="http://www.mangaoku.net"] |  | MangaOku
 
-| link:http://mangaonline.com.br[mangaonline.com.br] | ☐ | MangaOnlineBR
+| image:https://img.shields.io/website/http/mangaonline.com.br.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaonline.com.br[link="http://mangaonline.com.br"] |  | MangaOnlineBR
 
-| link:https://www.mangapanda.com[www.mangapanda.com] | MangaPanda | MangaPanda
+| image:https://img.shields.io/website/https/www.mangapanda.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangapanda.com[link="https://www.mangapanda.com"] | MangaPanda | MangaPanda
 
-| link:https://mangapark.net[mangapark.net] | MangaPark | MangaPark, MangaParkCom, MangaParkNet
+| image:https://img.shields.io/website/https/mangapark.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapark.net[link="https://mangapark.net"] | MangaPark | MangaPark, MangaParkCom, MangaParkNet
 
-| link:https://mangapark.org[mangapark.org] | MangaPark (2018) | MangaParkOrg
+| image:https://img.shields.io/website/https/mangapark.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapark.org[link="https://mangapark.org"] | MangaPark (2018) | MangaParkOrg
 
-| link:http://mangaraw.online[mangaraw.online] | ☐ | MangaRawOnline
+| image:https://img.shields.io/website/http/mangaraw.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaraw.online[link="http://mangaraw.online"] |  | MangaRawOnline
 
-| link:https://www.mangareader.net[www.mangareader.net] | MangaReader | MangaBB
+| image:https://img.shields.io/website/https/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="https://www.mangareader.net"] | MangaReader | MangaBB
 
-| link:http://www.mangareader.net[www.mangareader.net] | ☐ | MangaReader
+| image:https://img.shields.io/website/http/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="http://www.mangareader.net"] |  | MangaReader
 
-| link:https://mangareader.site[mangareader.site] | ☐ | MangaReaderSite
+| image:https://img.shields.io/website/https/mangareader.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangareader.site[link="https://mangareader.site"] |  | MangaReaderSite
 
-| link:http://www.mangarussia.com[www.mangarussia.com] | MangaRussia | MangaRussia
+| image:https://img.shields.io/website/http/www.mangarussia.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangarussia.com[link="http://www.mangarussia.com"] | MangaRussia | MangaRussia
 
-| link:https://mangas.pw[mangas.pw] | MangAs | MangAs
+| image:https://img.shields.io/website/https/mangas.pw.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangas.pw[link="https://mangas.pw"] | MangAs | MangAs
 
-| link:https://www.mangasail.co[www.mangasail.co] | MangaSail | MangaSail
+| image:https://img.shields.io/website/https/www.mangasail.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangasail.co[link="https://www.mangasail.co"] | MangaSail | MangaSail
 
-| link:https://mangaseeonline.us[mangaseeonline.us] | MangaSee | MangaSee
+| image:https://img.shields.io/website/https/mangaseeonline.us.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaseeonline.us[link="https://mangaseeonline.us"] | MangaSee | MangaSee
 
-| link:https://mangaseno.com[mangaseno.com] | Mangaseno | ✗
+| image:https://img.shields.io/website/https/mangaseno.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaseno.com[link="https://mangaseno.com"] | Mangaseno | 
 
-| link:https://mangashiro.net[mangashiro.net] | MangaShiro | MangaShiro
+| image:https://img.shields.io/website/https/mangashiro.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangashiro.net[link="https://mangashiro.net"] | MangaShiro | MangaShiro
 
-| link:https://mangashow.me[mangashow.me] | ☐ | MangaShow
+| image:https://img.shields.io/website/https/mangashow.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangashow.me[link="https://mangashow.me"] |  | MangaShow
 
-| link:http://mangasubes.patyscans.com[mangasubes.patyscans.com] | MangaSubES | Mangasubes
+| image:https://img.shields.io/website/http/mangasubes.patyscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangasubes.patyscans.com[link="http://mangasubes.patyscans.com"] | MangaSubES | Mangasubes
 
-| link:https://www.mangatail.me[www.mangatail.me] | MangaTail | MangaTail
+| image:https://img.shields.io/website/https/www.mangatail.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangatail.me[link="https://www.mangatail.me"] | MangaTail | MangaTail
 
-| link:https://mangatoon.mobi[mangatoon.mobi] | MangaToon (Chinese), MangaToon (English), MangaToon (Indonesian), MangaToon (Spanish), MangaToon (Vietnamese) | MangaToon, MangaToonCN, MangaToonID, MangaToonSP, MangaToonVI
+| image:https://img.shields.io/website/https/mangatoon.mobi.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangatoon.mobi[link="https://mangatoon.mobi"] | MangaToon (Chinese), MangaToon (English), MangaToon (Indonesian), MangaToon (Spanish), MangaToon (Vietnamese) | MangaToon, MangaToonCN, MangaToonID, MangaToonSP, MangaToonVI
 
-| link:https://www.mangatown.com[www.mangatown.com] | MangaTown | MangaTown
+| image:https://img.shields.io/website/https/www.mangatown.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangatown.com[link="https://www.mangatown.com"] | MangaTown | MangaTown
 
-| link:https://mangawindow.net[mangawindow.net] | MangaWindow | MangaWindow
+| image:https://img.shields.io/website/https/mangawindow.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangawindow.net[link="https://mangawindow.net"] | MangaWindow | MangaWindow
 
-| link:https://mangayosh.com[mangayosh.com] | MangaYosh | MangaYosh
+| image:https://img.shields.io/website/https/mangayosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangayosh.com[link="https://mangayosh.com"] | MangaYosh | MangaYosh
 
-| link:https://mangazuki.co[mangazuki.co] | ☐ | MangaZuki
+| image:https://img.shields.io/website/https/mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.co[link="https://mangazuki.co"] |  | MangaZuki
 
-| link:https://mangazuki.info[mangazuki.info] | MangaZukiInfo | ✗
+| image:https://img.shields.io/website/https/mangazuki.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.info[link="https://mangazuki.info"] | MangaZukiInfo | 
 
-| link:https://mangazuki.me[mangazuki.me] | MangaZuki | ✗
+| image:https://img.shields.io/website/https/mangazuki.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.me[link="https://mangazuki.me"] | MangaZuki | 
 
-| link:https://manhua.163.com[manhua.163.com] | 网易漫画 (NetEase Comic) | ✗
+| image:https://img.shields.io/website/https/manhua.163.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhua.163.com[link="https://manhua.163.com"] | 网易漫画 (NetEase Comic) | 
 
-| link:https://manhuabox.net[manhuabox.net] | ManhuaBox | ✗
+| image:https://img.shields.io/website/https/manhuabox.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhuabox.net[link="https://manhuabox.net"] | ManhuaBox | 
 
-| link:http://www.manhuatai.com[www.manhuatai.com] | ☐ | ManHuaTai
+| image:https://img.shields.io/website/http/www.manhuatai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manhuatai.com[link="http://www.manhuatai.com"] |  | ManHuaTai
 
-| link:https://manhwahand.com[manhwahand.com] | ManhwaHand | ✗
+| image:https://img.shields.io/website/https/manhwahand.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahand.com[link="https://manhwahand.com"] | ManhwaHand | 
 
-| link:https://manhwahentai.com[manhwahentai.com] | ManhwaHentai | ManhwaHentai
+| image:https://img.shields.io/website/https/manhwahentai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahentai.com[link="https://manhwahentai.com"] | ManhwaHentai | ManhwaHentai
 
-| link:https://manytoon.com[manytoon.com] | ManyToon | ✗
+| image:https://img.shields.io/website/https/manytoon.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manytoon.com[link="https://manytoon.com"] | ManyToon | 
 
-| link:http://www.menudo-fansub.com[www.menudo-fansub.com] | MenudoFansub | MenudoFansub
+| image:https://img.shields.io/website/http/www.menudo-fansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.menudo-fansub.com[link="http://www.menudo-fansub.com"] | MenudoFansub | MenudoFansub
 
-| link:https://merakiscans.com[merakiscans.com] | MerakiScans | MerakiScans
+| image:https://img.shields.io/website/https/merakiscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=merakiscans.com[link="https://merakiscans.com"] | MerakiScans | MerakiScans
 
-| link:http://mgku.net[mgku.net] | MangaKid | MangaKid
+| image:https://img.shields.io/website/http/mgku.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mgku.net[link="http://mgku.net"] | MangaKid | MangaKid
 
-| link:http://mintmanga.com[mintmanga.com] | MintManga | MintMangaRU
+| image:https://img.shields.io/website/http/mintmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mintmanga.com[link="http://mintmanga.com"] | MintManga | MintMangaRU
 
-| link:http://www.mngdoom.com[www.mngdoom.com] | ☐ | MangaDoom
+| image:https://img.shields.io/website/http/www.mngdoom.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mngdoom.com[link="http://www.mngdoom.com"] |  | MangaDoom
 
-| link:https://myreadingmanga.info[myreadingmanga.info] | MyReadingManga | MyReadingManga
+| image:https://img.shields.io/website/https/myreadingmanga.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=myreadingmanga.info[link="https://myreadingmanga.info"] | MyReadingManga | MyReadingManga
 
-| link:http://www.nettruyen.com[www.nettruyen.com] | ☐ | NetTruyen
+| image:https://img.shields.io/website/http/www.nettruyen.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.nettruyen.com[link="http://www.nettruyen.com"] |  | NetTruyen
 
-| link:https://neumanga.tv[neumanga.tv] | NeuManga | NeuManga
+| image:https://img.shields.io/website/https/neumanga.tv.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=neumanga.tv[link="https://neumanga.tv"] | NeuManga | NeuManga
 
-| link:https://www.ngomik.in[www.ngomik.in] | Ngomik | ✗
+| image:https://img.shields.io/website/https/www.ngomik.in.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.ngomik.in[link="https://www.ngomik.in"] | Ngomik | 
 
-| link:https://nhentai.net[nhentai.net] | ☐ | NHentai
+| image:https://img.shields.io/website/https/nhentai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=nhentai.net[link="https://nhentai.net"] |  | NHentai
 
-| link:https://www.niadd.com[www.niadd.com] | ☐ | NiAdd
+| image:https://img.shields.io/website/https/www.niadd.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.niadd.com[link="https://www.niadd.com"] |  | NiAdd
 
-| link:http://nightow.net/online/[nightow.net] | Nightow | Nightow
+| image:https://img.shields.io/website/http/nightow.net/online/.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=nightow.net[link="http://nightow.net/online/"] | Nightow | Nightow
 
-| link:https://ninjascans.com[ninjascans.com] | NinjaScans | ✗
+| image:https://img.shields.io/website/https/ninjascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ninjascans.com[link="https://ninjascans.com"] | NinjaScans | 
 
-| link:https://www.noranofansub.com[www.noranofansub.com] | NoraNoFansub | NoraNoFansub
+| image:https://img.shields.io/website/https/www.noranofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.noranofansub.com[link="https://www.noranofansub.com"] | NoraNoFansub | NoraNoFansub
 
-| link:http://npscan.mangaea.net[npscan.mangaea.net] | NeoProjectScans | NeoProjectScan
+| image:https://img.shields.io/website/http/npscan.mangaea.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=npscan.mangaea.net[link="http://npscan.mangaea.net"] | NeoProjectScans | NeoProjectScan
 
-| link:https://otakufile.com[otakufile.com] | OtakuFile | ✗
+| image:https://img.shields.io/website/https/otakufile.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=otakufile.com[link="https://otakufile.com"] | OtakuFile | 
 
-| link:https://otakuindo.co[otakuindo.co] | OtakuIndo | OtakuIndo
+| image:https://img.shields.io/website/https/otakuindo.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=otakuindo.co[link="https://otakuindo.co"] | OtakuIndo | OtakuIndo
 
-| link:https://otscans.com[otscans.com] | OneTimeScans | OneTimeScans
+| image:https://img.shields.io/website/https/otscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=otscans.com[link="https://otscans.com"] | OneTimeScans | OneTimeScans
 
-| link:http://pcnet.patyscans.com[pcnet.patyscans.com] | PCNet | PCNet
+| image:https://img.shields.io/website/http/pcnet.patyscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pcnet.patyscans.com[link="http://pcnet.patyscans.com"] | PCNet | PCNet
 
-| link:https://www.pecintakomik.net[www.pecintakomik.net] | PecintaKomik | PecintaKomik
+| image:https://img.shields.io/website/https/www.pecintakomik.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.pecintakomik.net[link="https://www.pecintakomik.net"] | PecintaKomik | PecintaKomik
 
-| link:https://www.perveden.com[www.perveden.com] | ☐ | PervEden, PervEden_IT
+| image:https://img.shields.io/website/https/www.perveden.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.perveden.com[link="https://www.perveden.com"] |  | PervEden, PervEden_IT
 
-| link:https://pocket.shonenmagazine.com[pocket.shonenmagazine.com] | マガジンポケット (Shonen Magazine Pocket) | ✗
+| image:https://img.shields.io/website/https/pocket.shonenmagazine.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pocket.shonenmagazine.com[link="https://pocket.shonenmagazine.com"] | マガジンポケット (Shonen Magazine Pocket) | 
 
-| link:http://www.porncomix.info[www.porncomix.info] | ☐ | PornComix
+| image:https://img.shields.io/website/http/www.porncomix.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.porncomix.info[link="http://www.porncomix.info"] |  | PornComix
 
-| link:https://psychoplay.co[psychoplay.co] | ☐ | PsychoPlay
+| image:https://img.shields.io/website/https/psychoplay.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=psychoplay.co[link="https://psychoplay.co"] |  | PsychoPlay
 
-| link:https://pururin.io[pururin.io] | ☐ | Pururin
+| image:https://img.shields.io/website/https/pururin.io.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pururin.io[link="https://pururin.io"] |  | Pururin
 
-| link:https://puzzmos.com[puzzmos.com] | ☐ | Puzzmos
+| image:https://img.shields.io/website/https/puzzmos.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=puzzmos.com[link="https://puzzmos.com"] |  | Puzzmos
 
-| link:https://pzykosis666hfansub.com[pzykosis666hfansub.com] | Pzykosis666HFansub | Pzykosis666HFansub
+| image:https://img.shields.io/website/https/pzykosis666hfansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pzykosis666hfansub.com[link="https://pzykosis666hfansub.com"] | Pzykosis666HFansub | Pzykosis666HFansub
 
-| link:https://raw.senmanga.com[raw.senmanga.com] | RawSenManga | RawSenManga
+| image:https://img.shields.io/website/https/raw.senmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=raw.senmanga.com[link="https://raw.senmanga.com"] | RawSenManga | RawSenManga
 
-| link:https://rawmanga.site[rawmanga.site] | ☐ | RawMangaSite
+| image:https://img.shields.io/website/https/rawmanga.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawmanga.site[link="https://rawmanga.site"] |  | RawMangaSite
 
-| link:http://rawmangaupdate.com[rawmangaupdate.com] | RawMangaUpdate | RawMangaUpdate
+| image:https://img.shields.io/website/http/rawmangaupdate.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawmangaupdate.com[link="http://rawmangaupdate.com"] | RawMangaUpdate | RawMangaUpdate
 
-| link:https://rawqq.com[rawqq.com] | RawQQ | RawQQ
+| image:https://img.shields.io/website/https/rawqq.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawqq.com[link="https://rawqq.com"] | RawQQ | RawQQ
 
-| link:https://raws.mangazuki.co[raws.mangazuki.co] | Mangazuki RAWS | MangaZukiRaws
+| image:https://img.shields.io/website/https/raws.mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=raws.mangazuki.co[link="https://raws.mangazuki.co"] | Mangazuki RAWS | MangaZukiRaws
 
-| link:http://read.egscans.com[read.egscans.com] | ☐ | EGScans
+| image:https://img.shields.io/website/http/read.egscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=read.egscans.com[link="http://read.egscans.com"] |  | EGScans
 
-| link:http://read.powermanga.org[read.powermanga.org] | PowerManga | PowerManga
+| image:https://img.shields.io/website/http/read.powermanga.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=read.powermanga.org[link="http://read.powermanga.org"] | PowerManga | PowerManga
 
-| link:https://readcomicbooksonline.org[readcomicbooksonline.org] | ☐ | ReadComicBooksOnline
+| image:https://img.shields.io/website/https/readcomicbooksonline.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readcomicbooksonline.org[link="https://readcomicbooksonline.org"] |  | ReadComicBooksOnline
 
-| link:https://readcomiconline.to[readcomiconline.to] | KissComic (ReadComicOnline) | ReadComicOnline
+| image:https://img.shields.io/website/https/readcomiconline.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readcomiconline.to[link="https://readcomiconline.to"] | KissComic (ReadComicOnline) | ReadComicOnline
 
-| link:https://readcomicsonline.ru[readcomicsonline.ru] | Read Comics Online | ✗
+| image:https://img.shields.io/website/https/readcomicsonline.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readcomicsonline.ru[link="https://readcomicsonline.ru"] | Read Comics Online | 
 
-| link:https://reader.championscans.com[reader.championscans.com] | ChampionScans | ChampionScans
+| image:https://img.shields.io/website/https/reader.championscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.championscans.com[link="https://reader.championscans.com"] | ChampionScans | ChampionScans
 
-| link:https://reader.deathtollscans.net[reader.deathtollscans.net] | DeathTollScans | DeathTollScans
+| image:https://img.shields.io/website/https/reader.deathtollscans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.deathtollscans.net[link="https://reader.deathtollscans.net"] | DeathTollScans | DeathTollScans
 
-| link:http://reader.evilflowers.com[reader.evilflowers.com] | EvilFlowers | EvilFlowers
+| image:https://img.shields.io/website/http/reader.evilflowers.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.evilflowers.com[link="http://reader.evilflowers.com"] | EvilFlowers | EvilFlowers
 
-| link:http://reader.fos-scans.com[reader.fos-scans.com] | ForgottenScans | ForgottenScans
+| image:https://img.shields.io/website/http/reader.fos-scans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.fos-scans.com[link="http://reader.fos-scans.com"] | ForgottenScans | ForgottenScans
 
-| link:https://reader.imangascans.org[reader.imangascans.org] | ☐ | IMangaScans
+| image:https://img.shields.io/website/https/reader.imangascans.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.imangascans.org[link="https://reader.imangascans.org"] |  | IMangaScans
 
-| link:https://reader.jkrfb.xyz[reader.jkrfb.xyz] | JokerFansub | JokerFansub
+| image:https://img.shields.io/website/https/reader.jkrfb.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.jkrfb.xyz[link="https://reader.jkrfb.xyz"] | JokerFansub | JokerFansub
 
-| link:https://reader.kireicake.com[reader.kireicake.com] | KireiCake | KireiCake
+| image:https://img.shields.io/website/https/reader.kireicake.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.kireicake.com[link="https://reader.kireicake.com"] | KireiCake | KireiCake
 
-| link:https://reader.letitgo.scans.today[reader.letitgo.scans.today] | LetItGoScans | LetItGoScans
+| image:https://img.shields.io/website/https/reader.letitgo.scans.today.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.letitgo.scans.today[link="https://reader.letitgo.scans.today"] | LetItGoScans | LetItGoScans
 
-| link:http://reader.manga-download.org[reader.manga-download.org] | IlluminatiManga | IlluminatiManga
+| image:https://img.shields.io/website/http/reader.manga-download.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.manga-download.org[link="http://reader.manga-download.org"] | IlluminatiManga | IlluminatiManga
 
-| link:http://reader.roseliascans.com[reader.roseliascans.com] | RoseliaScanlations | RoseliaScanlations
+| image:https://img.shields.io/website/http/reader.roseliascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.roseliascans.com[link="http://reader.roseliascans.com"] | RoseliaScanlations | RoseliaScanlations
 
-| link:https://reader.s2smanga.com[reader.s2smanga.com] | S2Scans | S2Scans
+| image:https://img.shields.io/website/https/reader.s2smanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.s2smanga.com[link="https://reader.s2smanga.com"] | S2Scans | S2Scans
 
-| link:https://reader.seaotterscans.com[reader.seaotterscans.com] | SeaOtterScans | SeaOtterScans
+| image:https://img.shields.io/website/https/reader.seaotterscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.seaotterscans.com[link="https://reader.seaotterscans.com"] | SeaOtterScans | SeaOtterScans
 
-| link:http://reader.sensescans.com[reader.sensescans.com] | SenseScans | SenseScans
+| image:https://img.shields.io/website/http/reader.sensescans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.sensescans.com[link="http://reader.sensescans.com"] | SenseScans | SenseScans
 
-| link:https://reader.serenade.moe[reader.serenade.moe] | PhoenixSerenade | PhoenixSerenade
+| image:https://img.shields.io/website/https/reader.serenade.moe.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.serenade.moe[link="https://reader.serenade.moe"] | PhoenixSerenade | PhoenixSerenade
 
-| link:http://reader.shoujosense.com[reader.shoujosense.com] | ShoujoSense | Shoujosense
+| image:https://img.shields.io/website/http/reader.shoujosense.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.shoujosense.com[link="http://reader.shoujosense.com"] | ShoujoSense | Shoujosense
 
-| link:http://reader.silentsky-scans.net[reader.silentsky-scans.net] | SilentSkyScans | SilentSkyScans
+| image:https://img.shields.io/website/http/reader.silentsky-scans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.silentsky-scans.net[link="http://reader.silentsky-scans.net"] | SilentSkyScans | SilentSkyScans
 
-| link:https://reader.vortex-scans.com[reader.vortex-scans.com] | VortexScans | VortexScans
+| image:https://img.shields.io/website/https/reader.vortex-scans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader.vortex-scans.com[link="https://reader.vortex-scans.com"] | VortexScans | VortexScans
 
-| link:https://reader2.thecatscans.com[reader2.thecatscans.com] | TheCatScans | TheCatScans
+| image:https://img.shields.io/website/https/reader2.thecatscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=reader2.thecatscans.com[link="https://reader2.thecatscans.com"] | TheCatScans | TheCatScans
 
-| link:http://readhentaimanga.com[readhentaimanga.com] | ☐ | ReadHentaiManga
+| image:https://img.shields.io/website/http/readhentaimanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readhentaimanga.com[link="http://readhentaimanga.com"] |  | ReadHentaiManga
 
-| link:http://www.readmanga.eu[www.readmanga.eu] | ☐ | ReadMangaEU
+| image:https://img.shields.io/website/http/www.readmanga.eu.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.readmanga.eu[link="http://www.readmanga.eu"] |  | ReadMangaEU
 
-| link:http://readmanga.me[readmanga.me] | ReadManga | ReadMangaRU
+| image:https://img.shields.io/website/http/readmanga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readmanga.me[link="http://readmanga.me"] | ReadManga | ReadMangaRU
 
-| link:https://readmanhua.net[readmanhua.net] | ReadManhua | ✗
+| image:https://img.shields.io/website/https/readmanhua.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readmanhua.net[link="https://readmanhua.net"] | ReadManhua | 
 
-| link:https://www.readmng.com[www.readmng.com] | ReadMangaToday | ReadMangaToday
+| image:https://img.shields.io/website/https/www.readmng.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.readmng.com[link="https://www.readmng.com"] | ReadMangaToday | ReadMangaToday
 
-| link:https://readms.net[readms.net] | MangaStream | MangaStream
+| image:https://img.shields.io/website/https/readms.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readms.net[link="https://readms.net"] | MangaStream | MangaStream
 
-| link:http://www.readrawmanga.com[www.readrawmanga.com] | Manhua RAW (ReadRawManga) | ✗
+| image:https://img.shields.io/website/http/www.readrawmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.readrawmanga.com[link="http://www.readrawmanga.com"] | Manhua RAW (ReadRawManga) | 
 
-| link:https://renascans.com[renascans.com] | RenascenceScans | ✗
+| image:https://img.shields.io/website/https/renascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=renascans.com[link="https://renascans.com"] | RenascenceScans | 
 
-| link:http://riceballicious.info[riceballicious.info] | Riceballicious | Riceballicious
+| image:https://img.shields.io/website/http/riceballicious.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=riceballicious.info[link="http://riceballicious.info"] | Riceballicious | Riceballicious
 
-| link:http://ru.ninemanga.com[ru.ninemanga.com] | NineMangaRU | NineMangaRU
+| image:https://img.shields.io/website/http/ru.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ru.ninemanga.com[link="http://ru.ninemanga.com"] | NineMangaRU | NineMangaRU
 
-| link:https://www.scan-fr.io[www.scan-fr.io] | Scan FR | ScanFR
+| image:https://img.shields.io/website/https/www.scan-fr.io.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.scan-fr.io[link="https://www.scan-fr.io"] | Scan FR | ScanFR
 
-| link:http://www.scan-manga.com[www.scan-manga.com] | ScanManga | ✗
+| image:https://img.shields.io/website/http/www.scan-manga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.scan-manga.com[link="http://www.scan-manga.com"] | ScanManga | 
 
-| link:http://www.scan-op.com[www.scan-op.com] | ☐ | ScanOP
+| image:https://img.shields.io/website/http/www.scan-op.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.scan-op.com[link="http://www.scan-op.com"] |  | ScanOP
 
-| link:https://www.scantrad-union.com[www.scantrad-union.com] | Scantrad Union | ✗
+| image:https://img.shields.io/website/https/www.scantrad-union.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.scantrad-union.com[link="https://www.scantrad-union.com"] | Scantrad Union | 
 
-| link:https://scantrad.fr[scantrad.fr] | ScanTrad | ✗
+| image:https://img.shields.io/website/https/scantrad.fr.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=scantrad.fr[link="https://scantrad.fr"] | ScanTrad | 
 
-| link:https://seinagi.org[seinagi.org] | SeinagiFansub (EN), SeinagiFansub (ES) | SeinagiFansub
+| image:https://img.shields.io/website/https/seinagi.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=seinagi.org[link="https://seinagi.org"] | SeinagiFansub (EN), SeinagiFansub (ES) | SeinagiFansub
 
-| link:http://selfmanga.ru[selfmanga.ru] | SelfManga | SelfMangaRU
+| image:https://img.shields.io/website/http/selfmanga.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=selfmanga.ru[link="http://selfmanga.ru"] | SelfManga | SelfMangaRU
 
-| link:http://www.senmanga.com[www.senmanga.com] | ☐ | SenManga
+| image:https://img.shields.io/website/http/www.senmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.senmanga.com[link="http://www.senmanga.com"] |  | SenManga
 
-| link:http://shakai.ru[shakai.ru] | ☐ | Shakai
+| image:https://img.shields.io/website/http/shakai.ru.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=shakai.ru[link="http://shakai.ru"] |  | Shakai
 
-| link:https://shogakukan.tameshiyo.me[shogakukan.tameshiyo.me] | ☐ | Shogakukan
+| image:https://img.shields.io/website/https/shogakukan.tameshiyo.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=shogakukan.tameshiyo.me[link="https://shogakukan.tameshiyo.me"] |  | Shogakukan
 
-| link:https://shonenjumpplus.com[shonenjumpplus.com] | 少年ジャンプ＋ (Shonen Jump +) | ✗
+| image:https://img.shields.io/website/https/shonenjumpplus.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=shonenjumpplus.com[link="https://shonenjumpplus.com"] | 少年ジャンプ＋ (Shonen Jump +) | 
 
-| link:http://siberowl.com[siberowl.com] | ☐ | SiberOwl
+| image:https://img.shields.io/website/http/siberowl.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=siberowl.com[link="http://siberowl.com"] |  | SiberOwl
 
-| link:http://www.sixiangscans.com[www.sixiangscans.com] | SiXiang Scans | ✗
+| image:https://img.shields.io/website/http/www.sixiangscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.sixiangscans.com[link="http://www.sixiangscans.com"] | SiXiang Scans | 
 
-| link:http://sksubs.com[sksubs.com] | ☐ | SKSubs
+| image:https://img.shields.io/website/http/sksubs.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=sksubs.com[link="http://sksubs.com"] |  | SKSubs
 
-| link:https://sleepypandascans.co[sleepypandascans.co] | Sleepy Panda Scans | ManhwaCo
+| image:https://img.shields.io/website/https/sleepypandascans.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=sleepypandascans.co[link="https://sleepypandascans.co"] | Sleepy Panda Scans | ManhwaCo
 
-| link:http://www.slide.world-three.org[www.slide.world-three.org] | WorldThree | WorldThree
+| image:https://img.shields.io/website/http/www.slide.world-three.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.slide.world-three.org[link="http://www.slide.world-three.org"] | WorldThree | WorldThree
 
-| link:http://www.smackjeeves.com[www.smackjeeves.com] | Smack Jeeves | ✗
+| image:https://img.shields.io/website/http/www.smackjeeves.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.smackjeeves.com[link="http://www.smackjeeves.com"] | Smack Jeeves | 
 
-| link:http://snf.mangaea.net[snf.mangaea.net] | SolitarioNoFansub | SolitarioNoFansub
+| image:https://img.shields.io/website/http/snf.mangaea.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=snf.mangaea.net[link="http://snf.mangaea.net"] | SolitarioNoFansub | SolitarioNoFansub
 
-| link:http://somangas.net[somangas.net] | ☐ | SoManga
+| image:https://img.shields.io/website/http/somangas.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=somangas.net[link="http://somangas.net"] |  | SoManga
 
-| link:https://sosscanlation.com[sosscanlation.com] | ☐ | SOSScanlation
+| image:https://img.shields.io/website/https/sosscanlation.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=sosscanlation.com[link="https://sosscanlation.com"] |  | SOSScanlation
 
-| link:https://submanga.online[submanga.online] | Submanga | SubManga
+| image:https://img.shields.io/website/https/submanga.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=submanga.online[link="https://submanga.online"] | Submanga | SubManga
 
-| link:https://www.sunday-webry.com[www.sunday-webry.com] | ☐ | SundayWebEvery
+| image:https://img.shields.io/website/https/www.sunday-webry.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.sunday-webry.com[link="https://www.sunday-webry.com"] |  | SundayWebEvery
 
-| link:https://www.taadd.com[www.taadd.com] | TAADD | Taadd
+| image:https://img.shields.io/website/https/www.taadd.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.taadd.com[link="https://www.taadd.com"] | TAADD | Taadd
 
-| link:https://tapas.io[tapas.io] | Tapas | Tapas
+| image:https://img.shields.io/website/https/tapas.io.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tapas.io[link="https://tapas.io"] | Tapas | Tapas
 
-| link:https://taptaptaptaptap.net[taptaptaptaptap.net] | ☐ | TapTrans
+| image:https://img.shields.io/website/https/taptaptaptaptap.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=taptaptaptaptap.net[link="https://taptaptaptaptap.net"] |  | TapTrans
 
-| link:http://www.tenmanga.com[www.tenmanga.com] | TenManga | TenManga
+| image:https://img.shields.io/website/http/www.tenmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.tenmanga.com[link="http://www.tenmanga.com"] | TenManga | TenManga
 
-| link:https://timelessleaf.com[timelessleaf.com] | TimelessLeaf | TimelessLeaf
+| image:https://img.shields.io/website/https/timelessleaf.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=timelessleaf.com[link="https://timelessleaf.com"] | TimelessLeaf | TimelessLeaf
 
-| link:https://tmofans.com[tmofans.com] | TuMangaOnline | Tumangaonline
+| image:https://img.shields.io/website/https/tmofans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tmofans.com[link="https://tmofans.com"] | TuMangaOnline | Tumangaonline
 
-| link:https://www.tohomh123.com[www.tohomh123.com] | 土豪漫画 (Tuhao Manhua) | ✗
+| image:https://img.shields.io/website/https/www.tohomh123.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.tohomh123.com[link="https://www.tohomh123.com"] | 土豪漫画 (Tuhao Manhua) | 
 
-| link:https://tonarinoyj.jp[tonarinoyj.jp] | となりのヤングジャンプ (Tonari no Young Jump) | TonarinoYoungJump
+| image:https://img.shields.io/website/https/tonarinoyj.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tonarinoyj.jp[link="https://tonarinoyj.jp"] | となりのヤングジャンプ (Tonari no Young Jump) | TonarinoYoungJump
 
-| link:https://toomics.com[toomics.com] | Toomics (English) | ✗
+| image:https://img.shields.io/website/https/toomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toomics.com[link="https://toomics.com"] | Toomics (English) | 
 
-| link:https://toonily.com[toonily.com] | Toonily | ✗
+| image:https://img.shields.io/website/https/toonily.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonily.com[link="https://toonily.com"] | Toonily | 
 
-| link:https://toonkor.pink[toonkor.pink] | ☐ | Toonkor
+| image:https://img.shields.io/website/https/toonkor.pink.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonkor.pink[link="https://toonkor.pink"] |  | Toonkor
 
-| link:https://translate.webtoons.com[translate.webtoons.com] | ☐ | TranslateWebtoon
+| image:https://img.shields.io/website/https/translate.webtoons.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=translate.webtoons.com[link="https://translate.webtoons.com"] |  | TranslateWebtoon
 
-| link:https://trashscanlations.com[trashscanlations.com] | TrashScanlations | TrashScanlations
+| image:https://img.shields.io/website/https/trashscanlations.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=trashscanlations.com[link="https://trashscanlations.com"] | TrashScanlations | TrashScanlations
 
-| link:http://tritiniascans.ml[tritiniascans.ml] | Tritinia Scans | ✗
+| image:https://img.shields.io/website/http/tritiniascans.ml.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tritiniascans.ml[link="http://tritiniascans.ml"] | Tritinia Scans | 
 
-| link:https://truecolorsscans.miocio.org[truecolorsscans.miocio.org] | TrueColorsScan | TrueColorsScan
+| image:https://img.shields.io/website/https/truecolorsscans.miocio.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=truecolorsscans.miocio.org[link="https://truecolorsscans.miocio.org"] | TrueColorsScan | TrueColorsScan
 
-| link:http://truyen.vnsharing.site[truyen.vnsharing.site] | ☐ | VnSharing
+| image:https://img.shields.io/website/http/truyen.vnsharing.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=truyen.vnsharing.site[link="http://truyen.vnsharing.site"] |  | VnSharing
 
-| link:http://truyenchon.com[truyenchon.com] | ☐ | TruyenChon
+| image:https://img.shields.io/website/http/truyenchon.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=truyenchon.com[link="http://truyenchon.com"] |  | TruyenChon
 
-| link:http://truyentranhtuan.com[truyentranhtuan.com] | ☐ | TruyenTranhTuan
+| image:https://img.shields.io/website/http/truyentranhtuan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=truyentranhtuan.com[link="http://truyentranhtuan.com"] |  | TruyenTranhTuan
 
-| link:http://www.tsumino.com[www.tsumino.com] | ☐ | Tsumino
+| image:https://img.shields.io/website/http/www.tsumino.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.tsumino.com[link="http://www.tsumino.com"] |  | Tsumino
 
-| link:http://turkcraft.com[turkcraft.com] | ☐ | Turkcraft
+| image:https://img.shields.io/website/http/turkcraft.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=turkcraft.com[link="http://turkcraft.com"] |  | Turkcraft
 
-| link:http://twistedhelscans.com[twistedhelscans.com] | TwistedHelScans | TwistedHelScans
+| image:https://img.shields.io/website/http/twistedhelscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=twistedhelscans.com[link="http://twistedhelscans.com"] | TwistedHelScans | TwistedHelScans
 
-| link:https://unionmangas.top[unionmangas.top] | UnionMangas | UnionMangas
+| image:https://img.shields.io/website/https/unionmangas.top.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=unionmangas.top[link="https://unionmangas.top"] | UnionMangas | UnionMangas
 
-| link:http://www.universoyuri.com[www.universoyuri.com] | ☐ | CoYuHi
+| image:https://img.shields.io/website/http/www.universoyuri.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.universoyuri.com[link="http://www.universoyuri.com"] |  | CoYuHi
 
-| link:https://valhallascans.com[valhallascans.com] | Valhalla Scans | ✗
+| image:https://img.shields.io/website/https/valhallascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=valhallascans.com[link="https://valhallascans.com"] | Valhalla Scans | 
 
-| link:https://vueserion.ciayo.com/3.1[vueserion.ciayo.com] | CIAYO-EN, CIAYO-ID | ✗
+| image:https://img.shields.io/website/https/vueserion.ciayo.com/3.1.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=vueserion.ciayo.com[link="https://vueserion.ciayo.com/3.1"] | CIAYO-EN, CIAYO-ID | 
 
-| link:https://web-ace.jp/youngaceup[web-ace.jp] | ☐ | YoungAceUp
+| image:https://img.shields.io/website/https/web-ace.jp/youngaceup.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=web-ace.jp[link="https://web-ace.jp/youngaceup"] |  | YoungAceUp
 
-| link:http://webcomicgamma.takeshobo.co.jp[webcomicgamma.takeshobo.co.jp] | WebComicGamma | ✗
+| image:https://img.shields.io/website/http/webcomicgamma.takeshobo.co.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webcomicgamma.takeshobo.co.jp[link="http://webcomicgamma.takeshobo.co.jp"] | WebComicGamma | 
 
-| link:http://www.webcomicsapp.com[www.webcomicsapp.com] | WebComicsApp | ✗
+| image:https://img.shields.io/website/http/www.webcomicsapp.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webcomicsapp.com[link="http://www.webcomicsapp.com"] | WebComicsApp | 
 
-| link:https://www.webtoons.com[www.webtoons.com] | Line Webtoon (Chinese), Line Webtoon (English), Line Webtoon (Indonesian), Line Webtoon (Thai) | WebToons
+| image:https://img.shields.io/website/https/www.webtoons.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com[link="https://www.webtoons.com"] | Line Webtoon (Chinese), Line Webtoon (English), Line Webtoon (Indonesian), Line Webtoon (Thai) | WebToons
 
-| link:http://webtoontr.com[webtoontr.com] | ☐ | WebtoonTr
+| image:https://img.shields.io/website/http/webtoontr.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webtoontr.com[link="http://webtoontr.com"] |  | WebtoonTr
 
-| link:https://westmanga.info[westmanga.info] | WestManga | WestManga
+| image:https://img.shields.io/website/https/westmanga.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=westmanga.info[link="https://westmanga.info"] | WestManga | WestManga
 
-| link:https://whimsubs.xyz[whimsubs.xyz] | WhimSubs | ✗
+| image:https://img.shields.io/website/https/whimsubs.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=whimsubs.xyz[link="https://whimsubs.xyz"] | WhimSubs | 
 
-| link:https://whitecloudpavilion.com[whitecloudpavilion.com] | White Cloud Pavilion | WhiteCloudPavilion
+| image:https://img.shields.io/website/https/whitecloudpavilion.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=whitecloudpavilion.com[link="https://whitecloudpavilion.com"] | White Cloud Pavilion | WhiteCloudPavilion
 
-| link:https://www.wiemanga.com[www.wiemanga.com] | WieManga | WieManga
+| image:https://img.shields.io/website/https/www.wiemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.wiemanga.com[link="https://www.wiemanga.com"] | WieManga | WieManga
 
-| link:https://wowescans.net[wowescans.net] | Wowe Scans | WoweScans
+| image:https://img.shields.io/website/https/wowescans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=wowescans.net[link="https://wowescans.net"] | Wowe Scans | WoweScans
 
-| link:http://xanime-seduccion.com[xanime-seduccion.com] | XAnimeSeduccion | XAnimeSeduccion
+| image:https://img.shields.io/website/http/xanime-seduccion.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=xanime-seduccion.com[link="http://xanime-seduccion.com"] | XAnimeSeduccion | XAnimeSeduccion
 
-| link:http://yaoichan.me[yaoichan.me] | ☐ | YaoiChanRU
+| image:https://img.shields.io/website/http/yaoichan.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=yaoichan.me[link="http://yaoichan.me"] |  | YaoiChanRU
 
-| link:http://yaoislife.shounen-ai.net[yaoislife.shounen-ai.net] | YaoiIsLife | YaoiIsLife
+| image:https://img.shields.io/website/http/yaoislife.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=yaoislife.shounen-ai.net[link="http://yaoislife.shounen-ai.net"] | YaoiIsLife | YaoiIsLife
 
-| link:https://yesmangasbr.com[yesmangasbr.com] | YesMangasBR | ✗
+| image:https://img.shields.io/website/https/yesmangasbr.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=yesmangasbr.com[link="https://yesmangasbr.com"] | YesMangasBR | 
 
-| link:https://youbamanga.net[youbamanga.net] | YouBa Manga (2019) | ✗
+| image:https://img.shields.io/website/https/youbamanga.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=youbamanga.net[link="https://youbamanga.net"] | YouBa Manga (2019) | 
 
-| link:https://www.youbamangablog.ga[www.youbamangablog.ga] | YouBa Manga | ✗
+| image:https://img.shields.io/website/https/www.youbamangablog.ga.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.youbamangablog.ga[link="https://www.youbamangablog.ga"] | YouBa Manga | 
 
-| link:https://www.yuri-ism.net[www.yuri-ism.net] | YuriISM | Yuri-ism
+| image:https://img.shields.io/website/https/www.yuri-ism.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.yuri-ism.net[link="https://www.yuri-ism.net"] | YuriISM | Yuri-ism
 
-| link:https://zeroscans.com[zeroscans.com] | ZeroScans | ZeroScans
+| image:https://img.shields.io/website/https/zeroscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zeroscans.com[link="https://zeroscans.com"] | ZeroScans | ZeroScans
 
-| link:https://zinmanga.com[zinmanga.com] | Zin Manga | ✗
+| image:https://img.shields.io/website/https/zinmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zinmanga.com[link="https://zinmanga.com"] | Zin Manga | 
 
 |===
