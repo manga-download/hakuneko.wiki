@@ -10,8 +10,8 @@ let websites = [...new Set(websitesFMD.concat(websitesHakuNeko))];
 let result = websites.map(uri => {
     return {
         website: uri,
-        fmd: (fmd.find(entry => entry.website === uri)|| {})['label'],
-        hakuneko: (hakuneko.find(entry => entry.website === uri) || {})['label']
+        fmd: fmd.filter(entry => entry.website === uri).map(entry => entry.label).sort().join(', '),
+        hakuneko: hakuneko.filter(entry => entry.website === uri).map(entry => entry.label).sort().join(', ')
     };
 });
 

@@ -11,7 +11,7 @@ let dump = Engine.Connectors.map( c => {
 .sort( ( a, b ) => {
     return ( a.website.toLowerCase() < b.website.toLowerCase() ? -1 : 1 );
 } );
-JSON.stringify( dump, null, 2 );
+JSON.stringify( dump/*, null, 2*/ );
 `
 
 2. From FMD get the list with a hacked version of FMD that will dump the list in config/modules.json after starting FMD
