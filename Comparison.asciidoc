@@ -1,18 +1,18 @@
 = Website Support (Comparison)
 
-Generated: 2019-05-05T12:53:03.770Z
+Generated: 2019-05-06T17:32:42.667Z
 
 == Summary
 
 image:assets/logo-hakuneko.png[HakuNeko] HakuNeko::
 [%hardbreaks]
-Overall: **235**
+Overall: **237**
 Exclusive: **68** (not supported in FMD)
 
 image:assets/logo-fmd.png[FMD] FMD::
 [%hardbreaks]
-Overall: **260**
-Exclusive: **93** (not supported in HakuNeko)
+Overall: **259**
+Exclusive: **90** (not supported in HakuNeko)
 
 == Details
 
@@ -25,8 +25,6 @@ Exclusive: **93** (not supported in HakuNeko)
 | image:https://img.shields.io/website/http/3asq.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=3asq.org[link="http://3asq.org"] | 3asq (مانجا العاشق) | 
 
 | image:https://img.shields.io/website/https/www.8muses.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.8muses.com[link="https://www.8muses.com"] | 8muses | 8Muses
-
-| image:https://img.shields.io/website/https/9anime.live.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9anime.live[link="https://9anime.live"] | 9ANIME | 
 
 | image:https://img.shields.io/website/https/9hentai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9hentai.com[link="https://9hentai.com"] |  | 9hentai
 
@@ -120,13 +118,13 @@ Exclusive: **93** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.ganganonline.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.ganganonline.com[link="https://www.ganganonline.com"] | ガンガンONLINE (Gangan Online) | 
 
+| image:https://img.shields.io/website/https/global.toomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com[link="https://global.toomics.com"] | Toomics (English) | 
+
 | image:https://img.shields.io/website/https/gmanga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=gmanga.me[link="https://gmanga.me"] | GManga | GManga
 
 | image:https://img.shields.io/website/https/godsrealmscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=godsrealmscan.com[link="https://godsrealmscan.com"] | God's Realm Scan | GodsRealmScan
 
 | image:https://img.shields.io/website/https/goldenmangas.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=goldenmangas.site[link="https://goldenmangas.site"] | GoldenMangas | 
-
-| image:https://img.shields.io/website/http/www.goodmanga.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.goodmanga.net[link="http://www.goodmanga.net"] |  | GoodManga
 
 | image:https://img.shields.io/website/https/hamtruyen.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hamtruyen.com[link="https://hamtruyen.com"] |  | HamTruyen
 
@@ -238,15 +236,15 @@ Exclusive: **93** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leviatanscans.com[link="https://leviatanscans.com"] | LeviatanScans | LeviatanScans
 
-| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
+| image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/en"] | Lezhin (english) | 
 
 | image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
 
-| image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/en"] | Lezhin (english) | 
-
-| image:https://img.shields.io/website/https/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="https://lhscan.net"] | RawLH | 
+| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
 
 | image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="http://lhscan.net"] | LHScan | Lhscans
+
+| image:https://img.shields.io/website/https/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="https://lhscan.net"] | RawLH | 
 
 | image:https://img.shields.io/website/https/lhtranslation.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhtranslation.net[link="https://lhtranslation.net"] | LHTranslation | LHTranslation
 
@@ -362,9 +360,9 @@ Exclusive: **93** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangapark.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapark.org[link="https://mangapark.org"] | MangaPark (2018) | MangaParkOrg
 
-| image:https://img.shields.io/website/http/mangaraw.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaraw.online[link="http://mangaraw.online"] |  | MangaRawOnline
+| image:https://img.shields.io/website/http/mangaraw.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaraw.online[link="http://mangaraw.online"] | Mangaraw Online | MangaRawOnline
 
-| image:https://img.shields.io/website/https/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="https://www.mangareader.net"] | MangaReader | MangaBB
+| image:https://img.shields.io/website/https/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="https://www.mangareader.net"] | MangaReader | GoodManga, MangaBB
 
 | image:https://img.shields.io/website/http/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="http://www.mangareader.net"] |  | MangaReader
 
@@ -396,7 +394,7 @@ Exclusive: **93** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangayosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangayosh.com[link="https://mangayosh.com"] | MangaYosh | MangaYosh
 
-| image:https://img.shields.io/website/https/mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.co[link="https://mangazuki.co"] |  | MangaZuki
+| image:https://img.shields.io/website/https/mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.co[link="https://mangazuki.co"] | Mangazuki Scans | MangaZuki
 
 | image:https://img.shields.io/website/https/mangazuki.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.info[link="https://mangazuki.info"] | MangaZukiInfo | 
 
@@ -604,8 +602,6 @@ Exclusive: **93** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/tonarinoyj.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tonarinoyj.jp[link="https://tonarinoyj.jp"] | となりのヤングジャンプ (Tonari no Young Jump) | TonarinoYoungJump
 
-| image:https://img.shields.io/website/https/toomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toomics.com[link="https://toomics.com"] | Toomics (English) | 
-
 | image:https://img.shields.io/website/https/toonily.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonily.com[link="https://toonily.com"] | Toonily | 
 
 | image:https://img.shields.io/website/https/toonkor.pink.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonkor.pink[link="https://toonkor.pink"] |  | Toonkor
@@ -657,6 +653,8 @@ Exclusive: **93** (not supported in HakuNeko)
 | image:https://img.shields.io/website/https/www.wiemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.wiemanga.com[link="https://www.wiemanga.com"] | WieManga | WieManga
 
 | image:https://img.shields.io/website/https/wowescans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=wowescans.net[link="https://wowescans.net"] | Wowe Scans | WoweScans
+
+| image:https://img.shields.io/website/https/www4.9anime.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www4.9anime.to[link="https://www4.9anime.to"] | 9ANIME | 
 
 | image:https://img.shields.io/website/http/xanime-seduccion.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=xanime-seduccion.com[link="http://xanime-seduccion.com"] | XAnimeSeduccion | XAnimeSeduccion
 
