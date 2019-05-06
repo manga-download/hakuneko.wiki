@@ -1,6 +1,6 @@
 = Website Support (Comparison)
 
-Generated: 2019-05-06T17:32:42.667Z
+Generated: 2019-05-06T17:35:44.684Z
 
 == Summary
 
@@ -11,8 +11,8 @@ Exclusive: **68** (not supported in FMD)
 
 image:assets/logo-fmd.png[FMD] FMD::
 [%hardbreaks]
-Overall: **259**
-Exclusive: **90** (not supported in HakuNeko)
+Overall: **258**
+Exclusive: **89** (not supported in HakuNeko)
 
 == Details
 
@@ -236,11 +236,11 @@ Exclusive: **90** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leviatanscans.com[link="https://leviatanscans.com"] | LeviatanScans | LeviatanScans
 
+| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
+
 | image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/en"] | Lezhin (english) | 
 
 | image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
-
-| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com[link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
 
 | image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net[link="http://lhscan.net"] | LHScan | Lhscans
 
@@ -362,9 +362,7 @@ Exclusive: **90** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/mangaraw.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaraw.online[link="http://mangaraw.online"] | Mangaraw Online | MangaRawOnline
 
-| image:https://img.shields.io/website/https/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="https://www.mangareader.net"] | MangaReader | GoodManga, MangaBB
-
-| image:https://img.shields.io/website/http/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="http://www.mangareader.net"] |  | MangaReader
+| image:https://img.shields.io/website/https/www.mangareader.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangareader.net[link="https://www.mangareader.net"] | MangaReader | GoodManga, MangaBB, MangaReader
 
 | image:https://img.shields.io/website/https/mangareader.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangareader.site[link="https://mangareader.site"] |  | MangaReaderSite
 
