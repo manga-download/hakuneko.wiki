@@ -3,6 +3,7 @@
 `
 let dump = Engine.Connectors.map( c => {
     return {
+        id: c.id,
         label: c.label,
         website: c.url
     };
