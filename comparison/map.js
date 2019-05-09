@@ -19,7 +19,7 @@ let result = fmd.map(fmdEntry => {
 })
 .filter(entry => !entry.match)
 .sort((a, b) => {
-    return host(a) < host(b) ? -1 : 1;
+    return a.fmd < b.fmd ? -1 : 1;
 });
 
 fs.writeFileSync('map.json', JSON.stringify(result, null, 2));
