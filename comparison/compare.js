@@ -47,9 +47,9 @@ html = html.concat(result.map(entry => {
     let alt = new URL(entry.website).hostname;
     let label = encodeURIComponent(alt);
     let slug = entry.website.replace('://', '/');
-    let shield = `https://img.shields.io/website/${slug}.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=${label}`;
+    let shield = `https://img.shields.io/website/${slug}.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=${label}&maxAge=43200`;
     let row = '';
-    row += `| image:${shield}[link="${entry.website}"]`;
+    row += `| image:${shield}[${alt}, link="${entry.website}"]`;
     row += ` | ${entry.hakuneko}`;
     //row += ` | ${entry.hakuneko || '—'}`;
     row += ` | ${entry.fmd}`;
