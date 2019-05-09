@@ -1,17 +1,17 @@
 = Website Support (Comparison)
 
-Generated: 2019-05-08T21:13:59.395Z
+Generated: 2019-05-09T18:37:19.246Z
 
 == Summary
 
 image:assets/logo-hakuneko.png[HakuNeko] HakuNeko::
 [%hardbreaks]
-Overall: **326**
+Overall: **327**
 Exclusive: **66** (not supported in FMD)
 
 image:assets/logo-fmd.png[FMD] FMD::
 [%hardbreaks]
-Overall: **260**
+Overall: **261**
 Exclusive: **0** (not supported in HakuNeko)
 
 == Details
@@ -25,8 +25,6 @@ Exclusive: **0** (not supported in HakuNeko)
 | image:https://img.shields.io/website/https/3asq.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=3asq.org&maxAge=43200[3asq.org, link="https://3asq.org"] | 3asq (مانجا العاشق) | 3asqOrg
 
 | image:https://img.shields.io/website/https/www.8muses.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.8muses.com&maxAge=43200[www.8muses.com, link="https://www.8muses.com"] | 8muses | 8Muses
-
-| image:https://img.shields.io/website/https/9anime.live.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9anime.live&maxAge=43200[9anime.live, link="https://9anime.live"] | 9ANIME | 
 
 | image:https://img.shields.io/website/https/9hentai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=9hentai.com&maxAge=43200[9hentai.com, link="https://9hentai.com"] | 9hentai | 9hentai
 
@@ -238,15 +236,15 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leviatanscans.com&maxAge=43200[leviatanscans.com, link="https://leviatanscans.com"] | LeviatanScans | LeviatanScans
 
-| image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
-
 | image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
 
 | image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/en"] | Lezhin (english) | 
 
-| image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="http://lhscan.net"] | LHScan | Lhscans
+| image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
 
 | image:https://img.shields.io/website/https/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="https://lhscan.net"] | RawLH | 
+
+| image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="http://lhscan.net"] | LHScan | Lhscans
 
 | image:https://img.shields.io/website/https/lhtranslation.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhtranslation.net&maxAge=43200[lhtranslation.net, link="https://lhtranslation.net"] | LHTranslation | LHTranslation
 
@@ -454,6 +452,8 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.perveden.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.perveden.com&maxAge=43200[www.perveden.com, link="https://www.perveden.com"] | PervEden, PervEdenIT | PervEden, PervEden_IT
 
+| image:https://img.shields.io/website/https/www.plot-twistnf-scan.tk.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.plot-twistnf-scan.tk&maxAge=43200[www.plot-twistnf-scan.tk, link="https://www.plot-twistnf-scan.tk"] | Plot Twist No Fansub | PlotTwistNoFansub
+
 | image:https://img.shields.io/website/https/pocket.shonenmagazine.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pocket.shonenmagazine.com&maxAge=43200[pocket.shonenmagazine.com, link="https://pocket.shonenmagazine.com"] | マガジンポケット (Shonen Magazine Pocket) | 
 
 | image:https://img.shields.io/website/http/www.porncomix.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.porncomix.info&maxAge=43200[www.porncomix.info, link="http://www.porncomix.info"] | PornComix | PornComix
@@ -653,6 +653,8 @@ Exclusive: **0** (not supported in HakuNeko)
 | image:https://img.shields.io/website/https/www.wiemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.wiemanga.com&maxAge=43200[www.wiemanga.com, link="https://www.wiemanga.com"] | WieManga | WieManga
 
 | image:https://img.shields.io/website/https/wowescans.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=wowescans.net&maxAge=43200[wowescans.net, link="https://wowescans.net"] | Wowe Scans | WoweScans
+
+| image:https://img.shields.io/website/https/www4.9anime.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www4.9anime.to&maxAge=43200[www4.9anime.to, link="https://www4.9anime.to"] | 9ANIME | 
 
 | image:https://img.shields.io/website/http/xanime-seduccion.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=xanime-seduccion.com&maxAge=43200[xanime-seduccion.com, link="http://xanime-seduccion.com"] | XAnimeSeduccion | XAnimeSeduccion
 
