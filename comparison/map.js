@@ -16,12 +16,10 @@ let result = fmd.map(fmdEntry => {
         hakuneko: suggestions,
         match: suggestions.length === 1 && suggestions[0] === fmdEntry.id
     };
-});
-
-result.sort((a, b) => {
+})
+.filter(entry => !entry.match)
+.sort((a, b) => {
     return host(a) < host(b) ? -1 : 1;
 });
-
-console.log( result );
 
 fs.writeFileSync('map.json', JSON.stringify(result, null, 2));

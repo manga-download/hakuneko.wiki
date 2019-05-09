@@ -1,0 +1,545 @@
+[
+  {
+    "website": "http://www.3asq.info",
+    "fmd": "3asq",
+    "hakuneko": [
+      "mangalover-archive"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://3asq.org",
+    "fmd": "3asqorg",
+    "hakuneko": [
+      "mangalover"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://ac.qq.com",
+    "fmd": "acqqcom",
+    "hakuneko": [
+      "tencentcomic"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://api.ravens-scans.com",
+    "fmd": "ravensscans",
+    "hakuneko": [
+      "ravensscans-en",
+      "ravensscans-es"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://br.ninemanga.com",
+    "fmd": "ninemangabr",
+    "hakuneko": [
+      "ninemanga-br"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://www.comico.co.id",
+    "fmd": "comicocoid",
+    "hakuneko": [
+      "comicoid"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://darkskyprojects.org",
+    "fmd": "darkskyscan",
+    "hakuneko": [
+      "darkskyprojects"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://de.ninemanga.com",
+    "fmd": "ninemangade",
+    "hakuneko": [
+      "ninemanga-de"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://desu.me",
+    "fmd": "desume",
+    "hakuneko": [
+      "desu"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://doujins.com",
+    "fmd": "doujinscom",
+    "hakuneko": [
+      "doujins"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://dynasty-scans.com",
+    "fmd": "dynastyscans",
+    "hakuneko": [
+      "dynasty-scans"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://e-hentai.org",
+    "fmd": "e-hentai",
+    "hakuneko": [
+      "ehentai"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://en.ninemanga.com",
+    "fmd": "ninemanga",
+    "hakuneko": [
+      "ninemanga-en"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://es.ninemanga.com",
+    "fmd": "ninemangaes",
+    "hakuneko": [
+      "ninemanga-es"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://henchan.me",
+    "fmd": "hentaichanru",
+    "hakuneko": [
+      "henchan"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://hitomi.la",
+    "fmd": "hitomila",
+    "hakuneko": [
+      "hitomi"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://it.ninemanga.com",
+    "fmd": "ninemangait",
+    "hakuneko": [
+      "ninemanga-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.komikindo.web.id",
+    "fmd": "komikindowebid",
+    "hakuneko": [
+      "komikindoweb"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://leitor.net",
+    "fmd": "leitornet",
+    "hakuneko": [
+      "leitor"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://lhscan.net",
+    "fmd": "lhscans",
+    "hakuneko": [
+      "lhscan",
+      "rawlh"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://manga-online.biz",
+    "fmd": "mangaonlinebiz",
+    "hakuneko": [
+      "mangaonline"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://manga-tr.com",
+    "fmd": "manga-tr",
+    "hakuneko": [
+      "mangatr"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.manga.ae",
+    "fmd": "mangaae",
+    "hakuneko": [
+      "mangaarab"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://www.mangacanblog.com",
+    "fmd": "mangacan",
+    "hakuneko": [
+      "mangacanblog"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangachan.me",
+    "fmd": "mangachanru",
+    "hakuneko": [
+      "mangachan"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.mangaeden.com",
+    "fmd": "mangaeden",
+    "hakuneko": [
+      "mangaeden-en",
+      "mangaeden-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.mangaeden.com",
+    "fmd": "mangaeden_it",
+    "hakuneko": [
+      "mangaeden-en",
+      "mangaeden-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangaforall.com",
+    "fmd": "mangaf",
+    "hakuneko": [
+      "mangaforall"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangahub.io",
+    "fmd": "mangahubio",
+    "hakuneko": [
+      "mangahub"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://mangaichiscans.mokkori.fr",
+    "fmd": "mangaichiscan",
+    "hakuneko": [
+      "mangaichiscans"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangaindo.net",
+    "fmd": "mangaindonet",
+    "hakuneko": [
+      "mangaindo"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangaindo.web.id",
+    "fmd": "mangaindo",
+    "hakuneko": [
+      "mangaindoweb"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://manganelo.com",
+    "fmd": "manganelo",
+    "hakuneko": [
+      "manganel"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangapark.net",
+    "fmd": "mangaparkcom",
+    "hakuneko": [
+      "mangapark-en"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangapark.net",
+    "fmd": "mangaparknet",
+    "hakuneko": [
+      "mangapark-en"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangapark.net",
+    "fmd": "mangapark",
+    "hakuneko": [
+      "mangapark-en"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangapark.org",
+    "fmd": "mangaparkorg",
+    "hakuneko": [
+      "mangapark"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.mangareader.net",
+    "fmd": "mangabb",
+    "hakuneko": [
+      "mangareader"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.mangareader.net",
+    "fmd": "goodmanga",
+    "hakuneko": [
+      "mangareader"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangatoon.mobi",
+    "fmd": "mangatoonid",
+    "hakuneko": [
+      "mangatoon-cn",
+      "mangatoon-en",
+      "mangatoon-es",
+      "mangatoon-id",
+      "mangatoon-vi"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangatoon.mobi",
+    "fmd": "mangatoon",
+    "hakuneko": [
+      "mangatoon-cn",
+      "mangatoon-en",
+      "mangatoon-es",
+      "mangatoon-id",
+      "mangatoon-vi"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangatoon.mobi",
+    "fmd": "mangatooncn",
+    "hakuneko": [
+      "mangatoon-cn",
+      "mangatoon-en",
+      "mangatoon-es",
+      "mangatoon-id",
+      "mangatoon-vi"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangatoon.mobi",
+    "fmd": "mangatoonsp",
+    "hakuneko": [
+      "mangatoon-cn",
+      "mangatoon-en",
+      "mangatoon-es",
+      "mangatoon-id",
+      "mangatoon-vi"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangatoon.mobi",
+    "fmd": "mangatoonvi",
+    "hakuneko": [
+      "mangatoon-cn",
+      "mangatoon-en",
+      "mangatoon-es",
+      "mangatoon-id",
+      "mangatoon-vi"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://mangazuki.co",
+    "fmd": "mangazuki",
+    "hakuneko": [
+      "mangazuki-scans"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://mintmanga.com",
+    "fmd": "mintmangaru",
+    "hakuneko": [
+      "mintmanga"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://npscan.mangaea.net",
+    "fmd": "neoprojectscan",
+    "hakuneko": [
+      "neoprojectscans"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.perveden.com",
+    "fmd": "perveden",
+    "hakuneko": [
+      "perveden",
+      "perveden-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.perveden.com",
+    "fmd": "perveden_it",
+    "hakuneko": [
+      "perveden",
+      "perveden-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://raws.mangazuki.co",
+    "fmd": "mangazukiraws",
+    "hakuneko": [
+      "mangazuki-raws"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://readcomiconline.to",
+    "fmd": "readcomiconline",
+    "hakuneko": [
+      "kisscomic"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://readmanga.me",
+    "fmd": "readmangaru",
+    "hakuneko": [
+      "readmanga"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.readmng.com",
+    "fmd": "readmangatoday",
+    "hakuneko": [
+      "readmng"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://ru.ninemanga.com",
+    "fmd": "ninemangaru",
+    "hakuneko": [
+      "ninemanga-ru"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://seinagi.org",
+    "fmd": "seinagifansub",
+    "hakuneko": [
+      "seinagifansub-en",
+      "seinagifansub-es"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://selfmanga.ru",
+    "fmd": "selfmangaru",
+    "hakuneko": [
+      "selfmanga"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://sleepypandascans.co",
+    "fmd": "manhwaco",
+    "hakuneko": [
+      "sleepypandascans"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.sunday-webry.com",
+    "fmd": "sundaywebevery",
+    "hakuneko": [
+      "sundaywebry"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://translate.webtoons.com",
+    "fmd": "translatewebtoon",
+    "hakuneko": [
+      "linewebtoon-translate"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://www.universoyuri.com",
+    "fmd": "coyuhi",
+    "hakuneko": [
+      "universoyuri"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://web-ace.jp/youngaceup",
+    "fmd": "youngaceup",
+    "hakuneko": [
+      "webace",
+      "youngaceup"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.webtoons.com",
+    "fmd": "webtoons",
+    "hakuneko": [
+      "linewebtoon-en",
+      "linewebtoon-id",
+      "linewebtoon-th",
+      "linewebtoon-zh"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://yaoichan.me",
+    "fmd": "yaoichanru",
+    "hakuneko": [
+      "yaoichan"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.yuri-ism.net",
+    "fmd": "yuri-ism",
+    "hakuneko": [
+      "yuriism"
+    ],
+    "match": false
+  }
+]
