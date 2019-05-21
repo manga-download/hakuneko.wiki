@@ -15,4 +15,5 @@
 ** link:Quick-Reference#reader[Reader]
 * link:FAQ[FAQ]
 * link:Troubleshooting[Troubleshooting]
+* link:Manual-Website-Interaction[Manual Website Interaction]
 * link:Comparison[Supported Websites (Comparison)]

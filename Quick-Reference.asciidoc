@@ -81,7 +81,7 @@ The source must contain all of the selected tags (AND).
 <5> The list showing all sources based on the configured filters.
 Each source has a tooltip providing additional information.
 Each top right corner contains a link that will open the website of the source.
-This is useful to investigate problems or bypass protections such as CloudFlare, Captcha or even Account Login requirement.
+This is useful to investigate problems or bypass protections such as link:Manual-Website-Interaction[CloudFlare, Captcha or even Account Login requirement].
 Click a source to select it and close the source list.
 
 == Manga List
