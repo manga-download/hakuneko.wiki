@@ -441,6 +441,14 @@
     "match": false
   },
   {
+    "website": "https://pocketangelscans.com",
+    "fmd": "pocketangelscan",
+    "hakuneko": [
+      "pocketangelscans"
+    ],
+    "match": false
+  },
+  {
     "website": "https://api.ravens-scans.com",
     "fmd": "ravensscans",
     "hakuneko": [
