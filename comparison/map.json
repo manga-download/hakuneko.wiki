@@ -549,5 +549,13 @@
       "yuriism"
     ],
     "match": false
+  },
+  {
+    "website": "https://mangaarab.com",
+    "fmd": "انجا العرب(m arab)",
+    "hakuneko": [
+      "allmanga"
+    ],
+    "match": false
   }
 ]
