@@ -31,7 +31,7 @@ As a software developer the answer to my problem was quite simple:
 
 == When Naruto meets Nyan Cat
 
-As a result the first version was of my very own manga downloader tool was born and needed a cool name.
+As a result the first version of my very own manga downloader tool was born and needed a cool name.
 Anything including the terms _Manga_ and _Downloader_ seems way to boring, lets see... cats are always cool right (especially Nyan Cat)?
 The japanese word for cat is _Neko_, so far so good, but not good enough as a distinguishing name for my tool.
 How about combining it with another word like... _Black_ or _White_, which would lead to _KuroNeko_ or _ShiroNeko_?
