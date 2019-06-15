@@ -88,7 +88,7 @@
     "match": false
   },
   {
-    "website": "http://henchan.me",
+    "website": "http://h-chan.me",
     "fmd": "hentaichanru",
     "hakuneko": [
       "henchan"
@@ -104,10 +104,27 @@
     "match": false
   },
   {
+    "website": "https://hunterfansubscan.com",
+    "fmd": "hunterfansubscan",
+    "hakuneko": [
+      "hunterfansub"
+    ],
+    "match": false
+  },
+  {
     "website": "https://www.komikindo.web.id",
     "fmd": "komikindowebid",
     "hakuneko": [
       "komikindoweb"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://kyuroku.com",
+    "fmd": "kyuroku",
+    "hakuneko": [
+      "komikotaku",
+      "kyuroku"
     ],
     "match": false
   },
@@ -145,6 +162,14 @@
     "match": false
   },
   {
+    "website": "https://mangaarab.com",
+    "fmd": "mangaarab",
+    "hakuneko": [
+      "allmanga"
+    ],
+    "match": false
+  },
+  {
     "website": "https://www.mangareader.net",
     "fmd": "mangabb",
     "hakuneko": [
@@ -161,7 +186,7 @@
     "match": false
   },
   {
-    "website": "https://mangachan.me",
+    "website": "https://manga-chan.me",
     "fmd": "mangachanru",
     "hakuneko": [
       "mangachan"
@@ -343,6 +368,14 @@
     "match": false
   },
   {
+    "website": "https://www.mangazuki.online",
+    "fmd": "mangazukionline",
+    "hakuneko": [
+      "mangazuki-online"
+    ],
+    "match": false
+  },
+  {
     "website": "https://raws.mangazuki.co",
     "fmd": "mangazukiraws",
     "hakuneko": [
@@ -466,6 +499,14 @@
     "match": false
   },
   {
+    "website": "https://readcomicsonline.ru",
+    "fmd": "readcomicsonlineru",
+    "hakuneko": [
+      "readcomicsonline"
+    ],
+    "match": false
+  },
+  {
     "website": "http://readmanga.me",
     "fmd": "readmangaru",
     "hakuneko": [
@@ -507,6 +548,14 @@
     "match": false
   },
   {
+    "website": "https://tmohentai.com",
+    "fmd": "tmohentai",
+    "hakuneko": [
+      "tumangaonlinehentai"
+    ],
+    "match": false
+  },
+  {
     "website": "https://translate.webtoons.com",
     "fmd": "translatewebtoon",
     "hakuneko": [
@@ -526,7 +575,7 @@
     "match": false
   },
   {
-    "website": "http://yaoichan.me",
+    "website": "http://yaoi-chan.me",
     "fmd": "yaoichanru",
     "hakuneko": [
       "yaoichan"
@@ -547,14 +596,6 @@
     "fmd": "yuri-ism",
     "hakuneko": [
       "yuriism"
-    ],
-    "match": false
-  },
-  {
-    "website": "https://mangaarab.com",
-    "fmd": "انجا العرب(m arab)",
-    "hakuneko": [
-      "allmanga"
     ],
     "match": false
   }
