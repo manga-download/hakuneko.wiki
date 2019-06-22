@@ -8,14 +8,6 @@
     "match": false
   },
   {
-    "website": "https://3asq.org",
-    "fmd": "3asqorg",
-    "hakuneko": [
-      "mangalover"
-    ],
-    "match": false
-  },
-  {
     "website": "https://ac.qq.com",
     "fmd": "acqqcom",
     "hakuneko": [
@@ -104,14 +96,6 @@
     "match": false
   },
   {
-    "website": "https://hunterfansubscan.com",
-    "fmd": "hunterfansubscan",
-    "hakuneko": [
-      "hunterfansub"
-    ],
-    "match": false
-  },
-  {
     "website": "https://www.komikindo.web.id",
     "fmd": "komikindowebid",
     "hakuneko": [
@@ -137,15 +121,6 @@
     "match": false
   },
   {
-    "website": "http://lhscan.net",
-    "fmd": "lhscans",
-    "hakuneko": [
-      "lhscan",
-      "rawlh"
-    ],
-    "match": false
-  },
-  {
     "website": "https://manga-tr.com",
     "fmd": "manga-tr",
     "hakuneko": [
@@ -158,14 +133,6 @@
     "fmd": "mangaae",
     "hakuneko": [
       "mangaarab"
-    ],
-    "match": false
-  },
-  {
-    "website": "https://mangaarab.com",
-    "fmd": "mangaarab",
-    "hakuneko": [
-      "allmanga"
     ],
     "match": false
   },
@@ -368,14 +335,6 @@
     "match": false
   },
   {
-    "website": "https://www.mangazuki.online",
-    "fmd": "mangazukionline",
-    "hakuneko": [
-      "mangazuki-online"
-    ],
-    "match": false
-  },
-  {
     "website": "https://raws.mangazuki.co",
     "fmd": "mangazukiraws",
     "hakuneko": [
@@ -474,14 +433,6 @@
     "match": false
   },
   {
-    "website": "https://pocketangelscans.com",
-    "fmd": "pocketangelscan",
-    "hakuneko": [
-      "pocketangelscans"
-    ],
-    "match": false
-  },
-  {
     "website": "https://api.ravens-scans.com",
     "fmd": "ravensscans",
     "hakuneko": [
@@ -564,7 +515,7 @@
     "match": false
   },
   {
-    "website": "https://www.webtoons.com",
+    "website": "https://www.webtoons.com/en",
     "fmd": "webtoons",
     "hakuneko": [
       "linewebtoon-en",
