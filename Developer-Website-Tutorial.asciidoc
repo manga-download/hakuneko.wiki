@@ -148,7 +148,7 @@ If something went wrong, an error shall be shown in HakuNeko's developer console
 Still, it is not yet functional, when trying to interact with the website scraper it would just show an error.
 This chapter will provide more details on how the website scraper is supposed to be implemented.
 
-TIP: After starting HakuNeko leave it open so you can reload it by pressing the F5 key (while )the developer console must be focused). This will make it easier to update the application after making some changes to one of the source code files.
+TIP: After starting HakuNeko leave the application running so you can reload it by pressing the F5 key (while the developer console is focused). This will make it easier to update the application after making some changes to one of the source code files.
 
 === The Base Class
 
@@ -300,12 +300,77 @@ link:https://github.com/manga-download/hakuneko/commit/38c1bd3edd020d267ef557af7
 
 ==== Get paginated Manga List
 
-The previous example showed the sunnshine path, where all mangas are listed on a single page.
+The previous example showed the sunshine path, where all mangas are listed on a single page.
 In reality this is a rare case.
 Most websites are using pagination and some websites does not even provide a list at all.
 In this section the method will be improved to load a manga list from multiple pages.
+Since fate has decided that our webite for the tutorial also has more than a single page that provides a manga list (what a coincidence), we will just go on with this website.
+Actually there is another manga list for RAWs, so overall we got two pages with mangas, */series/list* and */raws/list* both of them having the same DOM structure so we can use the same CSS query.
 
 The idea is quite simple, instead of getting the manga list from a single page, we get all manga lists from multiple pages and join them together.
+For this purpose we will introduce a helper method that will recurse through each entry of a given list of manga page links and merge the result of each page link.
+The helper method must not make parallel requests, or the server may be overlaoded, which may lead to temporary server crash or getting IP banned.
+The final helper method will look very similar to the previous implemented method to get the manga list, except that we now added a list of page links and an abort condition for the recursion.
+Take your time to understand the following implementation, the comments shall help to grasp whats going on.
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getMangaListFromPages( mangaPageLinks, index ) {
+    // the index to determine which link from the given list shall be processed
+    index = index || 0;
+    let request = new Request( this.url + mangaPageLinks[ index ], this.requestOptions );
+    return this.fetchDOM( request, 'div#root div.container table.table tbody tr td:nth-of-type(2) a', 5 )
+    .then( data => {
+        // get the manga list for this certain page
+        let mangaList = data.map( element => {
+            return {
+                id: this.getRootRelativeOrAbsoluteLink( element, request.url ),
+                // append 'RAW' text to title to distinguish between translated title with same name
+                title: element.text.trim() + ( request.url.includes( '/raw' ) ? ' (RAW)' : '' )
+            };
+        } );
+        // abort condition
+        if( index < mangaPageLinks.length - 1 ) {
+            // the end of the list is not reached,
+            // so we merge the manga list with the one from the next page
+            return this._getMangaListFromPages( mangaPageLinks, index + 1 )
+            .then( mangas => mangaList.concat( mangas ) );
+        } else {
+            // the end of the list is reached, just return the manga list
+            return Promise.resolve( mangaList );
+        }
+    } );
+}
+----
+
+link:https://github.com/manga-download/hakuneko/commit/cf40b11c05e4e82efaf877d4d2658fb833792867[Related Commit on GitHub]
+
+Finally lets adjust the method that overwrites the method from the base class.
+Since the logic now has been moved to the new helper method, we just need to launch the helper method with a list of all manga pages and patiently wait for the result to relay it to the callback.
+In this example the manga page links are known, but many websites use paginaion with hundreds of page links.
+For those we would first try to extract the number of pages and then dynamically generate the page links which are relayed to our helper method.
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getMangaList( callback ) {
+    this._getMangaListFromPages( [ '/series/list', '/raws/list' ] )
+    .then( data => {
+        callback( null, data );
+    } )
+    .catch( error => {
+        console.error( error, this );
+        callback( error, undefined );
+    } );
+}
+----
+
+link:https://github.com/manga-download/hakuneko/commit/24a501f51ce10a38b0d82edf1a48120f355455d4[Related Commit on GitHub]
+
+Time to check if our hard work paid off.
+Start or reload HakuNeko and synchromize the manga list for our website again.
+The list should now show more entries then before and many of them should end wiht *(RAW)*.
 
 === Get the Chapter List from the Website
 
