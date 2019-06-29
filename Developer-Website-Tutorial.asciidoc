@@ -45,9 +45,9 @@ In this tutorial we will use the ID *mangazuki-archive* footnote:[Despite the do
 
 To add a new website scraper we need to create two new files and modify one existing file.
 
-link:https://github.com/manga-download/hakuneko/commit/d68aa24118c3b591423f73c2b4a9f7b4882657a8[Related commit on GitHub]
+link:https://github.com/manga-download/hakuneko/commit/d68aa24118c3b591423f73c2b4a9f7b4882657a8[Related Commit on GitHub]
 
-=== The Website Scraper Logic
+=== Business Logic for the Website Scraper
 
 The first thing to do is to create a new file that will contain all the scraping logic.
 Basically the location of the file doesn't matter, but for consistens all website scrapers shall be placed into the */web/lib/hakuneko/engine/base/connectors* directory of the repository.
@@ -85,7 +85,7 @@ Now lets create the file */web/lib/hakuneko/engine/base/connectors/mangazuki-arc
 </script>
 ----
 
-=== Logo for the Website List in the UI
+=== Logo for the Website Scraper
 
 Most websites have an icon / logo for better recognition.
 You may add this icon / logo, so it will also be shown in HakuNeko.
@@ -104,7 +104,11 @@ Now store the icon / logo in the */web/img/connectors* directory and use the ID 
 
 For our tutorial the file */web/img/connectors/mangazuki-archive* has been added.
 
-image:mangazuki-archive[PNG Logo @ 64x64]
+[.clearfix]
+--
+[.center]
+image::mangazuki-archive[width=64, title="Final PNG logo @ 64x64"]
+--
 
 === Register the Website Scraper to the Website List
 
@@ -136,33 +140,181 @@ this.register( new MangaZukiArchive() );
 this.register( new ManhuaBox() );
 ----
 
-== The Website Scraper File Structure
+== The Website Scraper Structure
 
 Congratulations, at this point the website scraper is now part of HakuNeko.
 You may run the `npm start` command to fire up HakuNeko and ensure the availibility of the new website scraper.
 If something went wrong, an error shall be shown in HakuNeko's developer console exposing more details.
 Still, it is not yet functional, when trying to interact with the website scraper it would just show an error.
+This chapter will provide more details on how the website scraper is supposed to be implemented.
 
 TIP: After starting HakuNeko leave it open so you can reload it by pressing the F5 key (while )the developer console must be focused). This will make it easier to update the application after making some changes to one of the source code files.
 
 === The Base Class
 
-Include ...
-Extends ...
-Significant methods ...
+First lets take a closer look into the created file */web/lib/hakuneko/engine/base/connectors/mangazuki-archive.html*.
+All website scrapers are based on the `Connector` class which contains many predefined fields and methods which can be re-used or overwritten.
+So in short a webscraper is nothing more than a specialization of the connector.
+To inherit the from the conector, i must first be included in the webscraper file.
+After that a new class is created that extends the `Connector` class.
+
+.mangazuki-archive.html
+[source,html]
+----
+<link rel="import" href="../connector.html">
+
+<script>
+    class MangaZukiArchive extends Connector {
+        /* non-relevant code */
+    }
+</script>
+----
+
+TODO: Quick Reference for significant methods of the base class
 
 === Initialization
 
-Let's take a closer look into the constructor ...
+Now lets take a closer look into the constructor.
+This is the place where initial fields will be overwritten.
+First we call `super()` this will call the `constructor()` of the base class.
+Now we can start overwriting fields.
+The following fields are mandatory:
+
+- The `id` field is the unique identifier which has already been discussed
+- The `label` field is the name of the website that will be shown in the UI
+- The `tags` field is a list of words describing the website (link:Quick-Reference#source-selection[used for filering]), it should at least contain the type (e.g. manga, webtoon, hentai, ...) and the language (e.g. english, japanese, korean, ...)
+- The `url` field is the URL of the website which is used as source, this is also the link that will be used when opening the website from within HakuNeko (e.g. for link:Manual-Website-Interaction[manual website interaction])
+
+TIP: Try to re-use tags from other website scrapers to avoid increasing the number of tags.
+If you introduce a new tag that is not yet used anzwhere else, it will be automatically added to the selection filter in the UI.
+
+.mangazuki-archive.html
+[source,javascript]
+----
+constructor() {
+    super();
+    super.id    = 'mangazuki-archive';
+    super.label = 'Mangazuki Archive';
+    this.tags   = [ 'webtoon', 'high-quality', 'multi-lingual', 'scanlation' ];
+    this.url    = 'https://beta.mangazuki.co';
+}
+----
 
 === Get the Manga List from the Website
 
-...
+Lets discuss the first method we are overwriting from the base class `_getMangaList( callback )`.
+This method is invoked whenever HakuNeko requests the manga list, e.g. when the user clicks on the synchronize button.
+It will receive a callback function as parameter that will relay our scraping result back to HakuNeko when our operation is complete.
+
+The `callback( error, mangaList )` function requires two parameters.
+The error which must be set to an object of type `Error` when we failed to get the manga list, or to `null` on success.
+The second parameter is the list of mangas that we scraped from the website.
+The list is a collection of simple manga objects where each object has an `id` and a `title`, both of them of type `string`.
+The `id` must be set to something that we can use to determine the chapters belonging to the manga, usually this would be the path of the URL for the manga page on the website (e.g. */series/perfect-half*).
+The `title` is the name of the manga that will be shown in the UI and also the name of the folder when downloading chapters.
+
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getMangaList( callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `mangaList` parameters.
+
+Lets start with a simple fake list to see how this works.
+First we create a dummy manga list and then we relay it to HakuNeko.
+Change the corresponding method of our website scraper file to the following code:
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getMangaList( callback ) {
+    let mangaList = [
+        {
+            id: 'dragonball',
+            title: 'Tutorial: Dragonball'
+        },
+        {
+            id: 'onepiece',
+            title: 'Tutorial: One Piece'
+        }
+    ];
+    callback( null, mangaList );
+}
+----
+
+After changing the source code, start HakuNeko (or reload the application if already running), select our added website scraper and click the synchronize button.
+The result should look like this:
+
+[.clearfix]
+--
+[.center]
+image::developer-tutorial-mangas.png[width=360, title="List with fake entries"]
+--
+
+So far so good, but now it's time for the real deal.
+Head over to your favorite browser and open the website.
+On the website lets search for a page that looks like it is listing mangas.
+For our tutorial link:https://beta.mangazuki.co/series/list[] looks very promising.
+Now inspect the page and find a way to extract the manga titles and IDs out of the page hat we need for our manga list.
+This is where your web-development skills and experience are required.
+In this case a simple CSS selector such as `div#root div.container table.table tbody tr td:nth-of-type(2) a` seems very appropriate to get the elements that we are after.
+
+[.clearfix]
+--
+[.center]
+image::developer-tutorial-investigation.png[width=720, title="Website investigation"]
+--
+
+It will provide the URL for each manga which can be used as `id` and also the name which can can used as `title`.
+Fortunately the base class provides the `fetchDOM( request, query, retries )` convenience method to fetch a web page, build the DOM, run a CSS query and returns a `Promise` with the list of nodes when resolved, or an error when rejected.
+This method requires an object of type `Request` as first parameter.
+To create a request we need two things, an URL and some options to configure the request.
+The URL is known, it can be assembled by `this.url + '/series/list'` (remember initialization of the `url` field in constructor).
+The base class also provides some default `requestOptions` which can be used.
+The only thing that is left is to convert the node list into a list of manga objects which can be done by simple mapping.
+Since we don't know what type of link we get in the anchor element (FQN, absolute, relative, protocol independent, ...), we could use anoher convenience method from the base class.
+The method `getRootRelativeOrAbsoluteLink( reference, base )` will return a relative path if the link points hostname of the given base URL, otherwise the full qualified name will be returned.
+Putting all this together and turn it into code will look like this:
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getMangaList( callback ) {
+    let request = new Request( this.url + '/series/list', this.requestOptions );
+    this.fetchDOM( request, 'div#root div.container table.table tbody tr td:nth-of-type(2) a' )
+    .then( data => {
+        let mangaList = data.map( element => {
+            return {
+                id: this.getRootRelativeOrAbsoluteLink( element, request.url ),
+                title: element.text.trim()
+            };
+        } );
+        callback( null, mangaList );
+    } )
+    .catch( error => {
+        console.error( error, this );
+        callback( error, undefined );
+    } );
+}
+----
+
+Now start or reload HakuNeko again and synchronize the manga list.
+Instead of the fake entries, the mangas from the website are now shown.
+
+link:https://github.com/manga-download/hakuneko/commit/38c1bd3edd020d267ef557af7b38709c17c453e6[Related Commit on GitHub]
+
+==== Get paginated Manga List
+
+The previous example showed the sunnshine path, where all mangas are listed on a single page.
+In reality this is a rare case.
+Most websites are using pagination and some websites does not even provide a list at all.
+In this section the method will be improved to load a manga list from multiple pages.
+
+The idea is quite simple, instead of getting the manga list from a single page, we get all manga lists from multiple pages and join them together.
 
 === Get the Chapter List from the Website
 
 ...
 
 === Get the Image Links from the Website
+
+...
+
+==== Get protected Image Links
 
 ...
