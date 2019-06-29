@@ -35,9 +35,9 @@ Since the ID cannot be changed at a later time (it would break functionality) se
 
 Furthermore the ID shall obey the following rules:
 
-- the ID must be unique (no other website scraper must use the same ID)
-- the ID must only contain lowercase letters, numbers and the characters *_* and *-*
-- the ID must always start with a lowercase letter (this restriction will be lifted with HakuNeko 5.0)
+- The ID must be unique (no other website scraper must use the same ID)
+- The ID must only contain lowercase letters, numbers and the characters *_* and *-*
+- The ID must always start with a lowercase letter (this restriction will be lifted with HakuNeko 5.0)
 
 In this tutorial we will use the ID *mangazuki-archive* footnote:[Despite the domain name *beta.mangazuki.co*, it contains only older releases which are not available on the current website. This might be an artifact of an attempt to update the website. Therefore the identifier *mangazuki-archive* is choosen.]
 
@@ -56,7 +56,7 @@ The filename doesn't matter, but to make it easier for the developers it is reco
 Now lets create the file */web/lib/hakuneko/engine/base/connectors/mangazuki-archive.html* with a bare minimum of boilerplate code which will be discussed in more detil within the next chapters:
 
 .mangazuki-archive.html
-[source,html+javascript]
+[source,html]
 ----
 <link rel="import" href="../connector.html">
 
@@ -92,10 +92,10 @@ You may add this icon / logo, so it will also be shown in HakuNeko.
 First head over to the website in the browser and search for the icon.
 There are various approaches to find and extract the icon / logo:
 
-- save it directly from the website using the browser
-- searching the source code of the website for certain images such as favicon, touch icon, ...
-- observing the network traffic for images
-- try to append the default favicon name to the website domain *https://beta.mangazuki.co/favicon.ico*
+- Save it directly from the website using the browser
+- Searching the source code of the website for certain images such as favicon, touch icon, ...
+- Observing the network traffic for images
+- Try to append the default favicon name to the website domain *https://beta.mangazuki.co/favicon.ico*
 
 Now download the icon / logo to your machine and.
 The icon / logo should be small (1~16 KB @ 64x64 pixel) to prevent performance loss.
