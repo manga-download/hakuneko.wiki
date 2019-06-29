@@ -548,6 +548,6 @@ This chapter explains the use case when the image links cannot be used directly,
 
 _COMING SOON_
 
-=== Realize Copy & Paste Support
+=== Realize Copy and Paste Support
 
 _COMING SOON_

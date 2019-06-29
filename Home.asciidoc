@@ -32,4 +32,4 @@
 *** link:Developer-Website-Tutorial#get-the-manga-list-from-the-website[Get the Manga List from the Website]
 *** link:Developer-Website-Tutorial#get-the-chapter-list-from-the-website[Get the Chapter List from the Website]
 *** link:Developer-Website-Tutorial#get-the-image-links-from-the-website[Get the Image Links from the Website]
-*** link:Developer-Website-Tutorial#realize-copy--paste-support[Realize Copy & Paste Support]
+*** link:Developer-Website-Tutorial#realize-copy-and-paste-support[Realize Copy & Paste Support]
