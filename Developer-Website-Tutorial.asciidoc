@@ -27,6 +27,7 @@ To follow this tutorial, the following requirements shall be met:
 - Advanced knowledge of web-development (HTTP protocol, HTML, JavaScript, JSON, CSS selectors, ...)
 - Experience with browser integrated developer tools (Inspector, Console, Network Monitor, ...)
 - Good understanding of object oriented programming (OOP)
+- Patience, go slowly through this tutorial step by step, don't rush
 
 == Determine an Identifier for the new Website Scraper
 
