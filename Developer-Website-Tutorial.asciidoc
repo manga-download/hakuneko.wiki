@@ -24,8 +24,9 @@ however the concepts will still work.
 To follow this tutorial, the following requirements shall be met:
 
 - HakuNeko is link:Developer-Manual[ready for local development]
-- Basic knowledge of web-development (HTTP protocol, HTML, JavaScript, JSON, CSS selectors, ...)
-- Understanding of object oriented programming (OOP)
+- Advanced knowledge of web-development (HTTP protocol, HTML, JavaScript, JSON, CSS selectors, ...)
+- Experience with browser integrated developer tools (Inspector, Console, Network Monitor, ...)
+- Good understanding of object oriented programming (OOP)
 
 == Determine an Identifier for the new Website Scraper
 
@@ -209,8 +210,8 @@ It will receive a callback function as parameter that will relay our scraping re
 The `callback( error, mangaList )` function requires two parameters.
 The error which must be set to an object of type `Error` when we failed to get the manga list, or to `null` on success.
 The second parameter is the list of mangas that we scraped from the website.
-The list is a collection of simple manga objects where each object has an `id` and a `title`, both of them of type `string`.
-The `id` must be set to something that we can use to determine the chapters belonging to the manga, usually this would be the path of the URL for the manga page on the website (e.g. */series/perfect-half*).
+The list is a collection of simple manga objects, where each object has an `id` and a `title` property, all of type `string`.
+The `id` must be set to something that we can use later to determine the chapters belonging to the manga, usually this would be the path of the URL for the manga page on the website (e.g. */series/perfect-half*).
 The `title` is the name of the manga that will be shown in the UI and also the name of the folder when downloading chapters.
 
 NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getMangaList( callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `mangaList` parameters.
@@ -246,12 +247,13 @@ The result should look like this:
 image::developer-tutorial-mangas.png[width=360, title="List with fake entries"]
 --
 
+
 So far so good, but now it's time for the real deal.
 Head over to your favorite browser and open the website.
 On the website lets search for a page that looks like it is listing mangas.
 For our tutorial link:https://beta.mangazuki.co/series/list[] looks very promising.
 Now inspect the page and find a way to extract the manga titles and IDs out of the page hat we need for our manga list.
-This is where your web-development skills and experience are required.
+This is where your web-development skills and browser-tools experience are required.
 In this case a simple CSS selector such as `div#root div.container table.table tbody tr td:nth-of-type(2) a` seems very appropriate to get the elements that we are after.
 
 [.clearfix]
@@ -259,6 +261,7 @@ In this case a simple CSS selector such as `div#root div.container table.table t
 [.center]
 image::developer-tutorial-investigation.png[width=720, title="Website investigation"]
 --
+
 
 It will provide the URL for each manga which can be used as `id` and also the name which can can used as `title`.
 Fortunately the base class provides the `fetchDOM( request, query, retries )` convenience method to fetch a web page, build the DOM, run a CSS query and returns a `Promise` with the list of nodes when resolved, or an error when rejected.
@@ -374,7 +377,97 @@ The list should now show more entries then before and many of them should end wi
 
 === Get the Chapter List from the Website
 
-...
+At this point the HakuNeko can get the manga list from the website, but when selecting a manga chapter loading fails (as expected).
+So the next step would be to overwrite our second method from the base class `_getChapterList( manga, callback )`.
+This method is invoked whenever HakuNeko requests the chapter list, e.g. when the user selects a manga from the manga list.
+It will receive the manga object and a callback function as parameters, which will relay our scraping result back to HakuNeko when our operation is complete.
+
+The manga object is one of those from the list that we created in our first method, so we know it has an `id` and `title` property.
+Based on the `id` of the manga object we now need to find the corresponding chapters (and thats why it is so important to provide a useful `id` in the first method, because we are now the consumer of this property).
+
+The `callback( error, chapterList )` function requires two parameters.
+The error which must be set to an object of type `Error` when we failed to get the chapter list, or to `null` on success.
+The second parameter is the list of chapters that we scraped from the website.
+The list is a collection of simple chapter objects, where each object has an `id`, a `title` and a `language` property, all of type `string`.
+The `id` must be set to something that we can use later to determine the images belonging to the chapter, usually this would be the path of the URL for the chapter page on the website (e.g. */series/perfect-half/75*).
+The `title` is the number or/and the name of the chapter that will be shown in the UI and also the name of the folder/archive when downloading images.
+
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getChapterList( manga, callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `chapterList` parameters.
+
+Lets start again with a simple fake implementation to see how it works.
+First we create a dummy chapter list and then we relay it to HakuNeko.
+This time we add some spice by including manga specific information such as the title.
+Change the corresponding method of our website scraper file to the following code:
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getChapterList( manga, callback ) {
+    let chapterList = [
+        {
+            id: manga.id + '/ch1',
+            title: manga.title + ' - Chapter 001'
+        },
+        {
+            id: manga.id + '/ch2',
+            title: manga.title + ' - Chapter 002'
+        }
+    ];
+    callback( null, chapterList );
+}
+----
+
+After changing the source code, start HakuNeko (or reload the application if already running), select our added website scraper and select any of the manga from the list.
+The result should look like this:
+
+[.clearfix]
+--
+[.center]
+image::developer-tutorial-chapters.png[width=360, title="List with fake entries"]
+--
+
+
+I guess you know the drill already.
+Time to implement this method for real, so lets open and investigate any chapter page on the website.
+After a brief analysis i came up with the `div#root div.column table.table tbody tr td:nth-of-type(2) a` CSS query to find the chapter links on the page.
+We already discussed all the related stuff in link:#get-the-manga-list-from-the-website[Get the Manga List from the Website], except the `language` property which was not present in the manga object.
+This property is exclusively used for filtering the chapter list by language in the UI, usually you can just assign an empty string to it.
+It would only be helpful for websites that have chapters in different languages for the same manga (e.g. MangaDex).
+In this case you also need to extract the language for each chapter from the website.
+It's time to update our method to get the chapter list.
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getChapterList( manga, callback ) {
+    let request = new Request( this.url + manga.id, this.requestOptions );
+    this.fetchDOM( request, 'div#root div.column table.table tbody tr td:nth-of-type(2) a' )
+    .then( data => {
+        let chapterList = data.map( element => {
+            return {
+                id: this.getRootRelativeOrAbsoluteLink( element, request.url ),
+                title: element.text.replace( manga.title, '' ).trim(),
+                language: ''
+            };
+        } );
+        callback( null, chapterList );
+    } )
+    .catch( error => {
+        console.error( error, manga );
+        callback( error, undefined );
+    } );
+}
+----
+
+link:https://github.com/manga-download/hakuneko/commit/81aa0bbc287a51268559c84fdfd58ff355262cac[Related Commit on GitHub]
+
+To verify if the chapters are correctly loaded, start or reload HakuNeko and select our added website scraper and select any of the manga from the list.
+Instead of the fake entries, the chapters from the manga are now shown.
+
+==== Get paginated Chapter List
+
+This would be analogous to link:#get-paginated-manga-list[Get paginated Manga List], by introducing a recursive helper method such as `_getChapterListFromPages( manga, chapterPageLinks, index )`.
+Since the website for our tutorial does not have paginated chapters and i'm convinced you are smart enough to figure out how this would be done, i will take the liberty to skip this section for the time being.
 
 === Get the Image Links from the Website
 
