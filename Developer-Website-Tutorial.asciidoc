@@ -1,4 +1,4 @@
-= Tutorial for adding a Website
+= Tutorial for adding a Website Scraper
 
 :toc:
 :numbered:
