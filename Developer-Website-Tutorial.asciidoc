@@ -471,8 +471,83 @@ Since the website for our tutorial does not have paginated chapters and i'm conv
 
 === Get the Image Links from the Website
 
-...
+Almost there, but we still need to add the functionality to download the images for a chapter.
+For this the method `_getPageList( manga, chapter, callback )` needs to be filled with something useful.
+This method is invoked whenever HakuNeko requests the page list, e.g. when the user want to preview or download a chapter from the chapter list.
+It will receive the manga object, the chapter object and a callback function as parameters, which will relay our scraping result back to HakuNeko when our operation is complete.
+
+The manga object is one of those from the list that we created in our first method and the chapter object is one of those from the list that we created in our second method, so we know both of them have the `id` and `title` property.
+Based on the `id` of the chapter and manga object we now need to find the corresponding images (and thats why it is so important to provide a useful `id` in the first and second method, because we are now the consumer of this property).
+
+The `callback( error, pageList )` function requires two parameters.
+The error which must be set to an object of type `Error` when we failed to get the page list, or to `null` on success.
+The second parameter is the list of pages that we scraped from the website.
+The list is a collection of simple image links of type `string`.
+
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getPageList( manga, chapter, callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `pageList` parameters.
+
+WARNING: When using CSS query to find all image elements in the DOM, you need to use the tag `source` instead of `img`. The method `fetchDOM` will internally replace the `img` tags to improve performance.
+
+I spare you the fake implementation, so directly jump to the browser and open any chapter of the website to investigate how to get those precious images.
+Unforunately this time there are no image elements which could be found with a CSS query, but instead the images are loaded by XHR and then drawn on a canvas, probably to avoid of being scraped (you can discover this in the network monitor of your browser development console).
+Peeking in the source reveals that the image links can be extracted from some JavaScript that is embedded into the page.
+Without going into details here is the JavaScript that can be injected into the page (e.g. through the developer console of the browser):
+
+[source,javascript]
+----
+Object.keys(__APOLLO_STATE__)
+    .filter(property => property.startsWith('File:'))
+    .map(property => new URL('/file/' + __APOLLO_STATE__[property]._id, location.origin).href)
+----
+
+Since we cannot use `fetchDOM` this time, it is the perfect opportunity to introduce you to the `Engine.Request.fetchUI( request, script )` method, which is especially designed to cope with websites using complex JavaScript frameworks or trying hard to block manga downloaders such as HakuNeko.
+Basically this method will fire up a browser, navigate to the requested URL and then allows us to interact with the page.
+In our case we will use this method to inject the JavaScript from above to extract our image links directly from the page.
+There are not so much differences compared to `fetchDOM` except, that we now inject JavaScript instead of a CSS query.
+Furthermore we will wrap the JavaScript into a `Promise` for the following two reasons.
+Internally the `fetchUI` method works with promises as result and the promise will also provide better error handling for unexpected exceptions.
+
+.mangazuki-archive.html
+[source,javascript]
+----
+_getPageList( manga, chapter, callback ) {
+    let script = `
+        new Promise( resolve => {
+            let makeLink = property => {
+                let path = '/file/' + __APOLLO_STATE__[property]._id;
+                return new URL( path, location.origin ).href;
+            };
+            let result = Object.keys( __APOLLO_STATE__ );
+            result = result.filter( property => property.startsWith( 'File:' ) );
+            result = result.map( property => makeLink( property ) );
+            resolve( result );
+        } );
+    `;
+    let request = new Request( this.url + chapter.id, this.requestOptions );
+    Engine.Request.fetchUI( request, script )
+    .then( data => {               
+        callback( null, data );
+    } )
+    .catch( error => {
+        console.error( error, chapter );
+        callback( error, undefined );
+    } );
+}
+----
+
+link:https://github.com/manga-download/hakuneko/commit/134626eb1685fd37085c37cc1511073168753c45[Related Commit on GitHub]
+
+And again, start or reload HakuNeko and select our added website scraper and select any of the manga from the list.
+Now click on the preview button of any chapter in the chapter list and see if the images are loaded correctly.
+Click the download button of any other chapter to verify that the download is also working correctly.
+Congratulations, another website scraper has found its way into HakuNeko.
 
 ==== Get protected Image Links
 
-...
+This chapter explains the use case when the image links cannot be used directly, because the images are encrypted or require a certain setup of the HTTP protocl (e.g. header fields such as referer)
+
+_COMING SOON_
+
+=== Realize Copy & Paste Support
+
+_COMING SOON_
