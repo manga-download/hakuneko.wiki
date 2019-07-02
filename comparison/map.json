@@ -96,6 +96,15 @@
     "match": false
   },
   {
+    "website": "https://www.komikgue.com",
+    "fmd": "komikgue",
+    "hakuneko": [
+      "komikgue",
+      "komikzone"
+    ],
+    "match": false
+  },
+  {
     "website": "https://www.komikindo.web.id",
     "fmd": "komikindowebid",
     "hakuneko": [
@@ -117,6 +126,14 @@
     "fmd": "leitornet",
     "hakuneko": [
       "leitor"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://www.maid.my.id",
+    "fmd": "maidmangaid",
+    "hakuneko": [
+      "maid"
     ],
     "match": false
   },
