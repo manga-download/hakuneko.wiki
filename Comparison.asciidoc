@@ -1,17 +1,17 @@
 = Website Support (Comparison)
 
-Generated: 2019-07-02T19:28:08.619Z
+Generated: 2019-07-28T08:38:30.140Z
 
 == Summary
 
 image:assets/logo-hakuneko.png[HakuNeko] HakuNeko::
 [%hardbreaks]
-Overall: **379**
-Exclusive: **129** (not supported in FMD)
+Overall: **392**
+Exclusive: **110** (not supported in FMD)
 
 image:assets/logo-fmd.png[FMD] FMD::
 [%hardbreaks]
-Overall: **250**
+Overall: **282**
 Exclusive: **0** (not supported in HakuNeko)
 
 == Details
@@ -20,9 +20,11 @@ Exclusive: **0** (not supported in HakuNeko)
 |===
 | Website | HakuNeko | FMD
 
+| image:https://img.shields.io/website/http/www.11toon.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.11toon.com&maxAge=43200[www.11toon.com, link="http://www.11toon.com"] | 11toon | 11Toon
+
 | image:https://img.shields.io/website/http/www.3asq.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.3asq.info&maxAge=43200[www.3asq.info, link="http://www.3asq.info"] | 3asq (مانجا العاشق) - Archive | 3asq
 
-| image:https://img.shields.io/website/https/3asq.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=3asq.org&maxAge=43200[3asq.org, link="https://3asq.org"] | 3asq (مانجا العاشق) | 
+| image:https://img.shields.io/website/https/3asq.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=3asq.org&maxAge=43200[3asq.org, link="https://3asq.org"] | 3asq (مانجا العاشق) | 3asqOrg
 
 | image:https://img.shields.io/website/https/www.8muses.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.8muses.com&maxAge=43200[www.8muses.com, link="https://www.8muses.com"] | 8muses | 8Muses
 
@@ -52,11 +54,11 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/www.authrone.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.authrone.com&maxAge=43200[www.authrone.com, link="http://www.authrone.com"] | Authrone | Authrone
 
-| image:https://img.shields.io/website/https/www.azoramanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.azoramanga.com&maxAge=43200[www.azoramanga.com, link="https://www.azoramanga.com"] | أزورا مانج (AZORA MANGA) | 
+| image:https://img.shields.io/website/https/www.azoramanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.azoramanga.com&maxAge=43200[www.azoramanga.com, link="https://www.azoramanga.com"] | أزورا مانج (AZORA MANGA) | AzoraManga
 
 | image:https://img.shields.io/website/https/bacamanga.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bacamanga.co&maxAge=43200[bacamanga.co, link="https://bacamanga.co"] | BacaManga | BacaManga
 
-| image:https://img.shields.io/website/https/bato.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bato.to&maxAge=43200[bato.to, link="https://bato.to"] | Batoto (by MangaWindow) | Batoto
+| image:https://img.shields.io/website/https/bato.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=bato.to&maxAge=43200[bato.to, link="https://bato.to"] | Batoto (by MangaWindow) | 
 
 | image:https://img.shields.io/website/https/beta.mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=beta.mangazuki.co&maxAge=43200[beta.mangazuki.co, link="https://beta.mangazuki.co"] | Mangazuki Archive | 
 
@@ -78,11 +80,13 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/cm-scans.shounen-ai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=cm-scans.shounen-ai.net&maxAge=43200[cm-scans.shounen-ai.net, link="http://cm-scans.shounen-ai.net"] | CanisMajorScans | CanisMajorScans
 
-| image:https://img.shields.io/website/http/www.cmreader.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.cmreader.info&maxAge=43200[www.cmreader.info, link="http://www.cmreader.info"] | ChibiManga | 
+| image:https://img.shields.io/website/http/www.cmreader.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.cmreader.info&maxAge=43200[www.cmreader.info, link="http://www.cmreader.info"] | ChibiManga | ChibiManga
 
 | image:https://img.shields.io/website/https/comic-days.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comic-days.com&maxAge=43200[comic-days.com, link="https://comic-days.com"] | コミックDAYS (Comic Days) | 
 
 | image:https://img.shields.io/website/https/www.comic-earthstar.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.comic-earthstar.jp&maxAge=43200[www.comic-earthstar.jp, link="https://www.comic-earthstar.jp"] | コミック　アース・スター (Comic Earth Star) | 
+
+| image:https://img.shields.io/website/https/comic-gardo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comic-gardo.com&maxAge=43200[comic-gardo.com, link="https://comic-gardo.com"] | コミックガルド (Comic Gardo) | 
 
 | image:https://img.shields.io/website/https/comic-meteor.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=comic-meteor.jp&maxAge=43200[comic-meteor.jp, link="https://comic-meteor.jp"] | COMICメテオ (COMIC Meteor) | 
 
@@ -106,7 +110,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.crunchyroll.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.crunchyroll.com&maxAge=43200[www.crunchyroll.com, link="https://www.crunchyroll.com"] | CrunchyManga (Premium*) | 
 
-| image:https://img.shields.io/website/https/darkskyprojects.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=darkskyprojects.org&maxAge=43200[darkskyprojects.org, link="https://darkskyprojects.org"] | DarkSky Projects | DarkSkyScan
+| image:https://img.shields.io/website/https/darkskyprojects.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=darkskyprojects.org&maxAge=43200[darkskyprojects.org, link="https://darkskyprojects.org"] | DarkSky Projects | DarkskyProjects
 
 | image:https://img.shields.io/website/http/de.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=de.ninemanga.com&maxAge=43200[de.ninemanga.com, link="http://de.ninemanga.com"] | NineMangaDE | NineMangaDE
 
@@ -120,13 +124,15 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/doujins.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=doujins.com&maxAge=43200[doujins.com, link="https://doujins.com"] | Doujins | DoujinsCom
 
-| image:https://img.shields.io/website/https/doujinyosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=doujinyosh.com&maxAge=43200[doujinyosh.com, link="https://doujinyosh.com"] | DoujinYosh | 
+| image:https://img.shields.io/website/https/doujinyosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=doujinyosh.com&maxAge=43200[doujinyosh.com, link="https://doujinyosh.com"] | DoujinYosh | DoujinYosh
 
 | image:https://img.shields.io/website/https/dynasty-scans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=dynasty-scans.com&maxAge=43200[dynasty-scans.com, link="https://dynasty-scans.com"] | DynastyScans | DynastyScans
 
 | image:https://img.shields.io/website/https/e-hentai.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=e-hentai.org&maxAge=43200[e-hentai.org, link="https://e-hentai.org"] | E-Hentai | E-Hentai
 
 | image:https://img.shields.io/website/http/en.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=en.ninemanga.com&maxAge=43200[en.ninemanga.com, link="http://en.ninemanga.com"] | NineMangaEN | NineManga
+
+| image:https://img.shields.io/website/https/es.leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=es.leviatanscans.com&maxAge=43200[es.leviatanscans.com, link="https://es.leviatanscans.com"] | LeviatanScans (Spanish) | 
 
 | image:https://img.shields.io/website/http/es.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=es.ninemanga.com&maxAge=43200[es.ninemanga.com, link="http://es.ninemanga.com"] | NineMangaES | NineMangaES
 
@@ -148,15 +154,17 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.getmanhwa.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.getmanhwa.com&maxAge=43200[www.getmanhwa.com, link="https://www.getmanhwa.com"] | GetManhwa | 
 
-| image:https://img.shields.io/website/https/global.toomics.com/tc.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com&maxAge=43200[global.toomics.com, link="https://global.toomics.com/tc"] | Toomics (Traditional Chinese) | 
+| image:https://img.shields.io/website/https/global.toomics.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com&maxAge=43200[global.toomics.com, link="https://global.toomics.com/en"] | Toomics (English) | 
 
 | image:https://img.shields.io/website/https/global.toomics.com/sc.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com&maxAge=43200[global.toomics.com, link="https://global.toomics.com/sc"] | Toomics (Simplified Chinese) | 
 
-| image:https://img.shields.io/website/https/global.toomics.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com&maxAge=43200[global.toomics.com, link="https://global.toomics.com/en"] | Toomics (English) | 
+| image:https://img.shields.io/website/https/global.toomics.com/tc.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=global.toomics.com&maxAge=43200[global.toomics.com, link="https://global.toomics.com/tc"] | Toomics (Traditional Chinese) | 
 
 | image:https://img.shields.io/website/https/gmanga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=gmanga.me&maxAge=43200[gmanga.me, link="https://gmanga.me"] | GManga | GManga
 
-| image:https://img.shields.io/website/https/godsrealmscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=godsrealmscan.com&maxAge=43200[godsrealmscan.com, link="https://godsrealmscan.com"] | God's Realm Scan | 
+| image:https://img.shields.io/website/http/www.gntai.xyz.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.gntai.xyz&maxAge=43200[www.gntai.xyz, link="http://www.gntai.xyz"] | GNTAI | 
+
+| image:https://img.shields.io/website/https/godsrealmscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=godsrealmscan.com&maxAge=43200[godsrealmscan.com, link="https://godsrealmscan.com"] | God's Realm Scan | GodsRealmScan
 
 | image:https://img.shields.io/website/https/goldenmangas.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=goldenmangas.site&maxAge=43200[goldenmangas.site, link="https://goldenmangas.site"] | GoldenMangas | 
 
@@ -164,7 +172,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/hamtruyen.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hamtruyen.com&maxAge=43200[hamtruyen.com, link="https://hamtruyen.com"] | HamTruyen | HamTruyen
 
-| image:https://img.shields.io/website/https/hanascan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hanascan.com&maxAge=43200[hanascan.com, link="https://hanascan.com"] | HanaScan | 
+| image:https://img.shields.io/website/https/hanascan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hanascan.com&maxAge=43200[hanascan.com, link="https://hanascan.com"] | HanaScan | HanaScan
 
 | image:https://img.shields.io/website/https/happyteascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=happyteascans.com&maxAge=43200[happyteascans.com, link="https://happyteascans.com"] | Happy Tea Scans | 
 
@@ -196,15 +204,15 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/hotchocolatescans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hotchocolatescans.com&maxAge=43200[hotchocolatescans.com, link="http://hotchocolatescans.com"] | HotChocolateScans | HotChocolateScans
 
-| image:https://img.shields.io/website/https/hunterfansubscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hunterfansubscan.com&maxAge=43200[hunterfansubscan.com, link="https://hunterfansubscan.com"] | Hunter Fansub | 
+| image:https://img.shields.io/website/https/hunterfansubscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=hunterfansubscan.com&maxAge=43200[hunterfansubscan.com, link="https://hunterfansubscan.com"] | Hunter Fansub | HunterFansubScan
 
 | image:https://img.shields.io/website/https/imgur.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=imgur.com&maxAge=43200[imgur.com, link="https://imgur.com"] | imgur | Imgur
 
 | image:https://img.shields.io/website/https/inmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=inmanga.com&maxAge=43200[inmanga.com, link="https://inmanga.com"] | InManga | InManga
 
-| image:https://img.shields.io/website/http/isekairaw.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekairaw.com&maxAge=43200[isekairaw.com, link="http://isekairaw.com"] | IsekaiRaw | 
+| image:https://img.shields.io/website/http/isekairaw.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekairaw.com&maxAge=43200[isekairaw.com, link="http://isekairaw.com"] | IsekaiRaw | IsekaiRaw
 
-| image:https://img.shields.io/website/http/isekaiscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekaiscan.com&maxAge=43200[isekaiscan.com, link="http://isekaiscan.com"] | IsekaiScan | 
+| image:https://img.shields.io/website/http/isekaiscan.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=isekaiscan.com&maxAge=43200[isekaiscan.com, link="http://isekaiscan.com"] | IsekaiScan | IsekaiScan
 
 | image:https://img.shields.io/website/http/it.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=it.ninemanga.com&maxAge=43200[it.ninemanga.com, link="http://it.ninemanga.com"] | NineMangaIT | NineMangaIT
 
@@ -216,6 +224,8 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.japscan.to.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.japscan.to&maxAge=43200[www.japscan.to, link="https://www.japscan.to"] | JapScan | Japscan
 
+| image:https://img.shields.io/website/https/kaguyadex.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kaguyadex.com&maxAge=43200[kaguyadex.com, link="https://kaguyadex.com"] | Kaguyadex | 
+
 | image:https://img.shields.io/website/https/kazemanga.web.id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kazemanga.web.id&maxAge=43200[kazemanga.web.id, link="https://kazemanga.web.id"] | KazeManga | KazeManga
 
 | image:https://img.shields.io/website/https/kiryuu.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kiryuu.co&maxAge=43200[kiryuu.co, link="https://kiryuu.co"] | Kiryuu | Kiryuu
@@ -226,15 +236,19 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/kissmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kissmanga.com&maxAge=43200[kissmanga.com, link="https://kissmanga.com"] | KissManga | KissManga
 
-| image:https://img.shields.io/website/https/klikmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=klikmanga.com&maxAge=43200[klikmanga.com, link="https://klikmanga.com"] | KlikManga | 
+| image:https://img.shields.io/website/https/klikmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=klikmanga.com&maxAge=43200[klikmanga.com, link="https://klikmanga.com"] | KlikManga | KlikManga
 
-| image:https://img.shields.io/website/https/knightnofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=knightnofansub.com&maxAge=43200[knightnofansub.com, link="https://knightnofansub.com"] | Knight no Fansub | 
+| image:https://img.shields.io/website/https/knightnofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=knightnofansub.com&maxAge=43200[knightnofansub.com, link="https://knightnofansub.com"] | Knight no Fansub | KnightNoFansub
 
 | image:https://img.shields.io/website/https/kobato.hologfx.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kobato.hologfx.com&maxAge=43200[kobato.hologfx.com, link="https://kobato.hologfx.com"] | DokiFansubs | DokiFansubs
 
+| image:https://img.shields.io/website/https/kombatch.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kombatch.com&maxAge=43200[kombatch.com, link="https://kombatch.com"] | KoMBatch | KoMBatch
+
+| image:https://img.shields.io/website/https/komikav.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikav.com&maxAge=43200[komikav.com, link="https://komikav.com"] | KomikAV | KomikAV
+
 | image:https://img.shields.io/website/https/komikcast.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikcast.com&maxAge=43200[komikcast.com, link="https://komikcast.com"] | KomikCast | KomikCast
 
-| image:https://img.shields.io/website/https/komikgo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikgo.com&maxAge=43200[komikgo.com, link="https://komikgo.com"] | KomikGo | 
+| image:https://img.shields.io/website/https/komikgo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komikgo.com&maxAge=43200[komikgo.com, link="https://komikgo.com"] | KomikGo | KomikGo
 
 | image:https://img.shields.io/website/https/www.komikgue.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.komikgue.com&maxAge=43200[www.komikgue.com, link="https://www.komikgue.com"] | KomikGue, KomikZone | KomikGue
 
@@ -252,7 +266,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/komiku.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=komiku.co&maxAge=43200[komiku.co, link="https://komiku.co"] | Komiku | Komiku
 
-| image:https://img.shields.io/website/http/www.kumanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.kumanga.com&maxAge=43200[www.kumanga.com, link="http://www.kumanga.com"] | KuManga | KuManga
+| image:https://img.shields.io/website/http/www.kumanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.kumanga.com&maxAge=43200[www.kumanga.com, link="http://www.kumanga.com"] | KuManga | 
 
 | image:https://img.shields.io/website/https/kuragebunch.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=kuragebunch.com&maxAge=43200[kuragebunch.com, link="https://kuragebunch.com"] | くらげバンチ (KurageBunch) | 
 
@@ -276,21 +290,23 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/leviatanscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=leviatanscans.com&maxAge=43200[leviatanscans.com, link="https://leviatanscans.com"] | LeviatanScans | 
 
-| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
-
 | image:https://img.shields.io/website/https/www.lezhin.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/en"] | Lezhin (english) | 
+
+| image:https://img.shields.io/website/https/www.lezhin.com/ja.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ja"] | Lezhin (japanese) | 
 
 | image:https://img.shields.io/website/https/www.lezhin.com/ko.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.lezhin.com&maxAge=43200[www.lezhin.com, link="https://www.lezhin.com/ko"] | Lezhin (korean) | 
 
 | image:https://img.shields.io/website/https/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="https://lhscan.net"] | RawLH | 
 
-| image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="http://lhscan.net"] | LHScan | 
+| image:https://img.shields.io/website/http/lhscan.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhscan.net&maxAge=43200[lhscan.net, link="http://lhscan.net"] | LHScan | Lhscans
 
 | image:https://img.shields.io/website/https/lhtranslation.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lhtranslation.net&maxAge=43200[lhtranslation.net, link="https://lhtranslation.net"] | LHTranslation | LHTranslation
 
 | image:https://img.shields.io/website/https/lolivault.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=lolivault.net&maxAge=43200[lolivault.net, link="https://lolivault.net"] | LoliVault | LoliVault
 
 | image:https://img.shields.io/website/https/luscious.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=luscious.net&maxAge=43200[luscious.net, link="https://luscious.net"] | Luscious | Luscious
+
+| image:https://img.shields.io/website/https/luxyscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=luxyscans.com&maxAge=43200[luxyscans.com, link="https://luxyscans.com"] | LuxyScans | 
 
 | image:https://img.shields.io/website/https/m.wecomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=m.wecomics.com&maxAge=43200[m.wecomics.com, link="https://m.wecomics.com"] | WeComics | 
 
@@ -332,6 +348,8 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangaceng.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaceng.com&maxAge=43200[mangaceng.com, link="https://mangaceng.com"] | Mangaceng | MangaCeng
 
+| image:https://img.shields.io/website/https/mangacross.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangacross.jp&maxAge=43200[mangacross.jp, link="https://mangacross.jp"] | MangaCross | 
+
 | image:https://img.shields.io/website/http/www.mangadeep.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangadeep.com&maxAge=43200[www.mangadeep.com, link="http://www.mangadeep.com"] | MangaDeep | MangaDeep
 
 | image:https://img.shields.io/website/http/www.mangadenizi.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangadenizi.com&maxAge=43200[www.mangadenizi.com, link="http://www.mangadenizi.com"] | MangaDenizi | MangaDenizi
@@ -350,15 +368,13 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangafox.fun.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangafox.fun&maxAge=43200[mangafox.fun, link="https://mangafox.fun"] | MangaFoxFun | MangaFoxFun
 
-| image:https://img.shields.io/website/http/www.mangafreak.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangafreak.net&maxAge=43200[www.mangafreak.net, link="http://www.mangafreak.net"] | MangaFreak | MangaFreak
-
 | image:https://img.shields.io/website/https/mangafull.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangafull.org&maxAge=43200[mangafull.org, link="https://mangafull.org"] | MangaFull | MangaFull
 
 | image:https://img.shields.io/website/http/www.mangago.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangago.me&maxAge=43200[www.mangago.me, link="http://www.mangago.me"] | MangaGo | 
 
 | image:https://img.shields.io/website/http/mangahasu.se.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahasu.se&maxAge=43200[mangahasu.se, link="http://mangahasu.se"] | MangaHasu | MangaHasu
 
-| image:https://img.shields.io/website/https/mangahato.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahato.com&maxAge=43200[mangahato.com, link="https://mangahato.com"] | RawQV | 
+| image:https://img.shields.io/website/https/mangahato.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangahato.com&maxAge=43200[mangahato.com, link="https://mangahato.com"] | RawQV | RawQV
 
 | image:https://img.shields.io/website/https/www.mangahere.cc.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangahere.cc&maxAge=43200[www.mangahere.cc, link="https://www.mangahere.cc"] | MangaHere | MangaHere, MangaHere
 
@@ -400,7 +416,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangalife.us.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalife.us&maxAge=43200[mangalife.us, link="https://mangalife.us"] | MangaLife | MangaLife
 
-| image:https://img.shields.io/website/https/mangalike.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalike.net&maxAge=43200[mangalike.net, link="https://mangalike.net"] | mangalike | 
+| image:https://img.shields.io/website/https/mangalike.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangalike.net&maxAge=43200[mangalike.net, link="https://mangalike.net"] | mangalike | MangaLike
 
 | image:https://img.shields.io/website/https/manganelo.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manganelo.com&maxAge=43200[manganelo.com, link="https://manganelo.com"] | MangaNel | MangaNelo
 
@@ -413,6 +429,8 @@ Exclusive: **0** (not supported in HakuNeko)
 | image:https://img.shields.io/website/https/mangapark.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapark.net&maxAge=43200[mangapark.net, link="https://mangapark.net"] | MangaPark | MangaPark, MangaParkCom, MangaParkNet
 
 | image:https://img.shields.io/website/https/mangapark.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapark.org&maxAge=43200[mangapark.org, link="https://mangapark.org"] | MangaPark (2018) | MangaParkOrg
+
+| image:https://img.shields.io/website/https/mangapus.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangapus.com&maxAge=43200[mangapus.com, link="https://mangapus.com"] | MangaPus | MangaPus
 
 | image:https://img.shields.io/website/http/mangaraw.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaraw.online&maxAge=43200[mangaraw.online, link="http://mangaraw.online"] | Mangaraw Online | MangaRawOnline
 
@@ -448,9 +466,9 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangaweek.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangaweek.com&maxAge=43200[mangaweek.com, link="https://mangaweek.com"] | MangaWeek | 
 
-| image:https://img.shields.io/website/https/mangawindow.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangawindow.net&maxAge=43200[mangawindow.net, link="https://mangawindow.net"] | MangaWindow | MangaWindow
+| image:https://img.shields.io/website/https/mangawindow.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangawindow.net&maxAge=43200[mangawindow.net, link="https://mangawindow.net"] | MangaWindow | 
 
-| image:https://img.shields.io/website/https/mangayosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangayosh.com&maxAge=43200[mangayosh.com, link="https://mangayosh.com"] | MangaYosh | 
+| image:https://img.shields.io/website/https/mangayosh.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangayosh.com&maxAge=43200[mangayosh.com, link="https://mangayosh.com"] | MangaYosh | MangaYosh
 
 | image:https://img.shields.io/website/https/mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.co&maxAge=43200[mangazuki.co, link="https://mangazuki.co"] | Mangazuki Scans | MangaZuki
 
@@ -458,21 +476,21 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/mangazuki.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=mangazuki.me&maxAge=43200[mangazuki.me, link="https://mangazuki.me"] | MangaZuki | 
 
-| image:https://img.shields.io/website/https/www.mangazuki.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangazuki.online&maxAge=43200[www.mangazuki.online, link="https://www.mangazuki.online"] | MangaZukiOnline | 
+| image:https://img.shields.io/website/https/www.mangazuki.online.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.mangazuki.online&maxAge=43200[www.mangazuki.online, link="https://www.mangazuki.online"] | MangaZukiOnline | MangaZukiOnline
 
 | image:https://img.shields.io/website/https/manhua.163.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhua.163.com&maxAge=43200[manhua.163.com, link="https://manhua.163.com"] | 网易漫画 (NetEase Comic) | 
-
-| image:https://img.shields.io/website/https/manhuabox.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhuabox.net&maxAge=43200[manhuabox.net, link="https://manhuabox.net"] | ManhuaBox | 
 
 | image:https://img.shields.io/website/https/www.manhuagui.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manhuagui.com&maxAge=43200[www.manhuagui.com, link="https://www.manhuagui.com"] | ManHuaGui | 
 
 | image:https://img.shields.io/website/https/www.manhuatai.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.manhuatai.com&maxAge=43200[www.manhuatai.com, link="https://www.manhuatai.com"] | ManhuaTai | ManHuaTai
 
-| image:https://img.shields.io/website/https/manhwahand.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahand.com&maxAge=43200[manhwahand.com, link="https://manhwahand.com"] | ManhwaHand | 
+| image:https://img.shields.io/website/https/manhwa.club.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwa.club&maxAge=43200[manhwa.club, link="https://manhwa.club"] | ManhwaClub | 
 
-| image:https://img.shields.io/website/https/manhwahentai.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahentai.site&maxAge=43200[manhwahentai.site, link="https://manhwahentai.site"] | ManhwaHentai | 
+| image:https://img.shields.io/website/https/manhwahand.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahand.com&maxAge=43200[manhwahand.com, link="https://manhwahand.com"] | ManhwaHand | ManhwaHand
 
-| image:https://img.shields.io/website/https/manytoon.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manytoon.com&maxAge=43200[manytoon.com, link="https://manytoon.com"] | ManyToon | 
+| image:https://img.shields.io/website/https/manhwahentai.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manhwahentai.site&maxAge=43200[manhwahentai.site, link="https://manhwahentai.site"] | ManhwaHentai | ManhwaHentai
+
+| image:https://img.shields.io/website/https/manytoon.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=manytoon.com&maxAge=43200[manytoon.com, link="https://manytoon.com"] | ManyToon | ManyToon
 
 | image:https://img.shields.io/website/http/www.menudo-fansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.menudo-fansub.com&maxAge=43200[www.menudo-fansub.com, link="http://www.menudo-fansub.com"] | MenudoFansub | MenudoFansub
 
@@ -496,7 +514,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/neumanga.tv.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=neumanga.tv&maxAge=43200[neumanga.tv, link="https://neumanga.tv"] | NeuManga | NeuManga
 
-| image:https://img.shields.io/website/https/ngomik.in.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ngomik.in&maxAge=43200[ngomik.in, link="https://ngomik.in"] | Ngomik | 
+| image:https://img.shields.io/website/https/ngomik.in.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ngomik.in&maxAge=43200[ngomik.in, link="https://ngomik.in"] | Ngomik | Ngomik
 
 | image:https://img.shields.io/website/https/nhentai.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=nhentai.net&maxAge=43200[nhentai.net, link="https://nhentai.net"] | NHentai | NHentai
 
@@ -504,13 +522,15 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/nightow.net/online/.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=nightow.net&maxAge=43200[nightow.net, link="http://nightow.net/online/"] | Nightow | Nightow
 
-| image:https://img.shields.io/website/https/ninjascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ninjascans.com&maxAge=43200[ninjascans.com, link="https://ninjascans.com"] | NinjaScans | 
+| image:https://img.shields.io/website/https/ninjascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ninjascans.com&maxAge=43200[ninjascans.com, link="https://ninjascans.com"] | NinjaScans | NinjaScans
 
 | image:https://img.shields.io/website/https/www.noranofansub.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.noranofansub.com&maxAge=43200[www.noranofansub.com, link="https://www.noranofansub.com"] | NoraNoFansub | NoraNoFansub
 
 | image:https://img.shields.io/website/http/npscan.mangaea.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=npscan.mangaea.net&maxAge=43200[npscan.mangaea.net, link="http://npscan.mangaea.net"] | NeoProjectScans | NeoProjectScan
 
 | image:https://img.shields.io/website/https/www.on-manga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.on-manga.me&maxAge=43200[www.on-manga.me, link="https://www.on-manga.me"] | مانجا اون لاين (OnManga) | 
+
+| image:https://img.shields.io/website/https/oneshotscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=oneshotscans.com&maxAge=43200[oneshotscans.com, link="https://oneshotscans.com"] | One Shot Scans | 
 
 | image:https://img.shields.io/website/https/otakufile.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=otakufile.com&maxAge=43200[otakufile.com, link="https://otakufile.com"] | OtakuFile | 
 
@@ -524,15 +544,15 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.perveden.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.perveden.com&maxAge=43200[www.perveden.com, link="https://www.perveden.com"] | PervEden, PervEdenIT | PervEden, PervEden_IT
 
-| image:https://img.shields.io/website/https/www.plot-twistnf-scan.tk.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.plot-twistnf-scan.tk&maxAge=43200[www.plot-twistnf-scan.tk, link="https://www.plot-twistnf-scan.tk"] | Plot Twist No Fansub | 
+| image:https://img.shields.io/website/https/www.plot-twistnf-scan.tk.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.plot-twistnf-scan.tk&maxAge=43200[www.plot-twistnf-scan.tk, link="https://www.plot-twistnf-scan.tk"] | Plot Twist No Fansub | PlotTwistNoFansub
 
 | image:https://img.shields.io/website/https/pocket.shonenmagazine.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pocket.shonenmagazine.com&maxAge=43200[pocket.shonenmagazine.com, link="https://pocket.shonenmagazine.com"] | マガジンポケット (Shonen Magazine Pocket) | 
 
-| image:https://img.shields.io/website/https/pocketangelscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pocketangelscans.com&maxAge=43200[pocketangelscans.com, link="https://pocketangelscans.com"] | Pocket Angel Scans | 
+| image:https://img.shields.io/website/https/pocketangelscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pocketangelscans.com&maxAge=43200[pocketangelscans.com, link="https://pocketangelscans.com"] | Pocket Angel Scans | PocketAngelScan
 
 | image:https://img.shields.io/website/http/www.porncomix.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.porncomix.info&maxAge=43200[www.porncomix.info, link="http://www.porncomix.info"] | PornComix | PornComix
 
-| image:https://img.shields.io/website/https/psychoplay.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=psychoplay.co&maxAge=43200[psychoplay.co, link="https://psychoplay.co"] | PsychoPlay | PsychoPlay
+| image:https://img.shields.io/website/https/psychoplay.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=psychoplay.co&maxAge=43200[psychoplay.co, link="https://psychoplay.co"] | PsychoPlay | 
 
 | image:https://img.shields.io/website/https/pururin.io.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=pururin.io&maxAge=43200[pururin.io, link="https://pururin.io"] | Pururin | Pururin
 
@@ -546,7 +566,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/rawmangaupdate.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawmangaupdate.com&maxAge=43200[rawmangaupdate.com, link="http://rawmangaupdate.com"] | RawMangaUpdate | RawMangaUpdate
 
-| image:https://img.shields.io/website/https/rawqq.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawqq.com&maxAge=43200[rawqq.com, link="https://rawqq.com"] | RawQQ | 
+| image:https://img.shields.io/website/https/rawqq.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rawqq.com&maxAge=43200[rawqq.com, link="https://rawqq.com"] | RawQQ | RawQQ
 
 | image:https://img.shields.io/website/https/raws.mangazuki.co.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=raws.mangazuki.co&maxAge=43200[raws.mangazuki.co, link="https://raws.mangazuki.co"] | Mangazuki RAWS | MangaZukiRaws
 
@@ -600,7 +620,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/readmanga.me.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readmanga.me&maxAge=43200[readmanga.me, link="http://readmanga.me"] | ReadManga | ReadMangaRU
 
-| image:https://img.shields.io/website/https/readmanhua.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readmanhua.net&maxAge=43200[readmanhua.net, link="https://readmanhua.net"] | ReadManhua | 
+| image:https://img.shields.io/website/https/readmanhua.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=readmanhua.net&maxAge=43200[readmanhua.net, link="https://readmanhua.net"] | ReadManhua | ReadManhua
 
 | image:https://img.shields.io/website/https/www.readmng.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.readmng.com&maxAge=43200[www.readmng.com, link="https://www.readmng.com"] | ReadMangaToday | ReadMangaToday
 
@@ -611,6 +631,8 @@ Exclusive: **0** (not supported in HakuNeko)
 | image:https://img.shields.io/website/https/renascans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=renascans.com&maxAge=43200[renascans.com, link="https://renascans.com"] | RenascenceScans | 
 
 | image:https://img.shields.io/website/http/riceballicious.info.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=riceballicious.info&maxAge=43200[riceballicious.info, link="http://riceballicious.info"] | Riceballicious | Riceballicious
+
+| image:https://img.shields.io/website/https/rogame.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=rogame.site&maxAge=43200[rogame.site, link="https://rogame.site"] | ManhuaBox | 
 
 | image:https://img.shields.io/website/http/ru.ninemanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ru.ninemanga.com&maxAge=43200[ru.ninemanga.com, link="http://ru.ninemanga.com"] | NineMangaRU | NineMangaRU
 
@@ -642,7 +664,7 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/siberowl.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=siberowl.com&maxAge=43200[siberowl.com, link="http://siberowl.com"] | SiberOwl | SiberOwl
 
-| image:https://img.shields.io/website/http/www.sixiangscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.sixiangscans.com&maxAge=43200[www.sixiangscans.com, link="http://www.sixiangscans.com"] | SiXiang Scans | 
+| image:https://img.shields.io/website/http/www.sixiangscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.sixiangscans.com&maxAge=43200[www.sixiangscans.com, link="http://www.sixiangscans.com"] | SiXiang Scans | SiXiangScans
 
 | image:https://img.shields.io/website/http/sksubs.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=sksubs.com&maxAge=43200[sksubs.com, link="http://sksubs.com"] | SKSubs | SKSubs
 
@@ -684,13 +706,13 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.toomics.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.toomics.com&maxAge=43200[www.toomics.com, link="https://www.toomics.com"] | Toomics (Korean) | 
 
-| image:https://img.shields.io/website/https/toonily.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonily.com&maxAge=43200[toonily.com, link="https://toonily.com"] | Toonily | 
+| image:https://img.shields.io/website/https/toonily.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonily.com&maxAge=43200[toonily.com, link="https://toonily.com"] | Toonily | Toonily
 
-| image:https://img.shields.io/website/https/toonkor.fit.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonkor.fit&maxAge=43200[toonkor.fit, link="https://toonkor.fit"] | Toonkor | Toonkor
+| image:https://img.shields.io/website/https/toonkor.rip.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=toonkor.rip&maxAge=43200[toonkor.rip, link="https://toonkor.rip"] | Toonkor | Toonkor
 
 | image:https://img.shields.io/website/https/translate.webtoons.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=translate.webtoons.com&maxAge=43200[translate.webtoons.com, link="https://translate.webtoons.com"] | Line Webtoon (Translate) | TranslateWebtoon
 
-| image:https://img.shields.io/website/https/trashscanlations.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=trashscanlations.com&maxAge=43200[trashscanlations.com, link="https://trashscanlations.com"] | TrashScanlations | 
+| image:https://img.shields.io/website/https/trashscanlations.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=trashscanlations.com&maxAge=43200[trashscanlations.com, link="https://trashscanlations.com"] | TrashScanlations | TrashScanlations
 
 | image:https://img.shields.io/website/https/tritiniascans.ml.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=tritiniascans.ml&maxAge=43200[tritiniascans.ml, link="https://tritiniascans.ml"] | Tritinia Scans | 
 
@@ -718,9 +740,13 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/vueserion.ciayo.com/3.1.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=vueserion.ciayo.com&maxAge=43200[vueserion.ciayo.com, link="https://vueserion.ciayo.com/3.1"] | CIAYO-EN, CIAYO-ID | 
 
+| image:https://img.shields.io/website/https/w10.mangafreak.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=w10.mangafreak.net&maxAge=43200[w10.mangafreak.net, link="https://w10.mangafreak.net"] | MangaFreak | MangaFreak
+
 | image:https://img.shields.io/website/https/web-ace.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=web-ace.jp&maxAge=43200[web-ace.jp, link="https://web-ace.jp"] | WebAce | 
 
 | image:https://img.shields.io/website/https/web-ace.jp/youngaceup.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=web-ace.jp&maxAge=43200[web-ace.jp, link="https://web-ace.jp/youngaceup"] | YoungAceUp | YoungAceUp
+
+| image:https://img.shields.io/website/http/webcomic.ohtabooks.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webcomic.ohtabooks.com&maxAge=43200[webcomic.ohtabooks.com, link="http://webcomic.ohtabooks.com"] | Ohtabooks | 
 
 | image:https://img.shields.io/website/https/webcomicgamma.takeshobo.co.jp.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webcomicgamma.takeshobo.co.jp&maxAge=43200[webcomicgamma.takeshobo.co.jp, link="https://webcomicgamma.takeshobo.co.jp"] | WebComicGamma | 
 
@@ -730,13 +756,13 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/http/webtoon.daum.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webtoon.daum.net&maxAge=43200[webtoon.daum.net, link="http://webtoon.daum.net"] | Daum 웹툰 | 
 
+| image:https://img.shields.io/website/https/www.webtoons.com/id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com&maxAge=43200[www.webtoons.com, link="https://www.webtoons.com/id"] | Line Webtoon (Indonesian) | 
+
 | image:https://img.shields.io/website/https/www.webtoons.com/en.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com&maxAge=43200[www.webtoons.com, link="https://www.webtoons.com/en"] | Line Webtoon (English) | WebToons
 
 | image:https://img.shields.io/website/https/www.webtoons.com/zh.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com&maxAge=43200[www.webtoons.com, link="https://www.webtoons.com/zh"] | Line Webtoon (Chinese) | 
 
 | image:https://img.shields.io/website/https/www.webtoons.com/th.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com&maxAge=43200[www.webtoons.com, link="https://www.webtoons.com/th"] | Line Webtoon (Thai) | 
-
-| image:https://img.shields.io/website/https/www.webtoons.com/id.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.webtoons.com&maxAge=43200[www.webtoons.com, link="https://www.webtoons.com/id"] | Line Webtoon (Indonesian) | 
 
 | image:https://img.shields.io/website/http/webtoontr.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=webtoontr.com&maxAge=43200[webtoontr.com, link="http://webtoontr.com"] | WebtoonTR | WebtoonTr
 
@@ -752,9 +778,9 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/wuxiaworld.site.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=wuxiaworld.site&maxAge=43200[wuxiaworld.site, link="https://wuxiaworld.site"] | WuxiaWorld | 
 
-| image:https://img.shields.io/website/http/ww1.heavenmanga.vip.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ww1.heavenmanga.vip&maxAge=43200[ww1.heavenmanga.vip, link="http://ww1.heavenmanga.vip"] | Heaven Manga | HeavenManga
+| image:https://img.shields.io/website/http/ww2.heavenmanga.vip.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ww2.heavenmanga.vip&maxAge=43200[ww2.heavenmanga.vip, link="http://ww2.heavenmanga.vip"] | Heaven Manga | HeavenManga
 
-| image:https://img.shields.io/website/http/ww1.holymanga.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ww1.holymanga.net&maxAge=43200[ww1.holymanga.net, link="http://ww1.holymanga.net"] | HolyManga | HolyManga
+| image:https://img.shields.io/website/http/ww2.holymanga.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=ww2.holymanga.net&maxAge=43200[ww2.holymanga.net, link="http://ww2.holymanga.net"] | HolyManga | HolyManga
 
 | image:https://img.shields.io/website/http/xanime-seduccion.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=xanime-seduccion.com&maxAge=43200[xanime-seduccion.com, link="http://xanime-seduccion.com"] | XAnimeSeduccion | XAnimeSeduccion
 
@@ -772,10 +798,10 @@ Exclusive: **0** (not supported in HakuNeko)
 
 | image:https://img.shields.io/website/https/www.yuri-ism.net.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=www.yuri-ism.net&maxAge=43200[www.yuri-ism.net, link="https://www.yuri-ism.net"] | YuriISM | Yuri-ism
 
-| image:https://img.shields.io/website/https/zeroscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zeroscans.com&maxAge=43200[zeroscans.com, link="https://zeroscans.com"] | ZeroScans | 
+| image:https://img.shields.io/website/https/zeroscans.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zeroscans.com&maxAge=43200[zeroscans.com, link="https://zeroscans.com"] | ZeroScans | ZeroScans
 
-| image:https://img.shields.io/website/https/zinmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zinmanga.com&maxAge=43200[zinmanga.com, link="https://zinmanga.com"] | Zin Manga | 
+| image:https://img.shields.io/website/https/zinmanga.com.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zinmanga.com&maxAge=43200[zinmanga.com, link="https://zinmanga.com"] | Zin Manga | ZinManga
 
-| image:https://img.shields.io/website/https/zmanga.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zmanga.org&maxAge=43200[zmanga.org, link="https://zmanga.org"] | ZMANGA | 
+| image:https://img.shields.io/website/https/zmanga.org.svg?down_message=%E2%9A%A0&up_message=%E2%9C%93&label=zmanga.org&maxAge=43200[zmanga.org, link="https://zmanga.org"] | ZMANGA | ZManga
 
 |===

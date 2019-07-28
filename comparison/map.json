@@ -8,6 +8,14 @@
     "match": false
   },
   {
+    "website": "https://3asq.org",
+    "fmd": "3asqorg",
+    "hakuneko": [
+      "mangalover"
+    ],
+    "match": false
+  },
+  {
     "website": "https://ac.qq.com",
     "fmd": "acqqcom",
     "hakuneko": [
@@ -28,14 +36,6 @@
     "fmd": "coyuhi",
     "hakuneko": [
       "universoyuri"
-    ],
-    "match": false
-  },
-  {
-    "website": "https://darkskyprojects.org",
-    "fmd": "darkskyscan",
-    "hakuneko": [
-      "darkskyprojects"
     ],
     "match": false
   },
@@ -96,6 +96,14 @@
     "match": false
   },
   {
+    "website": "https://hunterfansubscan.com",
+    "fmd": "hunterfansubscan",
+    "hakuneko": [
+      "hunterfansub"
+    ],
+    "match": false
+  },
+  {
     "website": "https://www.komikgue.com",
     "fmd": "komikgue",
     "hakuneko": [
@@ -126,6 +134,15 @@
     "fmd": "leitornet",
     "hakuneko": [
       "leitor"
+    ],
+    "match": false
+  },
+  {
+    "website": "http://lhscan.net",
+    "fmd": "lhscans",
+    "hakuneko": [
+      "lhscan",
+      "rawlh"
     ],
     "match": false
   },
@@ -352,6 +369,14 @@
     "match": false
   },
   {
+    "website": "https://www.mangazuki.online",
+    "fmd": "mangazukionline",
+    "hakuneko": [
+      "mangazuki-online"
+    ],
+    "match": false
+  },
+  {
     "website": "https://raws.mangazuki.co",
     "fmd": "mangazukiraws",
     "hakuneko": [
@@ -446,6 +471,14 @@
     "hakuneko": [
       "perveden",
       "perveden-it"
+    ],
+    "match": false
+  },
+  {
+    "website": "https://pocketangelscans.com",
+    "fmd": "pocketangelscan",
+    "hakuneko": [
+      "pocketangelscans"
     ],
     "match": false
   },
