@@ -32,6 +32,14 @@
     "match": false
   },
   {
+    "website": "https://copypastescan.xyz",
+    "fmd": "copypastescanlation",
+    "hakuneko": [
+      "copypastescan"
+    ],
+    "match": false
+  },
+  {
     "website": "http://www.universoyuri.com",
     "fmd": "coyuhi",
     "hakuneko": [
