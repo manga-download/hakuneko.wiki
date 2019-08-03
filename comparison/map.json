@@ -80,14 +80,6 @@
     "match": false
   },
   {
-    "website": "https://www.mangareader.net",
-    "fmd": "goodmanga",
-    "hakuneko": [
-      "mangareader"
-    ],
-    "match": false
-  },
-  {
     "website": "http://h-chan.me",
     "fmd": "hentaichanru",
     "hakuneko": [
@@ -175,14 +167,6 @@
     "fmd": "mangaae",
     "hakuneko": [
       "mangaarab"
-    ],
-    "match": false
-  },
-  {
-    "website": "https://www.mangareader.net",
-    "fmd": "mangabb",
-    "hakuneko": [
-      "mangareader"
     ],
     "match": false
   },
