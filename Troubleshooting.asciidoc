@@ -23,9 +23,9 @@ This could be a problem with HakuNeko, but first make sure the manga, chapter an
 
 In some cases the links in the mangalist may change. So if chapters for mangas are blank, select the website for which you want to update the mangalist and press the small refresh button on the right. Check if the chapters are shown after the mangalist has been updated.
 
-=== Are you using Google Data Saver?
+=== Are you using a Proxy Server?
 
-Google Data Saver can be enabled/disabled in HakuNeko settings. This allows you to use google's server as proxy when accessing manga. If you have problems accessing certain website with HakuNeko try it again with enabled / disabled Google Data Saver. Some websites may not like your IP (e.g. region ban), while others may not like the Google Data Saver IP. Try what works best for you, turn the Google Data Saver on or off depending on the website.
+Proxy rules can be configured in HakuNeko settings. This allows you to use a proxy server when accessing manga. If you have problems accessing certain website with HakuNeko try it again with/without proxy rules. Some websites may not like your IP (e.g. region ban), while others may not like the IP of the proxy server.
 
 === Is the download stucked?
 
