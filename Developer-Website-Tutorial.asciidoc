@@ -1,5 +1,4 @@
 = Tutorial for adding a Website Scraper
-
 :toc:
 :numbered:
 :icons: font
@@ -15,16 +14,16 @@ ifdef::env-github[]
 endif::[]
 
 This tutorial will give a basic introduction on how to add a new website scraper for HakuNeko.
-It will use the website link:https://beta.mangazuki.co[beta.mangazuki.co] as reference.
+It will use the website link:https://www.spottoon.com[www.spottoon.com] as reference.
 This website may change in the future, so be aware that the outcome of this tutorial may not work anymore,
-however the concepts will still work.
+however the concepts will still be the same.
 
 == Requirements
 
-To follow this tutorial, the following requirements shall be met:
+To pass this tutorial, the following requirements should be met:
 
 - HakuNeko is link:Developer-Manual[ready for local development]
-- Advanced knowledge of web-development (HTTP protocol, HTML, JavaScript, JSON, CSS selectors, ...)
+- Intermediate knowledge of web-development (HTTP protocol, HTML, JavaScript, JSON, CSS selectors, ...)
 - Experience with browser integrated developer tools (Inspector, Console, Network Monitor, ...)
 - Good understanding of object oriented programming (OOP)
 - Patience, go slowly through this tutorial step by step, don't rush
@@ -33,61 +32,63 @@ To follow this tutorial, the following requirements shall be met:
 
 The first thing when adding a new website is to select an ID.
 The ID is a string that will be used in various places to reference this scraper (e.g. in bookmarks).
-Since the ID cannot be changed at a later time (it would break functionality) select the ID carfully.
-
+Since the ID cannot be changed at a later time (it would break functionality) select the ID carefully.
 Furthermore the ID shall obey the following rules:
 
 - The ID must be unique (no other website scraper must use the same ID)
-- The ID must only contain lowercase letters, numbers and the characters *_* and *-*
-- The ID must always start with a lowercase letter (this restriction will be lifted with HakuNeko 5.0)
+- The ID must only contain lowercase letters, numbers and the characters `_` and `-`
+- The ID must always start with a lowercase letter (this restriction has been lifted with HakuNeko 5.0)
 
-In this tutorial we will use the ID *mangazuki-archive* footnote:[Despite the domain name *beta.mangazuki.co*, it contains only older releases which are not available on the current website. This might be an artifact of an attempt to update the website. Therefore the identifier *mangazuki-archive* is choosen.]
+In this tutorial we are going to use the ID *spottoon*
 
 == Preparation of the required Files
 
-To add a new website scraper we need to create two new files and modify one existing file.
+To add a new website scraper we need to create at least one new JavaScript module file.
 
 link:https://github.com/manga-download/hakuneko/commit/d68aa24118c3b591423f73c2b4a9f7b4882657a8[Related Commit on GitHub]
 
-=== Business Logic for the Website Scraper
+=== Website Scraper Plugin Module
 
-The first thing to do is to create a new file that will contain all the scraping logic.
-Basically the location of the file doesn't matter, but for consistens all website scrapers shall be placed into the */web/lib/hakuneko/engine/base/connectors* directory of the repository.
-The filename doesn't matter, but to make it easier for the developers it is recommend to use the ID as filename appended with the *.html* extension.
+The first thing to do is to create a new file which is basically a JavaScript module and exporting a single clas ontaining the scraping logic.
+The file must be placed into the directory `/src/web/mjs/connectors` so it can be found automatically.
+The filename doesn't matter, but since the file is going to contain a single class name, i suggest to use the same name for the file, we will use `SpotToon`.
+Furthermore the file must not start with a `.` and always use the extension `.mjs`, otherwise it will not be found.
 
-Now lets create the file */web/lib/hakuneko/engine/base/connectors/mangazuki-archive.html* with a bare minimum of boilerplate code which will be discussed in more detil within the next chapters:
+Now lets create the file `/src/web/mjs/connectors/SpotToon.mjs` with a bare minimum of boilerplate code which will be discussed in more detail within the next chapters:
 
-.mangazuki-archive.html
-[source,html]
+.SpotToon.mjs
+[%collapsible]
+====
+[source,javascript]
 ----
-<link rel="import" href="../connector.html">
+import Connector from '../engine/Connector.mjs';
 
-<script>
-    class MangaZukiArchive extends Connector {
-        constructor() {
-            super();
-            super.id    = 'mangazuki-archive';
-            super.label = 'Mangazuki Archive';
-            this.tags   = [ 'webtoon', 'high-quality', 'multi-lingual', 'scanlation' ];
-            this.url    = 'https://beta.mangazuki.co';
-        }
+export default class SpotToon extends Connector {
 
-        _getMangaList( callback ) {
-            callback( new Error( 'Not implemented!' ), undefined );
-        }
-
-        _getChapterList( manga, callback ) {
-            callback( new Error( 'Not implemented!' ), undefined );
-        }
-
-        _getPageList( manga, chapter, callback ) {
-            callback( new Error( 'Not implemented!' ), undefined );
-        }
+    constructor() {
+        super();
+        super.id = 'spottoon';
+        super.label = 'Spottoon';
+        this.tags = [ 'webtoon', 'english' ];
+        this.url = 'https://www.spottoon.com';
     }
-</script>
-----
 
-=== Logo for the Website Scraper
+    _getMangaList( callback ) {
+        callback( new Error( 'Not implemented!' ), undefined );
+    }
+
+    _getChapterList( manga, callback ) {
+        callback( new Error( 'Not implemented!' ), undefined );
+    }
+
+    _getPageList( manga, chapter, callback ) {
+        callback( new Error( 'Not implemented!' ), undefined );
+    }
+}
+----
+====
+
+=== Website Scraper Logo
 
 Most websites have an icon / logo for better recognition.
 You may add this icon / logo, so it will also be shown in HakuNeko.
@@ -97,50 +98,20 @@ There are various approaches to find and extract the icon / logo:
 - Save it directly from the website using the browser
 - Searching the source code of the website for certain images such as favicon, touch icon, ...
 - Observing the network traffic for images
-- Try to append the default favicon name to the website domain *https://beta.mangazuki.co/favicon.ico*
+- Try to append the default favicon name to the website domain link:https://www.spottoon.com/favicon.ico[]
 
-Now download the icon / logo to your machine and.
-The icon / logo should be small (1~16 KB @ 64x64 pixel) to prevent performance loss.
+Now download the icon / logo to your machine.
+The icon / logo should be small (1~16 KB @ 64×64 pixel) to prevent performance when rendering the list of supported websites in HakuNeko.
 If necessary use an image editing software (e.g. GIMP) to modify or resize the icon / logo.
-Now store the icon / logo in the */web/img/connectors* directory and use the ID as filename without any file extension.
+Now store the icon / logo in the `/src/web/img/connectors` directory and use the ID as filename without any file extension.
 
-For our tutorial the file */web/img/connectors/mangazuki-archive* has been added.
+For our tutorial the file `/src/web/img/connectors/spottoon` has been added.
 
 [.clearfix]
 --
 [.center]
-image::mangazuki-archive[width=64, title="Final PNG logo @ 64x64"]
+image::spottoon[width=64, title="Final PNG logo @ 86×86"]
 --
-
-=== Register the Website Scraper to the Website List
-
-The last part is to make the new website scraper available by including it in the list of supported websites.
-Open the file */web/lib/hakuneko/engine/base/connectors.html*.
-At the top of the file is aleady a long list of includes for other website scrapers, just add the one that was created just now.
-If possible keep the order of includes in alphabetical order.
-
-In this tutorial the line `<link rel="import" href="connectors/mangazuki-archive.html">` has been inserted.
-
-.connectors.html
-[source,html]
-----
-<link rel="import" href="connectors/mangayosh.html">
-<link rel="import" href="connectors/mangazuki-archive.html">
-<link rel="import" href="connectors/mangazuki-info.html">
-----
-
-
-We just included the file, but we still need to create an object instance.
-This is done in the `constructor()`, we simply create a new instance and register it with the list of supported websites.
-Same as for the includes, it would be nice to keep the alphabetical order of the register calls.
-
-.connectors.html
-[source,javascript]
-----
-this.register( new MangaWindow() );
-this.register( new MangaZukiArchive() );
-this.register( new ManhuaBox() );
-----
 
 == The Website Scraper Structure
 
