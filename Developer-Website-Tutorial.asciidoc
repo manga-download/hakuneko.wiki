@@ -509,6 +509,96 @@ https://www.epikmanga.com/seri/the-portal-of-wonderland
 ```
 Each of them should be shown in the manga list with the correct title and when selected showing the corresponding chapter list.
 
+=== From Callbacks over Promises to Async/Await
+
+In HakuNeko you will find all different kinds of syntax flavours to deal with asynchronous function calls.
+There are various reasons for the diversity, such as developers experience, dated technical dependencies or framework/interface limitations.
+This tutorial uses the promise syntax, because it is the most prominent in the existing website scrapers and the most common in the web.
+That said, it doesn't matter how you write your code, but i strongly recommend to use the async/await syntax for all new (asynchronous) source code introduced into the project to improve the readability.
+The migration from promise syntax to async/await syntax is quite simple.
+Here is the same website scraper from our tutorial using the async/await syntax instead of promises:
+
+.EpikManga.mjs
+[%collapsible]
+====
+[source,javascript]
+----
+import Connector from '../engine/Connector.mjs';
+import Manga from '../engine/Manga.mjs';
+
+export default class EpikManga extends Connector {
+
+    constructor() {
+        super();
+        super.id = 'epikmanga';
+        super.label = 'Epik Manga';
+        this.tags = [ 'webtoon', 'turkish' ];
+        this.url = 'https://www.epikmanga.com';
+    }
+
+    async _getMangaFromURI(uri) {
+        try {
+            let request = new Request(uri, this.requestOptions);
+            let data = await this.fetchDOM(request, 'head title');
+            let id = uri.pathname;
+            let title = data[0].text.split(' | ')[0].trim();
+            return new Manga(this, id, title);
+        } catch(error) {
+            return error;
+        }
+    }
+
+    async _getMangaList(callback) {
+        try {
+            let request = new Request(this.url + '/seri-listesi?type=text', this.requestOptions);
+            let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
+            let mangaList = data.map(element => {
+                return {
+                    id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                    title: element.text.trim()
+                };
+            });
+            callback(null, mangaList);
+        } catch(error) {
+            console.error(error, this);
+            callback(error, undefined);
+        }
+    }
+
+    async _getChapterList(manga, callback) {
+        try {
+            let request = new Request(this.url + manga.id, this.requestOptions);
+            let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
+            let chapterList = data.map(element => {
+                return {
+                    id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                    title: element.text.trim(),
+                    language: ''
+                };
+            });
+            callback(null, chapterList);
+        } catch(error) {
+            console.error(error, manga);
+            callback(error, undefined);
+        }
+    }
+
+    async _getPageList(manga, chapter, callback) {
+        try {
+            let request = new Request(this.url + chapter.id, this.requestOptions);
+            let data = await this.fetchDOM(request, 'div#reader div.chapter-content source.chapter-img');
+            let pageList = data.map(element => this.getAbsolutePath(element, request.url));
+            callback(null, pageList);
+        } catch(error) {
+            console.error(error, manga);
+            callback(error, undefined);
+        }
+    }
+}
+----
+====
+link:https://github.com/manga-download/hakuneko/commit/88671924cca64b11b9ec68ca5364f234ac68162b[Related Commit on GitHub]
+
 === Add a Test
 
 After implementing a new webscraper it is a good idea to also add a very simple automated test to continuously ensure its correctness.
