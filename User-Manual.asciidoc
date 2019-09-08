@@ -1,5 +1,4 @@
 = User Manual
-
 :toc:
 :numbered:
 :linkattrs:
@@ -66,6 +65,113 @@ All configuration files for hakuneko are prefixed with *hakuneko*.
 | Linux | `~/.config/hakuneko-desktop`
 
 | MacOS | `~/Library/Application Support/hakuneko-desktop`
+|===
+
+=== User Plugins
+All user specific third party plugins (website scrapers) can be placed in this plugin directory.
+Plugins must be a module which is compatible with the link:./Developer-Website-Tutorial#the-website-scraper-structure[Connector] interface.
+Plugins must have the `.mjs` file extension.
+Plugins can be disabled by adding a dot `.` in front of the filename.
+
+.HelloPlugin.mjs
+[%collapsible]
+====
+[source,javascript]
+----
+import Connector from 'hakuneko://cache/mjs/engine/Connector.mjs';
+import Manga from 'hakuneko://cache/mjs/engine/Manga.mjs';
+
+/**
+ * Author: ???
+ * Date: ???
+ * URL: https://github.com/???
+ * 
+ * Installation:
+ *   Place all files into your plugin directory
+ *   => https://github.com/manga-download/hakuneko/wiki/User-Manual#directories
+ */
+export default class HelloPlugin extends Connector {
+
+    constructor() {
+        super();
+        super.id = 'helloplugin';
+        super.label = 'Hello Plugin';
+        this.tags = [];
+        this.url = 'https://www.epikmanga.com';
+    }
+
+    // Replace the default icon by simply link an existing or your own icon file
+    get icon() {
+        //return 'hakuneko://cache/img/connectors/crunchymanga';
+        return 'hakuneko://plugins/HelloPlugin.png';
+    }
+    
+    /*
+    // Replace the default initialization (rarely required)
+    async _initializeConnector() {
+        return Promise.resolve();
+    }
+    */
+
+    // Provide copy & paste support by creating a manga from scraping the given link
+    async _getMangaFromURI(uri) {
+        return new Manga(this, uri.pathname, 'Manga 001');
+    }
+
+    // Get the manga list
+    async _getMangaList(callback) {
+        let mangaList = [
+            {
+                id: 'dragonball',
+                title: 'Plugin: Dragonball'
+            },
+            {
+                id: 'onepiece',
+                title: 'Plugin: One Piece'
+            }
+        ];
+        callback( null, mangaList );
+    }
+
+    // Get the chapter list for a given manga
+    async _getChapterList(manga, callback) {
+        let chapterList = [
+            {
+                id: manga.id + '/ch1',
+                title: manga.title + ' - Chapter 001'
+            },
+            {
+                id: manga.id + '/ch2',
+                title: manga.title + ' - Chapter 002'
+            }
+        ];
+        callback(null, chapterList);
+    }
+
+    // Get the image links for a given manga/chapter
+    async _getPageList(manga, chapter, callback) {
+        let pageList = [
+            'https://www.epikmanga.com/upload/manga/god-of-martial-arts/1.1/02.jpg',
+            'https://www.epikmanga.com/upload/manga/god-of-martial-arts/1.1/04.jpg'
+        ];
+        callback(null, pageList);
+    }
+}
+----
+====
+Download Demo Plugin: link:./assets/HelloPlugin.zip[HelloPlugin.zip]
+
+[cols="1,2", options="header"]
+|===
+| System | Path
+
+| Win Portable | `./userdata/hakuneko.plugins`
+
+| Windows | `%USERPROFILE%\AppData\Roaming\hakuneko-desktop\hakuneko.plugins`
+
+| Linux | `~/.config/hakuneko-desktop/hakuneko.plugins`
+
+| MacOS | `~/Library/Application Support/hakuneko-desktop/hakuneko.plugins`
 |===
 
 === Cache
