@@ -37,18 +37,18 @@ Furthermore the ID shall obey the following rules:
 
 - The ID must be unique (no other website scraper must use the same ID)
 - The ID must only contain lowercase letters, numbers and the characters `_` and `-`
-- The ID must always start with a lowercase letter (this restriction has been lifted with HakuNeko 5.0)
+- The ID must always start with a lowercase letter (this restriction has been lifted with HakuNeko 5.0.8)
 
 In this tutorial we are going to use the ID *epikmanga*
 
 == Preparation of the required Files
 
-To add a new website scraper we need to create at least one new JavaScript module file.
+To add a new website scraper we need to create one new JavaScript module file.
 
 === Website Scraper Plugin Module
 
 The first thing to do is to create a new file which is basically a JavaScript module and exporting a single class containing the scraping logic.
-The file must be placed into the directory `/src/web/mjs/connectors` so it can be found automatically.
+The file must be placed into the directory `/src/web/mjs/connectors` so will be added automatically by the plugin mechanism.
 The filename doesn't matter, but since the file is going to contain a single class name, i suggest to use the same name for the file, we will use `EpikManga`.
 Furthermore the file must not start with a `.` and always use the extension `.mjs`, otherwise it will not be found.
 
@@ -71,21 +71,21 @@ export default class EpikManga extends Connector {
         this.url = 'https://www.epikmanga.com';
     }
 
-    _getMangaList( callback ) {
-        callback(new Error('Not implemented!'), undefined);
+    async _getMangas() {
+        throw new Error('Not implemented!');
     }
 
-    _getChapterList( manga, callback ) {
-        callback(new Error('Not implemented!'), undefined);
+    async _getChapters(manga) {
+        throw new Error('Not implemented!');
     }
 
-    _getPageList( manga, chapter, callback ) {
-        callback(new Error('Not implemented!'), undefined);
+    async _getPages(chapter) {
+        throw new Error('Not implemented!');
     }
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/64f6be86cbcee05d2f97e43c0bc847feee8932ec[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/64f6be86cbcee05d2f97e43c0bc847feee8932ec[Related Commit on GitHub]
 
 === Website Scraper Logo
 
@@ -102,7 +102,7 @@ There are various approaches to find and extract the icon / logo:
 Now download the icon / logo to your machine.
 The icon / logo should be small (1~16 KB @ 64×64 pixel) to prevent performance issues when rendering the list of supported websites in HakuNeko.
 If necessary use an image editing software (e.g. GIMP) to modify or resize the icon / logo.
-Now store the icon / logo in the `/src/web/img/connectors` directory and use the ID as filename without any file extension.
+Now store the icon / logo in the `/src/web/img/connectors` directory and use the ID as the filename without any file extension.
 
 For our tutorial the file `/src/web/img/connectors/epikmanga` will added.
 
@@ -111,7 +111,7 @@ For our tutorial the file `/src/web/img/connectors/epikmanga` will added.
 ====
 image::epikmanga[width=64]
 ====
-link:https://github.com/manga-download/hakuneko/commit/f6305d50f7a7c91bd27e95d99e857377c406791e[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/f6305d50f7a7c91bd27e95d99e857377c406791e[Related Commit on GitHub]
 
 == The Website Scraper Structure
 
@@ -130,7 +130,7 @@ All website scrapers are based on the `Connector` class, which contains many pre
 So in short a webscraper is nothing more than a specialization of the connector class.
 To derive the `EpikManga` class from the connector, the connector must first be included in the webscraper file.
 After that a new class is created that extends the `Connector` class.
-Furthermore the class is exported using the ES6 module architecture so it can be used ans instanciated by the plugin mechanism during runtime.
+Furthermore the class is exported using the ES6 module architecture so it can be used and instanciated by the plugin mechanism during runtime.
 
 .EpikManga.mjs
 [%collapsible]
@@ -150,13 +150,13 @@ export default class EpikManga extends Connector {
 Now lets take a closer look into the constructor.
 This is the place where initial fields will be overwritten.
 First we call `super()` this will in turn call the `constructor()` of the base class.
-Now we can start overwriting fields.
+Now we can start overwriting the fields.
 The following fields are mandatory:
 
 - The `id` field is the unique identifier which has already been discussed
 - The `label` field is the name of the website that will be shown in the UI
 - The `tags` field is a list of words describing the website (link:Quick-Reference#source-selection[used for filering]), it should at least contain the type (e.g. manga, webtoon, hentai, ...) and the language (e.g. english, japanese, korean, ...)
-- The `url` field is the URL of the website which is used as source, this is also the link that will be used when opening the website from within HakuNeko (e.g. for link:Manual-Website-Interaction[manual website interaction]) and the matching criteria when pasting website links directly into HakuNeko
+- The `url` field is the base URL of the website which is used as source. This is also the link that will be used when opening the website from within HakuNeko (e.g. for link:Manual-Website-Interaction[manual website interaction]) and the matching criteria when pasting website links directly into HakuNeko.
 
 TIP: Try to re-use tags from other website scrapers to avoid increasing the number of tags.
 If you introduce a new tag that is not yet used anywhere else, it will be automatically added to the selection filter in the UI.
@@ -178,18 +178,16 @@ constructor() {
 
 === Get the Manga List from the Website
 
-Lets discuss the first method we are overwriting from the base class `_getMangaList( callback )`.
+Lets discuss the first method we are overwriting from the base class `_getMangas()`.
 This method is invoked whenever HakuNeko requests the manga list, e.g. when the user clicks on the synchronize button.
-It will receive a callback function as parameter that will relay our scraping result back to HakuNeko when our operation is complete.
+It has no parameters and will relay our scraping results back to HakuNeko when our operation is complete.
 
-The `callback( error, mangaList )` function requires two parameters.
-The error which must be set to an object of type `Error` when we failed to get the manga list, or `null` on success.
-The second parameter is the list of mangas that we scraped from the website.
+The method is async and must return the list of mangas that were scraped from the website.
 The list is a collection of simple manga objects, where each object has an `id` and a `title` property, both of type `string`.
-The `id` must be set to something that we can use later in the `_getChapterList` method, to determine the chapters belonging to the manga, usually this would be the path of the URL for the manga page on the website (e.g. _/seri/god-of-martial-arts_).
+The `id` must be set to something that we can use later in the `_getChapters()` method, to determine the chapters belonging to the manga, usually this would be the path of the URL for the manga page on the website (e.g. _/seri/god-of-martial-arts_).
 The `title` is the name of the manga that will be shown in the UI and also the name of the manga folder when downloading chapters.
 
-NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getMangaList( callback )` method. In the end all that matters is, that the `callback` function is called with the `error` and `mangaList` parameters.
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getMangas()` method. In the end all that matters is, that the method returns a `mangaList` or in case of failure throws an `error`.
 
 Lets start with a simple fake list to see how this works.
 First we create a dummy manga list and then we relay it to HakuNeko.
@@ -200,8 +198,8 @@ Change the corresponding method of our website scraper file to the following cod
 ====
 [source,javascript]
 ----
-_getMangaList( callback ) {
-    let mangaList = [
+async _getMangas() {
+    return [
         {
             id: 'dragonball',
             title: 'Tutorial: Dragonball'
@@ -211,11 +209,10 @@ _getMangaList( callback ) {
             title: 'Tutorial: One Piece'
         }
     ];
-    callback( null, mangaList );
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/095689eb7efe1561cbd8168b18be3df67617777a[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/095689eb7efe1561cbd8168b18be3df67617777a[Related Commit on GitHub]
 
 After changing the source code, start HakuNeko (or reload the application if already running), select our added website scraper and click the synchronize button.
 The result should look like this:
@@ -237,14 +234,14 @@ image::developer-tutorial-investigation.png[width=640, title="Investigate DOM el
 {nbsp} +
 
 It will provide the URL for each manga which can be used as `id` and also the name which can can used as `title`.
-Fortunately the base class provides the `fetchDOM( request, query, retries )` convenience method to fetch a web page, build the DOM, run a CSS query and returns a `Promise` with the list of all matching nodes when resolved, or an error when rejected.
+Fortunately the base class provides the `fetchDOM(request, query, retries)` convenience method to fetch a web page, build the DOM, run a CSS query and returns a `Promise` with the list of all matching nodes when resolved, or an error when rejected.
 This method requires an object of type `Request` as first parameter.
 To create a request we need two things, an URL and some options to configure the request.
 The manga list URL is known, it can be assembled by `this.url + '/seri-listesi?type=text'` (remember the `url` field was assigned in constructor).
 The base class also provides some default `requestOptions` which can be used.
 The only thing that is left is to convert the node list into a list of manga objects which can be done by simple mapping of the received JavaScript array.
-Since we don't know what type of link we get in the anchor element (FQN, absolute, relative, protocol independent, ...), we could use anoher convenience method from the base class.
-The method `getRootRelativeOrAbsoluteLink( reference, base )` will return a relative path if the link points hostname of the given base URL, otherwise the full qualified name will be returned.
+Since we don't know what type of link we get in the anchor element (USVString, absolute, relative, protocol independent, ...), we could use another convenience method from the base class.
+The method `getRootRelativeOrAbsoluteLink(reference, base)` will return a relative path if the link points hostname of the given base URL, otherwise the full qualified name will be returned.
 Putting all this together and turn it into code will look like this:
 
 .EpikManga.mjs
@@ -252,48 +249,39 @@ Putting all this together and turn it into code will look like this:
 ====
 [source,javascript]
 ----
-_getMangaList( callback ) {
-    let request = new Request( this.url + '/seri-listesi?type=text', this.requestOptions );
-    this.fetchDOM( request, 'div#pop-href div[id^=char-] a' )
-        .then( data => {
-            let mangaList = data.map( element => {
-                return {
-                    id: this.getRootRelativeOrAbsoluteLink( element, request.url ),
-                    title: element.text.trim()
-                };
-            } );
-            callback( null, mangaList );
-        } )
-        .catch( error => {
-            console.error( error, this );
-            callback( error, undefined );
-        } );
+async _getMangas() {
+    let request = new Request(this.url + '/seri-listesi?type=text', this.requestOptions);
+    let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
+    return data.map(element => {
+        return {
+            id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+            title: element.text.trim()
+        };
+    });
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/4ae8cf01bc80191841a7c4d7ffafc9cd55a627ff[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/4ae8cf01bc80191841a7c4d7ffafc9cd55a627ff[Related Commit on GitHub]
 
 Now start or reload HakuNeko again and synchronize the manga list.
 Instead of the fake entries, the mangas from the website are now shown correctly.
 
 === Get the Chapter List from the Website
 
-At this point HakuNeko can get the manga list from the website, but when selecting a manga, chapter loading fails (as expected).
-So the next step would be to overwrite our second method from the base class `_getChapterList( manga, callback )`.
+At this point HakuNeko can get the manga list from the website, but when selecting a manga, the chapter loading fails (as expected).
+So the next step would be to overwrite our second method from the base class `_getChapters(manga)`.
 This method is invoked whenever HakuNeko requests the chapter list, e.g. when the user selects a manga from the manga list.
-It will receive the manga object and a callback function as parameters, which will relay our scraping result back to HakuNeko when our operation is complete.
+It will receive the manga object parameter.
 
 The manga object is one from the list that we created in our first method, so we know it has an `id` and a `title` property.
 Based on the `id` of the manga object we now need to find the corresponding chapters (and thats why it is so important to provide a useful `id` in the first method, because we are now the consumer of this property).
 
-The `callback( error, chapterList )` function requires two parameters.
-The error which must be set to an object of type `Error` when we failed to get the chapter list, or `null` on success.
-The second parameter is the list of chapters that we scraped from the website.
+The method is async and must return the list of chapters that were scraped from the website.
 The list is a collection of simple chapter objects, where each object has an `id`, a `title` and a `language` property, all of type `string`.
 The `id` must be set to something that we can use later to determine the images belonging to the chapter, usually this would be the path of the URL for the chapter page on the website (e.g. _/seri/god-of-martial-arts/bolum/22_).
 The `title` is the number or/and the name of the chapter that will be shown in the UI and also the name of the folder/archive when downloading the corresponding images.
 
-NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getChapterList( manga, callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `chapterList` parameters.
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getChapters(manga)` method. In the end all that matters is, that the method returns a `chapterList` or in case of failure throws an `error`.
 
 Lets start again with a simple fake implementation to see how it works.
 First we create a dummy chapter list and then we relay it to HakuNeko.
@@ -305,8 +293,8 @@ Change the corresponding method of our website scraper file to the following cod
 ====
 [source,javascript]
 ----
-_getChapterList( manga, callback ) {
-    let chapterList = [
+async _getChapters(manga) {
+    return [
         {
             id: manga.id + '/ch1',
             title: manga.title + ' - Chapter 001'
@@ -316,11 +304,10 @@ _getChapterList( manga, callback ) {
             title: manga.title + ' - Chapter 002'
         }
     ];
-    callback( null, chapterList );
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/59bd1fcf4354e2b7f8ecc469ca0fe60b4e944a8c[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/59bd1fcf4354e2b7f8ecc469ca0fe60b4e944a8c[Related Commit on GitHub]
 
 After changing the source code, start HakuNeko (or reload the application if already running), select our added website scraper and select any of the manga from the list.
 The result should look like this:
@@ -329,7 +316,7 @@ image::developer-tutorial-chapters.png[width=480, title="List with fake entries"
 
 {nbsp} +
 
-I'm pretty sure you already guess whats coming next.
+I'm pretty sure you already guess what is coming next.
 Time to implement this method for real, so lets open and investigate any chapter page on the website.
 After a brief analysis i came up with the `table.table tbody tr td:first-of-type a` CSS query to find the chapter links on the page.
 We already discussed all the related stuff in link:#get-the-manga-list-from-the-website[Get the Manga List from the Website], except the `language` property which was not present in the manga object.
@@ -343,27 +330,20 @@ Ok, it's time to update our method to get the chapter list.
 ====
 [source,javascript]
 ----
-_getChapterList( manga, callback ) {
-    let request = new Request( this.url + manga.id, this.requestOptions );
-    this.fetchDOM( request, 'table.table tbody tr td:first-of-type a' )
-        .then( data => {
-            let chapterList = data.map( element => {
-                return {
-                    id: this.getRootRelativeOrAbsoluteLink( element, request.url ),
-                    title: element.text.trim(),
-                    language: ''
-                };
-            } );
-            callback( null, chapterList );
-        } )
-        .catch( error => {
-            console.error( error, manga );
-            callback( error, undefined );
-        } );
+async _getChapters(manga) {
+    let request = new Request(this.url + manga.id, this.requestOptions);
+    let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
+    return data.map(element => {
+        return {
+            id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+            title: element.text.trim(),
+            language: ''
+        };
+    });
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/bd1dd55d394d9dccf34cd72bc7a7a7e66aa3ab63[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/bd1dd55d394d9dccf34cd72bc7a7a7e66aa3ab63[Related Commit on GitHub]
 
 To verify if the chapters are correctly found, start or reload HakuNeko, select our added website scraper and select any of the manga from the list.
 Instead of the fake entries, the chapters from the manga are now shown correctly.
@@ -371,19 +351,18 @@ Instead of the fake entries, the chapters from the manga are now shown correctly
 === Get the Image Links from the Website
 
 Almost there, but we still need to add the functionality to download the images for a chapter.
-To achieve this, the method `_getPageList( manga, chapter, callback )` needs to be filled with something useful.
+To achieve this, the method `_getPages(chapter)` needs to be filled with something useful.
 This method is invoked whenever HakuNeko requests the page list, e.g. when the user want to preview or download a chapter from the chapter list.
 It will receive the manga object, the chapter object and a callback function as parameters, which will relay our scraping result back to HakuNeko when our operation is complete.
 
-The manga object is one of those from the list that we created in our first method and the chapter object is one of those from the list that we created in our second method, so we know both of them have the `id` and `title` property.
-Based on the `id` of the chapter and manga object we now need to find the corresponding images (and thats why it is so important to provide a useful `id` in the first and second method, because we are now the consumer of this property).
+The chapter object is one of those from the list that we created in our second method, so we know it has the `id` and `title` property.
+Additionally the chapter contains the `manga` property, which is the same as of the first method and provides an `id` and a `title`.
+Based on the `id` of the chapter and maybe the manga object, we now need to find the corresponding images (and thats why it is so important to provide a useful `id` in the first and second method, because we are now the consumer of this property).
 
-The `callback( error, pageList )` function requires two parameters.
-The error which must be set to an object of type `Error` when we failed to get the page list, or `null` on success.
-The second parameter is the list of pages that we scraped from the website.
-The list is a collection of simple image links of type `string`.
+The method is async and must return the list of pages that were scraped from the website.
+The list is a collection of simple image links of type `string` (USVString).
 
-NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getPageList( manga, chapter, callback )` method. In the end all that matters is that the `callback` function is called with the `error` and `pageList` parameters.
+NOTE: Keep in mind that the implementation shown in this tutorial is just an example. It is completely up to the individual developer how to implement the body of the `_getPages(chapter)` method. In the end all that matters is, that the method returns a `pageList` or in case of failure throws an `error`.
 
 WARNING: When using CSS query to find all image elements in the DOM, you need to use the tag `source` instead of `img`. The method `fetchDOM` will internally replace the `img` tags to improve loading performance.
 
@@ -396,23 +375,22 @@ Change the corresponding method of our website scraper file to the following cod
 ====
 [source,javascript]
 ----
-_getPageList( manga, chapter, callback ) {
-    let pageList = [
+async _getPages(chapter) {
+    return [
         'https://www.epikmanga.com/upload/manga/god-of-martial-arts/1.1/02.jpg',
         'https://www.epikmanga.com/upload/manga/god-of-martial-arts/1.1/04.jpg'
     ];
-    callback( null, pageList );
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/7afc79133390aed090a34087dab89e598e228095[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/7afc79133390aed090a34087dab89e598e228095[Related Commit on GitHub]
 
 Start HakuNeko and see for yourself that every chapter should now provide the same two dummy images.
 
 After this it is time for the real deal, jump to the browser and open any chapter of the website to investigate how we can get those precious images.
 After a brief analysis i came up with the `div#reader div.chapter-content source.chapter-img` CSS query to find the image links on the page.
 This time we are extracting the FQN of the URI as opposed to the manga and chapter ID where we dropped the origin part of the URI.
-The base class provides the method `getAbsolutePath( reference, base )` which helps us to resolve the image link correctly (in case they are relative URIs).
+The base class provides the method `getAbsolutePath(reference, base)` which helps us to resolve the image link correctly (in case they are relative URIs).
 The adjusted code to extract the image links may look like this:
 
 .EpikManga.mjs
@@ -420,21 +398,14 @@ The adjusted code to extract the image links may look like this:
 ====
 [source,javascript]
 ----
-_getPageList( manga, chapter, callback ) {
-    let request = new Request( this.url + chapter.id, this.requestOptions );
-    this.fetchDOM( request, 'div#reader div.chapter-content source.chapter-img' )
-        .then( data => {
-            let pageList = data.map( element => this.getAbsolutePath( element, request.url ) );
-            callback( null, pageList );
-        } )
-        .catch( error => {
-            console.error( error, manga );
-            callback( error, undefined );
-        } );
+async _getPages(chapter) {
+    let request = new Request(this.url + chapter.id, this.requestOptions);
+    let data = await this.fetchDOM(request, 'div#reader div.chapter-content source.chapter-img');
+    return data.map(element => this.getAbsolutePath(element, request.url));
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/961493b90edc99572ce82f1f99cd4d81379c0799[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/961493b90edc99572ce82f1f99cd4d81379c0799[Related Commit on GitHub]
 
 And again, start or reload HakuNeko and select our added website scraper and select any of the manga from the list.
 Now click on the preview button of any chapter in the chapter list and see if the images are loaded correctly.
@@ -444,9 +415,9 @@ Congratulations, another website scraper has found its way into HakuNeko.
 === Provide Copy and Paste Support
 
 When a user is pasting one or more manga links from the clipboard into HakuNeko, it is expected that the mangas will appear in the manga list and can be selected to show their corresponding chapters.
-To provide this feature for a website scraper, the base method `_getMangaFromURI( uri )` must be implemented correctly.
+To provide this feature for a website scraper, the base method `_getMangaFromURI(uri)` must be implemented correctly.
 The `uri` parameter is of type `URL` and contains the link pasted from the clipboard that matches the defined url of our website scraper.
-The method must return a promise which resolves with a `Manga` instance.
+The method is async and must return a `Manga` instance.
 To get access to the `Manga` class we need to import the corresponding module at the top of our website scraper.
 
 .EpikManga.mjs
@@ -465,14 +436,14 @@ And after that we are going for another dummy implementation that will always pr
 ====
 [source,javascript]
 ----
-_getMangaFromURI( uri ) {
+async _getMangaFromURI(uri) {
     let id = '/seri/god-of-martial-arts';
     let title = 'God of Martial Arts';
-    return Promise.resolve( new Manga( this, id, title ) );
+    return new Manga(this, id, title);
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/89ca8fae59113cbddfef63f568998443c57d73bf[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/89ca8fae59113cbddfef63f568998443c57d73bf[Related Commit on GitHub]
 
 Start HakuNeko and simply paste a fake link such as `https://www.epikmanga.com/dummy` to see our dummy implementation in action.
 After that we are focusing on the correct implementation.
@@ -489,18 +460,16 @@ The resulting source code may look like this:
 ====
 [source,javascript]
 ----
-_getMangaFromURI( uri ) {
-    let request = new Request( uri, this.requestOptions );
-    return this.fetchDOM( request, 'head title' )
-        .then( data => {
-            let id = uri.pathname;
-            let title = data[0].text.split(' | ')[0].trim();
-            return Promise.resolve( new Manga( this, id, title ) );
-        } );
+async _getMangaFromURI(uri) {
+    let request = new Request(uri, this.requestOptions);
+    let data = await this.fetchDOM(request, 'head title');
+    let id = uri.pathname;
+    let title = data[0].text.split(' | ')[0].trim();
+    return new Manga(this, id, title);
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/f734fc07d4dc9f791d9672d858dd237947ceaa84[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/f734fc07d4dc9f791d9672d858dd237947ceaa84[Related Commit on GitHub]
 
 Start HakuNeko and paste some manga links of the website such as:
 ```
@@ -509,14 +478,9 @@ https://www.epikmanga.com/seri/the-portal-of-wonderland
 ```
 Each of them should be shown in the manga list with the correct title and when selected showing the corresponding chapter list.
 
-=== From Callbacks over Promises to Async/Await
+=== The Final File
 
-In HakuNeko you will find all different kinds of syntax flavours to deal with asynchronous function calls.
-There are various reasons for the diversity, such as developers experience, dated technical dependencies or framework/interface limitations.
-This tutorial uses the promise syntax, because it is the most prominent in the existing website scrapers and the most common in the web.
-That said, it doesn't matter how you write your code, but i strongly recommend to use the async/await syntax for all new (asynchronous) source code introduced into the project to improve the readability.
-The migration from promise syntax to async/await syntax is quite simple.
-Here is the same website scraper from our tutorial using the async/await syntax instead of promises:
+For the sake of completeness here the code of all parts glued together.
 
 .EpikManga.mjs
 [%collapsible]
@@ -537,67 +501,44 @@ export default class EpikManga extends Connector {
     }
 
     async _getMangaFromURI(uri) {
-        try {
-            let request = new Request(uri, this.requestOptions);
-            let data = await this.fetchDOM(request, 'head title');
-            let id = uri.pathname;
-            let title = data[0].text.split(' | ')[0].trim();
-            return new Manga(this, id, title);
-        } catch(error) {
-            return error;
-        }
+        let request = new Request(uri, this.requestOptions);
+        let data = await this.fetchDOM(request, 'head title');
+        let id = uri.pathname;
+        let title = data[0].text.split(' | ')[0].trim();
+        return new Manga(this, id, title);
     }
 
-    async _getMangaList(callback) {
-        try {
-            let request = new Request(this.url + '/seri-listesi?type=text', this.requestOptions);
-            let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
-            let mangaList = data.map(element => {
-                return {
-                    id: this.getRootRelativeOrAbsoluteLink(element, request.url),
-                    title: element.text.trim()
-                };
-            });
-            callback(null, mangaList);
-        } catch(error) {
-            console.error(error, this);
-            callback(error, undefined);
-        }
+    async _getMangas() {
+        let request = new Request(this.url + '/seri-listesi?type=text', this.requestOptions);
+        let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
+        return data.map(element => {
+            return {
+                id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                title: element.text.trim()
+            };
+        });
     }
 
-    async _getChapterList(manga, callback) {
-        try {
-            let request = new Request(this.url + manga.id, this.requestOptions);
-            let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
-            let chapterList = data.map(element => {
-                return {
-                    id: this.getRootRelativeOrAbsoluteLink(element, request.url),
-                    title: element.text.trim(),
-                    language: ''
-                };
-            });
-            callback(null, chapterList);
-        } catch(error) {
-            console.error(error, manga);
-            callback(error, undefined);
-        }
+    async _getChapters(manga) {
+        let request = new Request(this.url + manga.id, this.requestOptions);
+        let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
+        return data.map(element => {
+            return {
+                id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                title: element.text.trim(),
+                language: ''
+            };
+        });
     }
 
-    async _getPageList(manga, chapter, callback) {
-        try {
-            let request = new Request(this.url + chapter.id, this.requestOptions);
-            let data = await this.fetchDOM(request, 'div#reader div.chapter-content source.chapter-img');
-            let pageList = data.map(element => this.getAbsolutePath(element, request.url));
-            callback(null, pageList);
-        } catch(error) {
-            console.error(error, manga);
-            callback(error, undefined);
-        }
+    async _getPages(chapter) {
+        let request = new Request(this.url + chapter.id, this.requestOptions);
+        let data = await this.fetchDOM(request, 'div#reader div.chapter-content source.chapter-img');
+        return data.map(element => this.getAbsolutePath(element, request.url));
     }
 }
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/88671924cca64b11b9ec68ca5364f234ac68162b[Related Commit on GitHub]
 
 === Add a Test
 
@@ -653,7 +594,7 @@ At this point you probably have implemented your website scraper and it is worki
 In the heat of the moment you probably want to push it, so it can be released as soon as possible.
 But to ensure the quality of HakuNeko it is a good idea to run some simple checks first.
 
-=== Linting
+=== Linting (Code Police)
 
 The linter simply performs a static code analysis and checks for simple problems and code formatting.
 This is not done to detect errors in an early stage before entering the build pipeline and to keep the code format somewhat consistent over the whole code base.
