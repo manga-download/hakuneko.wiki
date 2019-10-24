@@ -55,7 +55,7 @@ Furthermore the file must not start with a `.` and always use the extension `.mj
 Now lets create the file `/src/web/mjs/connectors/EpikManga.mjs` with a bare minimum of boilerplate code which will be discussed in more detail within the next chapters:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -107,7 +107,7 @@ Now store the icon / logo in the `/src/web/img/connectors` directory and use the
 For our tutorial the file `/src/web/img/connectors/epikmanga` will added.
 
 .epikmanga
-[%collapsible]
+//[%collapsible]
 ====
 image::epikmanga[width=64]
 ====
@@ -133,7 +133,7 @@ After that a new class is created that extends the `Connector` class.
 Furthermore the class is exported using the ES6 module architecture so it can be used and instanciated by the plugin mechanism during runtime.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -162,7 +162,7 @@ TIP: Try to re-use tags from other website scrapers to avoid increasing the numb
 If you introduce a new tag that is not yet used anywhere else, it will be automatically added to the selection filter in the UI.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -194,7 +194,7 @@ First we create a dummy manga list and then we relay it to HakuNeko.
 Change the corresponding method of our website scraper file to the following code:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -245,7 +245,7 @@ The method `getRootRelativeOrAbsoluteLink(reference, base)` will return a relati
 Putting all this together and turn it into code will look like this:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -289,7 +289,7 @@ This time we add some spice by including manga specific information such as the 
 Change the corresponding method of our website scraper file to the following code:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -326,7 +326,7 @@ In this case you also need to extract the language for each chapter from the web
 Ok, it's time to update our method to get the chapter list.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -371,7 +371,7 @@ First we create a dummy image link list and then we relay it to HakuNeko.
 Change the corresponding method of our website scraper file to the following code:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -394,7 +394,7 @@ The base class provides the method `getAbsolutePath(reference, base)` which help
 The adjusted code to extract the image links may look like this:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -421,7 +421,7 @@ The method is async and must return a `Manga` instance.
 To get access to the `Manga` class we need to import the corresponding module at the top of our website scraper.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -432,7 +432,7 @@ import Manga from '../engine/Manga.mjs';
 And after that we are going for another dummy implementation that will always provide a valid manga for any link of our website scraper that is pasted into HakuNeko.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -456,7 +456,7 @@ For the title the CSS query `head title` can be used, but it needs some post pro
 The resulting source code may look like this:
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -483,7 +483,7 @@ Each of them should be shown in the manga list with the correct title and when s
 For the sake of completeness here the code of all parts glued together.
 
 .EpikManga.mjs
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -553,7 +553,7 @@ Most of the expected values should be self explaining from the source code below
 The `pageMatcher` is a regular expression that must match each image link of the tested chapter to pass the test.
 
 .Connectors.e2e.js
-[%collapsible]
+//[%collapsible]
 ====
 [source,javascript]
 ----
@@ -572,7 +572,7 @@ it('should support EpikManga', async () => {
 });
 ----
 ====
-link:https://github.com/manga-download/hakuneko/commit/7e1e8b4d5749ddb1fc8d10e1d78f9b7c2075fa13[Related Commit on GitHub]
+//link:https://github.com/manga-download/hakuneko/commit/7e1e8b4d5749ddb1fc8d10e1d78f9b7c2075fa13[Related Commit on GitHub]
 
 == Get paginated Content
 
