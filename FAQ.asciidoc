@@ -1,7 +1,7 @@
 = FAQ
 
 [qanda]
-How much stars are in the universe?::
-    42
-What is love?::
-    Also 42
+Why are images downloaded in `.webp` format instead of `.jpg` or `.png`?::
+Images are always downloaded in the same format as they are available on the website to provide the best quality.
+However, there are two exceptions where HakuNeko must re-compress images. Some websites are only providing scrambled/puzzled images as some kind of anti-scraping security mechanism. HakuNeko will de-scramble these images and save them in the format configured in the settings. The second case is when the chapters are downloaded as `PDF`, but the format is not compatible (e.g. `.webp`), HakuNeko will convert these images to `.jpg` with a quality of `90` before they are embedded into the output `PDF` file.
+Furthermore, it is possible to use the `Post Command` in HakuNeko's settings to convert images after the download into another format. read the tool-tip of the `Post Command` for some samples, or ImageMagick's documentation on how to use the command line `convert` tool.
