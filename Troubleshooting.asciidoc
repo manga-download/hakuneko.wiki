@@ -17,7 +17,7 @@ When a manga or chapter does not work as expected please CHECK THE WEBSITE direc
 
 === Are chapters or pages not shown (empty list)?
 
-This could be a problem with HakuNeko, but first make sure the manga, chapter and pages are available on the website from within your web-browser. There is a chance that the website is offline, or the manga you tried to access is blocked for your country. HakuNeko can not show chapters or pages if they are even unavailable from within your browser.
+This could be a problem with HakuNeko, but first make sure the manga, chapter and pages are accessible on the website from within your web-browser. There is a chance that the website is offline, the content requires to be purchased, or the manga you tried to access is blocked for your country. HakuNeko can not show chapters or pages if they are not even accessible from within your browser.
 
 === Have you updated the mangalist?
 
