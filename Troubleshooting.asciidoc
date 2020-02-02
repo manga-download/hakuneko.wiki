@@ -11,6 +11,32 @@ Only the latest desktop client will be maintained. Older desktop clients may not
 
 Make sure the desktop client you use is comaptible with your operating system and architecture (32bit, 64bit).
 
+=== Is the Screen Blank/Black when starting HakuNeko?
+
+This seems to be a common problem and the cause is unknown.
+The issue is already tracked in https://github.com/manga-download/hakuneko/issues/13[#13].
+What you can do is start the HakuNeko application from terminal and check the output for error messages (you may post it in issue #13 to help solving this problem).
+Furthermore, when the blank/black window appears, press `F12` to open the developer tools.
+Check the console tab for any error messages (again you may post it in issue #13).
+What else can you do?
+Check if your Antivirus is blocking HakuNeko for some reason.
+Make sure you can reach the GitHub website, because HakuNeko checks GitHub for updates.
+Restart HakuNeko multiple times (but give it some time, HakuNeko may update which consists of 1100 files).
+Try to delete the https://github.com/manga-download/hakuneko/wiki/User-Manual#24-cache[Cache Directory] and start HakuNeko again.
+As a last resort, you can patch HakuNeko manually as described below:
+
+. Go to https://github.com/manga-download/hakuneko/tree/gh-pages
+. Change into the directory that matches your HakuNeko version (e.g. 6.1.7)
+. Download the `zip` archive that is inside the folder
+. Now open your HakuNeko cache directory and delete all files and folders inside that directory
+. Extract the content of the downloaded archive into the clean cache directory
+. Create an additional file and name it `version` without any file extension
+. Open this `version` file with notepad, fill in the name of the downloaded `zip` archive without the extension (e.g. `K65HGPDC`) and save the file
+. Now start HakuNeko and see if it works
+
+There is a possibility that automatic updates did not work for you (the blank/black screen may be an indicator for this).
+In this case you have to repeat this procedure from time to time to stay up-to-date.
+
 === Is the manga website working in your Browser?
 
 When a manga or chapter does not work as expected please CHECK THE WEBSITE directly from within your web-browser. HakuNeko is only expected to show what is also provided for you on the website that hosts the mangas.
