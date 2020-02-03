@@ -9,12 +9,13 @@ Only the latest desktop client will be maintained. Older desktop clients may not
 
 === Are you using the correct desktop client?
 
-Make sure the desktop client you use is comaptible with your operating system and architecture (32bit, 64bit).
+Make sure the desktop client you use is compatible with your operating system and architecture (32bit, 64bit).
 
 === Is the Screen Blank/Black when starting HakuNeko?
 
-First make sure you are using version 6.1.7 or above, the update servers for older versions of HakuNeko no longer exist and therefore cannot show any UI!
-This seems to be a common problem and the cause is unknown.
+*First make sure you are using version 6.1.7 or above, the update servers for older versions of HakuNeko no longer exist and therefore cannot initialize the user interface!*
+
+However, even for recent versions this seems to be a common problem and the cause is unknown.
 The issue is already tracked in https://github.com/manga-download/hakuneko/issues/13[#13].
 What you can do is start the HakuNeko application from terminal and check the output for error messages (you may post it in issue #13 to help solving this problem).
 Furthermore, when the blank/black window appears, press `F12` to open the developer tools.
@@ -27,7 +28,7 @@ Try to delete the https://github.com/manga-download/hakuneko/wiki/User-Manual#24
 As a last resort, you can patch HakuNeko manually as described below:
 
 . Go to https://github.com/manga-download/hakuneko/tree/gh-pages
-. Change into the directory that matches your HakuNeko version (e.g. 6.1.7)
+. Change into the directory that matches your HakuNeko version (e.g. `6.1.7`)
 . Download the `zip` archive that is inside the folder
 . Now open your HakuNeko cache directory and delete all files and folders inside that directory
 . Extract the content of the downloaded archive into the clean cache directory
@@ -54,9 +55,9 @@ In some cases the links in the mangalist may change. So if chapters for mangas a
 
 Proxy rules can be configured in HakuNeko settings. This allows you to use a proxy server when accessing manga. If you have problems accessing certain website with HakuNeko try it again with/without proxy rules. Some websites may not like your IP (e.g. region ban), while others may not like the IP of the proxy server.
 
-=== Is the download stucked?
+=== Is the download stuck?
 
-The download is stucked and all other downloads from the same website are queued and will not be processed. This problem is already known and there are plenty of threads in the forum. Currently the reason is unknown and there is no solution for this problem.
+The download is stuck and all other downloads from the same website are queued and will not be processed. This problem is already known and there are plenty of threads in the forum. Currently the reason is unknown and there is no solution for this problem.
 You may try to reduce the number of host connections in the settings to prevent to many concurrent requests.
 
 === Making an informative help request
@@ -69,4 +70,4 @@ The following information is very welcome and may help to reproduce the problem 
 - What is the rev. number (e.g. 0c3bac, shown at the top right of HakuNeko's settings menu)?
 - Which website / manga / chapter did not work (only if applicable)?
 - Which settings have you set in HakuNeko (especially Chapter Naming Format, Host Connections and Output File Format)
-- What is shown in the error log after the problem occurs (press F12 key and select the console tab)?
+- What is shown in the error log after the problem occurs (press `F12` key and select the console tab)?
