@@ -13,6 +13,7 @@ Make sure the desktop client you use is comaptible with your operating system an
 
 === Is the Screen Blank/Black when starting HakuNeko?
 
+First make sure you are using version 6.1.7 or above, the update servers for older versions of HakuNeko no longer exist and therefore cannot show any UI!
 This seems to be a common problem and the cause is unknown.
 The issue is already tracked in https://github.com/manga-download/hakuneko/issues/13[#13].
 What you can do is start the HakuNeko application from terminal and check the output for error messages (you may post it in issue #13 to help solving this problem).
