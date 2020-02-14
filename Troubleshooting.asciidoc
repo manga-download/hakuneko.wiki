@@ -35,6 +35,7 @@ What you can do is start the HakuNeko application from terminal and check the ou
 Furthermore, when the blank/black window appears, press `F12` to open the developer tools.
 Check the console tab for any error messages (again you may post it in issue #13).
 What else can you do?
+Run your HakuNeko executable with the `--disable-gpu` parameter (per terminal or by adding it to the application shortcut), electron still seems to have graphic driver issues on some systems.
 Check if your Antivirus is blocking HakuNeko for some reason.
 Make sure you can reach the GitHub website, because HakuNeko checks GitHub for updates.
 Restart HakuNeko multiple times (but give it some time, HakuNeko may update which consists of 1100 files).
