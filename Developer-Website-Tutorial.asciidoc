@@ -584,9 +584,52 @@ _COMING SOON_
 
 == Get protected Image Links
 
-This chapter explains the use case when the image links cannot be used directly, because the images are encrypted or require a certain setup of the HTTP protocl (e.g. header fields such as referer)
+This chapter explains the use case when the image links cannot be used directly, because the images are encrypted or require a certain setup of the HTTP protocl (e.g. header fields such as referer).
+In this case providing the direct image link will not work, so we need our connector to take care of it.
+Fortunately electron provides a simple mechanism to solve this issue: custom protocols.
+So instead of `https://...` which is used to request the image data we can use something like `image://...` with a registered custom handler that provides the image data.
+In HakuNeko the custom protocol is `connector://`.
+Each request using this protocol is automatically resolved to find the corresponding handler by using the origin from the request as match criteria for the connector ID, e.g. the request `connector://kissmanga/...` would use the connector with the ID `kissmanga` to process this request.
+The request may contain a `payload` parameter which consists of a base64 encoded JSON string providing additional information for the request `connector://kissmanga?payload=ABC123` (e.g. the resource URL of the encrypted image).
+Each connector which shall support custom protocol handling must overwrite the base method `async _handleConnectorURI(payload)`.
+This method takes the de-serialized `payload` object from the request parameter as argument and must return a https://www.electronjs.org/docs/api/structures/mime-typed-buffer[mime-typed data object] as response data for the request.
+Since the connector which consumes the request is probably also responsible for creating the request, the base class provides the method `createConnectorURI(PayloadData)` which return the corresponding custom protocol URL for a given serializable object.
 
-_COMING SOON_
+.Sample for clarification in connector with ID `crunchymanga`
+//[%collapsible]
+====
+[source,javascript]
+----
+// Assumption this code is in a connector with the ID 'crunchymanga'
+// Furthermore each image from this connector is XOR encrypted (or something like that)
+
+async _getPages(chapter) {
+    // some pre-processing here ...
+    let imageLinks = [ /* some direct https lniks to encrypted images */ ];
+    // now transform all direct image links to protocol links of the pattern:
+    // 'connector://crunchymanga?payload=...'
+    //  where payload is a base64 encoded object containing the original image URL and an encryption key
+    return imageLinks.map(link => this.createConnectorURI({ url: link, key: 123 }));
+}
+
+async _handleConnectorURI(payload) {
+    // remember the structure of the payload object which was created with 'createConnectorURI(payload)'
+    // the properties of this structure can now being directly accessed
+    let response = await fetch(payload.url)
+    let encrypted = await response.arrayBuffer();
+    return {
+        // be smart and use the original mime-type for the decrypted image ;)
+        mimeType: response.headers.get('content-type'),
+        data: this._decrypt(encrypted , payload.key)
+    };
+}
+
+_decrypt(buffer, key) {
+    // ... do the decryption stuff and return an array buffer
+    return new Uint8Array();
+}
+----
+====
 
 == Quality Assurance
 
