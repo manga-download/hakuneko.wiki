@@ -1,22 +1,10 @@
 = Documentation
 
-* link:History[History]
-* link:User-Manual[User Manual]
-** link:User-Manual#installation[Installation]
-** link:User-Manual#directories[Directories]
-* link:Quick-Reference[Quick Reference]
-** link:Quick-Reference#layout[Layout]
-** link:Quick-Reference#settings[Settings]
-** link:Quick-Reference#source-selection[Source Selection]
-** link:Quick-Reference#manga-list[Manga List]
-** link:Quick-Reference#chapter-list[Chapter List]
-** link:Quick-Reference#preview-panel[Preview Panel]
-** link:Quick-Reference#download-queue[Download Queue]
-** link:Quick-Reference#reader[Reader]
-* link:FAQ[FAQ]
-* link:Troubleshooting[Troubleshooting]
-* link:Manual-Website-Interaction[Manual Website Interaction]
-* link:Comparison[Supported Websites (Comparison)]
+
+
+User documentation was moved to the website: https://hakuneko.download/docs/install/[https://hakuneko.download/docs/install/]
+
+= Developers
 * link:Developer-Manual[Developer Manual]
 ** link:Developer-Manual#setup-the-environment[Setup the Environment]
 ** link:Developer-Manual#getting-the-source-code[Getting the Source Code]
