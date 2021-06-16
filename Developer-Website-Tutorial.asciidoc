@@ -254,7 +254,7 @@ async _getMangas() {
     let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
     return data.map(element => {
         return {
-            id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+            id: this.getRootRelativeOrAbsoluteLink(element, this.url),
             title: element.text.trim()
         };
     });
@@ -335,7 +335,7 @@ async _getChapters(manga) {
     let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
     return data.map(element => {
         return {
-            id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+            id: this.getRootRelativeOrAbsoluteLink(element, this.url),
             title: element.text.trim(),
             language: ''
         };
@@ -513,7 +513,7 @@ export default class EpikManga extends Connector {
         let data = await this.fetchDOM(request, 'div#pop-href div[id^=char-] a');
         return data.map(element => {
             return {
-                id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                id: this.getRootRelativeOrAbsoluteLink(element, this.url),
                 title: element.text.trim()
             };
         });
@@ -524,7 +524,7 @@ export default class EpikManga extends Connector {
         let data = await this.fetchDOM(request, 'table.table tbody tr td:first-of-type a');
         return data.map(element => {
             return {
-                id: this.getRootRelativeOrAbsoluteLink(element, request.url),
+                id: this.getRootRelativeOrAbsoluteLink(element, this.url),
                 title: element.text.trim(),
                 language: ''
             };
