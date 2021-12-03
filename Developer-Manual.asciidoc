@@ -103,6 +103,8 @@ It will automatically recurse into the project directories and install all requi
 ----
 cd ~/Projects/hakuneko
 npm install
+# Due to missing arm64 builds of older electron releases, it is necessary to install the Intel version, e.g.
+npm install --arch=x64 electron@8.5.5
 ----
 
 === Run the Application
