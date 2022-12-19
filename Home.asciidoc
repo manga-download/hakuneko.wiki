@@ -30,3 +30,6 @@ User documentation was moved to the website: https://hakuneko.download/docs/inst
 ** link:Developer-Website-Tutorial#quality-assurance[Quality Assurance]
 *** link:Developer-Website-Tutorial#linting-code-police[Linting (Code Police)]
 *** link:Developer-Website-Tutorial#run-tests[Run Tests]
+
+= Maintainers
+* link:Maintainer-Stable-Release[Stable Release Process]
