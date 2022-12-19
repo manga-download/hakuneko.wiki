@@ -25,7 +25,7 @@ _6.1.7 is used to describe the stable branche at the time of writing this guide_
 
    `git cherry-pick 512058c32b16ddee42c1321ebd157a8c3b7b6a41..master`
 
-   _description : "pick all change starting <that hash> (excluding) up to the latest commit of master"_
+   _description : "pick all changes starting -that hash- (excluding) up to the latest commit of master"_
 
 5. when done push the merge202212 branch
 6. create a PR for merge => 6.1.7
