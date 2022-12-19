@@ -1,6 +1,8 @@
-_6.1.7 is used to describe the stable branche at the time of writing this guide _
+_6.1.7 is used to describe the stable branche at the time of writing this guide_
 
 <Note: 6.1.7> Curently, nightly has changes that is only for nightly : it requires a new stable client. Therefore we cannot just create a MergeRequest(PR) from master to stable and we need to cherry-pick only some changes. 
+
+***
 
 1. Identify the commits you want to cherry-pick
 _Usually it's only the last commits since previous release_
@@ -14,9 +16,13 @@ You probably want to cherry-pick all comits after that one : copy it's hash some
 4. cherry pick all changesets you want to integrate from master into 6.1.7
 One by one or using a range :
 `git cherry-pick 512058c32b16ddee42c1321ebd157a8c3b7b6a41..master`
+
 _description : "pick all change starting <that hash> (excluding) up to the latest commit of master"_
+
 5. when done push the merge202212 branch
 6. create a PR for merge => 6.1.7
 7. make sure the target branch is set to 6.1.7 when making the PR, because it defaults to master 
+
+***
 
 The release PR reviewer should check that the cherry-picked commits are the good ones (checking the oldest & latest)
